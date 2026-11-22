@@ -5,7 +5,24 @@
 
 **Keep the work lit.**
 
-LitFamily is seven open-source add-ons, one for each of seven AI coding agents, that help the agent plan a task, check its own work, and leave a note in your project so the next session can carry on.
+**LitFamily makes AI coding agents check their own work before they say "done", and leave a note so the next session starts where this one stopped. It comes in seven versions, one for each agent, and you install only the one you use.**
+
+You ask your agent for a feature. It writes the code and says it is finished, and a day later you find the tests never ran. You open a new session and explain the whole project again. With LitFamily the agent first writes down what "finished" means, tests the change, tells you what it checked and what it could not, and leaves a note the next session reads.
+
+### Two ways to use it
+
+**The easy way.** Write your request as usual and put `lit` at the start or at the end, for example `fix the date parsing bug in src/dates.js lit`. The agent sets the goal, tests, checks the result and reports what it checked. Grok Build and OpenCode start a little differently; [After you install](#after-you-install) has the line for each.
+
+**The full workflow.** For a bigger job, go one step at a time; each step leaves a file the next one reads, and you can skip any step you do not need. In LitClaude the steps are typed like this, and each product's README shows its own spelling:
+
+| Step | In LitClaude | What happens |
+| --- | --- | --- |
+| 1. Explore | `/litclaude:lit-brainstorm <question>` | Many options, scored, cut to a short list |
+| 2. Clarify | `/litclaude:deep-interview <idea>` | The agent asks questions until the goal is clear |
+| 3. Plan | `lit-crucible <approach>` or `/litclaude:lit-plan <task>` | Crucible attacks the approach first, then plans; lit-plan writes the steps and waits for your yes |
+| 4. Build | `yes` to the plan, or `/litclaude:lit-loop <task>` | The agent works through it with tests and checks |
+| 5. Review | `/litclaude:review-work` | A review in five lanes, findings first |
+| 6. Hand off | `handoff` | Decisions and the next step, saved to a file |
 
 <p align="center">
 <img src="assets/brand/readme/badge-version.svg" alt="Release: npm" />
