@@ -33,7 +33,7 @@ You ask your agent for a feature. It writes the code and says it is finished, an
 
 **[Install](#install) · [What you can make](#what-you-can-make) · [See it work](#see-it-work) · [Quick start](#quick-start) · [Key features](#key-features) · [Commands and hooks](#commands-and-hooks) · [Links](#links) · [한국어](README_ko-KR.md)**
 
-The workflow is half of it. The other half is skills that make finished things: drawings, decks, reports, pages and films. Each picture below came out of LitClaude from one short typed request, and [What you can make](#what-you-can-make) shows the rest, each with the request that made it.
+The workflow is the core, and it works on its own. The skills that make finished things (drawings, decks, reports, pages and films) are LitFamily extensions: install the ones you want beside the product you use. Each picture below came from LitClaude and one short typed request, made before those skills moved out. [What you can make](#what-you-can-make) shows the rest, with the request that made each one and how to install its extension.
 
 <table>
 <tr><td width="50%" valign="top"><img src="assets/showcase/pid-column.webp" width="400" alt="P&amp;ID of a distillation column overhead section with ISA tags, a legend and a title block." /><br /><sub>lit-schematic · P&amp;ID</sub></td><td width="50%" valign="top"><img src="assets/showcase/cutaway-reactor.webp" width="400" alt="Isometric cutaway of a jacketed stirred reactor in material colours with Korean callouts." /><br /><sub>lit-schematic · isometric cutaway</sub></td></tr>
