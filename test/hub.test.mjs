@@ -8,8 +8,8 @@ import { documentReferences, localTarget, validateMarketplace, validateHashes, v
 
 test('the distributed hub closes links, source identity and asset hashes', async () => {
   const result = await verify();
-  assert.equal(result.inventory, 356);
-  assert.equal(result.nativeEntries, 304);
+  assert.equal(result.inventory, 354);
+  assert.equal(result.nativeEntries, 306);
   assert.equal(result.exports, 1);
   assert.equal(result.exportFiles, 74);
 });
@@ -23,54 +23,54 @@ test('the standalone Grok export pins the LitGrok humanizer final public release
   const inventory = JSON.parse(await readFile(new URL('../docs/skill-inventory.json', import.meta.url), 'utf8'));
   const entry = inventory.exports.find((item) => item.id === 'lit-humanizer');
   assert.equal(entry.product, 'grok');
-  assert.equal(entry.sourceVersion, '1.0.33');
-  assert.equal(entry.sourceCommit, '07d575f11b3a9aeb99ff205f8ce1cc2bd14dd292');
+  assert.equal(entry.sourceVersion, '1.0.39');
+  assert.equal(entry.sourceCommit, '070b91b00a96ab17b5c67661c78c1db77bc06c4b');
   assert.equal(entry.sourcePath, '.grok/skills/lit-humanizer');
   assert.equal(entry.destinationPath, 'skills/grok/lit-humanizer');
   assert.equal(entry.files.length, 74);
 });
 
-test('the hub binds the 2026-11-09 public release commits', async () => {
+test('the hub binds the 2026-11-21 public release commits', async () => {
   const release = {
   "claude": {
-    "version": "1.0.47",
-    "sourceCommit": "b4e9395b1880909f6988eeb8417997b0f265a0c0",
+    "version": "1.0.59",
+    "sourceCommit": "df7ded37cfc415aa9728bff005abb12ea1d4b5e9",
     "repository": "https://github.com/wjgoarxiv/litclaude",
     "name": "LitClaude"
   },
   "hermes": {
-    "version": "1.0.37",
-    "sourceCommit": "7c0fd8daa841aa2e41c2475e131c29c4df2d9cf1",
+    "version": "1.0.44",
+    "sourceCommit": "1df0dc856628fef9212e116d3f220ab79f681638",
     "repository": "https://github.com/wjgoarxiv/lithermes",
     "name": "LitHermes"
   },
   "codex": {
-    "version": "1.0.36",
-    "sourceCommit": "ad9056e72f9e4a2cba577845dd6fb85a3e0c9b78",
+    "version": "1.0.44",
+    "sourceCommit": "d04f22f3beb595f85c7c53ce72493fcdd920eff3",
     "repository": "https://github.com/wjgoarxiv/litcodex",
     "name": "LitCodex"
   },
   "opencode": {
-    "version": "1.0.41",
-    "sourceCommit": "9e82f7abd4341a1d0ef40d393f5d42eec786393f",
+    "version": "1.0.48",
+    "sourceCommit": "1f2e341ac8ee2c21cea118dbd0f14b0bd4aa5351",
     "repository": "https://github.com/wjgoarxiv/litopencode",
     "name": "LitOpenCode"
   },
   "grok": {
-    "version": "1.0.33",
-    "sourceCommit": "07d575f11b3a9aeb99ff205f8ce1cc2bd14dd292",
+    "version": "1.0.39",
+    "sourceCommit": "070b91b00a96ab17b5c67661c78c1db77bc06c4b",
     "repository": "https://github.com/wjgoarxiv/litgrok",
     "name": "LitGrok"
   },
   "muse": {
-    "version": "0.1.10",
-    "sourceCommit": "f629ee41f0a38a65dd436c03c546b3ca657cad50",
+    "version": "0.1.16",
+    "sourceCommit": "4b7c6ba133f085f4ac997323f9a9181e534a7204",
     "repository": "https://github.com/wjgoarxiv/litmuse",
     "name": "LitMuse"
   },
   "gravity": {
-    "version": "0.1.7",
-    "sourceCommit": "53899d5885b11bc5b687f17c21aae0e380549874",
+    "version": "0.1.13",
+    "sourceCommit": "a52fa3b9d4eaa88178637b9d19c41d52c1d0fd38",
     "repository": "https://github.com/wjgoarxiv/litgravity",
     "name": "LitGravity"
   }
@@ -98,14 +98,20 @@ test('the catalog lists the new skills at canonical vendor paths without the ret
   assert.ok(inventory.entries.every((entry) => !/(?:^|\/)vendor\/\d{3}_/u.test(entry.path)), 'Numbered vendor directory in the catalog');
   for (const product of ['claude', 'hermes', 'codex', 'opencode', 'grok', 'muse', 'gravity']) {
     const native = inventory.entries.filter((entry) => entry.product === product && entry.role === 'native-entry').map((entry) => entry.id);
-    for (const id of ['lit-humanizer', 'lit-docx', 'lit-pptx', 'lit-diagram-drawer', 'lit-typographic-motion', 'readme-studio', 'lit-adhd', 'lit-hijack', 'lit-schematic']) {
+    for (const id of ['lit-humanizer', 'lit-docx', 'lit-pptx', 'lit-diagram-drawer', 'lit-typographic-motion', 'readme-studio', 'lit-adhd', 'lit-hijack', 'lit-schematic', 'ultra-brainstorm', 'lit-team']) {
       assert.ok(native.includes(id), `${product} lacks ${id}`);
     }
     assert.ok(!native.includes('lit-korean'), `${product} still lists lit-korean as a native entry`);
   }
   const skills = await readFile(new URL('../docs/skills.md', import.meta.url), 'utf8');
   for (const id of ['lit-adhd', 'lit-rewind', 'lit-hijack', 'lit-schematic']) assert.ok(skills.includes('`' + id + '`'), `skills.md does not name ${id}`);
-  assert.match(skills, /Grok `lit-scientific-visualization` links to `\.\.\/\.\.\/vendor\/scientific-visualization\/`/u);
+  assert.match(skills, /Grok `lit-scientific-visualization` is now a pointer stub/u);
+  for (const product of ['claude', 'hermes', 'codex', 'opencode', 'grok', 'muse', 'gravity']) {
+    const pointers = inventory.entries.filter((entry) => entry.product === product && entry.classification === 'extension-pointer');
+    assert.deepEqual(pointers.map((entry) => entry.id).sort(), ['frontend-ui-ux', 'lit-diagram-drawer', 'lit-docx', 'lit-pptx', 'lit-schematic', 'lit-scientific-visualization', 'lit-typographic-motion', 'readme-studio', 'visual-qa'], `${product} extension pointers`);
+    assert.ok(pointers.every((entry) => entry.role === 'native-entry' && entry.extension?.repository === 'https://github.com/wjgoarxiv/wjgoarxiv-skills'), `${product} pointer records`);
+  }
+  assert.ok(inventory.entries.every((entry) => !/(?:^|\/)skills\/lit-recap\/SKILL\.md$/u.test(entry.path)), 'lit-recap is folded into lit-adhd');
 });
 
 test('both hub READMEs lead with the one robot motion cover and expose seven emphasis choices', async () => {
@@ -202,7 +208,7 @@ test('new member installation and native registration remain host-specific', asy
   for (const name of ['README.md', 'README_ko-KR.md']) {
     const text = await readFile(new URL('../' + name, import.meta.url), 'utf8');
     for (const id of ['muse', 'gravity']) {
-      assert(text.includes('@litfamily/lit' + id + '@' + { muse: '0.1.10', gravity: '0.1.7' }[id] + ' install'));
+      assert(text.includes('@litfamily/lit' + id + '@' + { muse: '0.1.16', gravity: '0.1.13' }[id] + ' install'));
       assert(text.includes('https://www.npmjs.com/package/@litfamily/lit' + id));
     }
     assert(text.includes('Muse Code'));
@@ -216,8 +222,8 @@ test('new member installation and native registration remain host-specific', asy
   }
 });
 
-test('all install routes pin the 2026-11-09 released versions', async () => {
-  const expected = { claude: '1.0.47', hermes: '1.0.37', codex: '1.0.36', opencode: '1.0.41', grok: '1.0.33', muse: '0.1.10', gravity: '0.1.7' };
+test('all install routes pin the 2026-11-21 released versions', async () => {
+  const expected = { claude: '1.0.59', hermes: '1.0.44', codex: '1.0.44', opencode: '1.0.48', grok: '1.0.39', muse: '0.1.16', gravity: '0.1.13' };
   const inventory = JSON.parse(await readFile(new URL('../docs/skill-inventory.json', import.meta.url), 'utf8'));
   assert.equal(inventory.state, 'released');
   for (const product of inventory.products) {

@@ -48,13 +48,13 @@ Each product is its own npm package, written for one agent. Find the agent you a
 
 | Your agent | Product | Install command |
 |---|---|---|
-| Claude Code | [LitClaude](https://github.com/wjgoarxiv/litclaude) | `npm exec --yes --package @litfamily/litclaude@1.0.47 -- litclaude install --yes` |
-| Hermes Agent | [LitHermes](https://github.com/wjgoarxiv/lithermes) | `npx --yes --package @litfamily/lithermes@1.0.37 -- lithermes install --yes --no-style` |
-| Codex CLI | [LitCodex](https://github.com/wjgoarxiv/litcodex) | `npm exec --yes --package @litfamily/litcodex@1.0.36 -- litcodex install` |
-| OpenCode | [LitOpenCode](https://github.com/wjgoarxiv/litopencode) | `npm exec --package @litfamily/litopencode@1.0.41 -- litopencode install` |
-| Grok Build | [LitGrok](https://github.com/wjgoarxiv/litgrok) | `npm exec --yes --package @litfamily/litgrok@1.0.33 -- litgrok install` |
-| Muse Code | [LitMuse](https://github.com/wjgoarxiv/litmuse) | `npx @litfamily/litmuse@0.1.10 install` |
-| Antigravity CLI (`agy`) | [LitGravity](https://github.com/wjgoarxiv/litgravity) | `npx @litfamily/litgravity@0.1.7 install` |
+| Claude Code | [LitClaude](https://github.com/wjgoarxiv/litclaude) | `npm exec --yes --package @litfamily/litclaude@1.0.59 -- litclaude install --yes` |
+| Hermes Agent | [LitHermes](https://github.com/wjgoarxiv/lithermes) | `npx --yes --package @litfamily/lithermes@1.0.44 -- lithermes install --yes --no-style` |
+| Codex CLI | [LitCodex](https://github.com/wjgoarxiv/litcodex) | `npm exec --yes --package @litfamily/litcodex@1.0.44 -- litcodex install` |
+| OpenCode | [LitOpenCode](https://github.com/wjgoarxiv/litopencode) | `npm exec --package @litfamily/litopencode@1.0.48 -- litopencode install` |
+| Grok Build | [LitGrok](https://github.com/wjgoarxiv/litgrok) | `npm exec --yes --package @litfamily/litgrok@1.0.39 -- litgrok install` |
+| Muse Code | [LitMuse](https://github.com/wjgoarxiv/litmuse) | `npx @litfamily/litmuse@0.1.16 install` |
+| Antigravity CLI (`agy`) | [LitGravity](https://github.com/wjgoarxiv/litgravity) | `npx @litfamily/litgravity@0.1.13 install` |
 
 You need Node.js with npm and the agent itself. LitCodex asks for Node.js 22 or later and LitHermes for 18 or later. Each product's README explains what its installer changes, the questions it may ask, how to preview the changes first, and how to remove it again.
 
@@ -98,16 +98,19 @@ The same commands appear on each npm page: [`@litfamily/litclaude`](https://www.
 
 ## What you can make
 
-Every picture in this section is a real output of LitClaude 1.0.43, the Claude Code product. Where a prompt sits under a picture, that request produced it in a Claude Code session (long ones are cut short with …); where none does, the skill's own engine made it from the example the skill ships with. None of them is a mock-up.
+Every picture in this section is a real output of LitClaude 1.0.43, the Claude Code product, made before the content skills moved to the extensions. Where a prompt sits under a picture, that request produced it in a Claude Code session (long ones are cut short with …); where none does, the skill's own engine made it from the example the skill ships with. None of them is a mock-up.
 
-What you can reproduce depends on your product today. Most of these skills ship in all seven products, and each port runs them in its own harness. The three newest skills now ship in all seven too, and the fuller default look is in every product except LitMuse so far:
+The skills that make these files now live in their own repository, [wjgoarxiv-skills](https://github.com/wjgoarxiv/wjgoarxiv-skills), the LitFamily extensions. They moved there on 2026-11-10 so each product could stay small, and you install only the families you need. Each product keeps a short note under the old skill name: ask for a deck and it answers with the line that installs the extension beside your product. On Claude Code that is one plugin per family; every other agent copies one folder made for it. The extensions also work without any LitFamily product.
 
-| What | Where it ships today |
+| What | Where it comes from today |
 |---|---|
-| `lit-diagram-drawer`, `lit-scientific-visualization`, `lit-pptx`, `lit-docx`, `frontend-ui-ux`, `lit-typographic-motion`, `readme-studio` | All seven products |
-| `lit-schematic` (P&IDs, apparatus figures, cutaways), `lit-adhd`, `lit-hijack` | All seven products |
-| The fuller default look these pictures show (dense layouts, several accent colours, a signature detail) | LitClaude, LitHermes, LitCodex, LitOpenCode, LitGrok and LitGravity; LitMuse not yet |
-| The LIT card with thread rows | LitClaude 1.0.43, in Claude Code's status line |
+| `lit-pptx` (decks) | The `decks` extension |
+| `lit-docx` (Word documents) | The `documents` extension |
+| `lit-diagram-drawer`, `lit-schematic` (P&IDs, apparatus figures, cutaways), `lit-scientific-visualization` | The `figures` extension |
+| `frontend-ui-ux`, with `visual-qa` to check the built page | The `design` extension |
+| `lit-typographic-motion`, `readme-studio` | The `video-covers` extension |
+| `lit-adhd`, `lit-hijack` | All seven products |
+| The LIT card with thread rows | LitClaude, in Claude Code's status line |
 
 ### Draw it
 

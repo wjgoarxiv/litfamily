@@ -8,8 +8,8 @@ const root = fileURLToPath(new URL('../', import.meta.url));
 const litGrokHumanizer = {
   product: 'grok',
   id: 'lit-humanizer',
-  sourceVersion: '1.0.33',
-  sourceCommit: '07d575f11b3a9aeb99ff205f8ce1cc2bd14dd292',
+  sourceVersion: '1.0.39',
+  sourceCommit: '070b91b00a96ab17b5c67661c78c1db77bc06c4b',
   sourcePath: '.grok/skills/lit-humanizer',
   destinationPath: 'skills/grok/lit-humanizer',
 };
@@ -62,8 +62,8 @@ export async function validateSkillExports(base, exports) {
   assert(entry.reason);
   assert.equal(entry.sourceUrl, `https://github.com/wjgoarxiv/litgrok/tree/${entry.sourceCommit}/${entry.sourcePath}`);
 
-  assert.deepEqual(entry.adaptations, ['scripts/extract.mjs', 'scripts/test-fixtures.mjs'].map(path => ({ path, from: '../../lit-pptx/scripts/proc.cjs', to: './proc.cjs' })));
-  assert.equal(entry.closureDependencies[0].sourcePath, '.grok/skills/lit-pptx/scripts/proc.cjs');
+  assert.deepEqual(entry.adaptations, ['scripts/extract.mjs', 'scripts/test-fixtures.mjs'].map(path => ({ path, from: '../../litgrok/scripts/proc.cjs', to: './proc.cjs' })));
+  assert.equal(entry.closureDependencies[0].sourcePath, '.grok/skills/litgrok/scripts/proc.cjs');
   assert.equal(entry.closureDependencies[0].sourceSha256, '6d418562de41a3db013751905001ff7007449417bfdd99e856483725766f9f0e');
   const helper = entry.files.find(file => file.path === 'scripts/proc.cjs');
   assert.equal(helper?.sha256, entry.closureDependencies[0].sourceSha256);

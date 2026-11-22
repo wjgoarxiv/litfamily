@@ -48,13 +48,13 @@
 
 | 쓰는 에이전트 | 제품 | 설치 명령 |
 |---|---|---|
-| Claude Code | [LitClaude](https://github.com/wjgoarxiv/litclaude) | `npm exec --yes --package @litfamily/litclaude@1.0.47 -- litclaude install --yes` |
-| Hermes Agent | [LitHermes](https://github.com/wjgoarxiv/lithermes) | `npx --yes --package @litfamily/lithermes@1.0.37 -- lithermes install --yes --no-style` |
-| Codex CLI | [LitCodex](https://github.com/wjgoarxiv/litcodex) | `npm exec --yes --package @litfamily/litcodex@1.0.36 -- litcodex install` |
-| OpenCode | [LitOpenCode](https://github.com/wjgoarxiv/litopencode) | `npm exec --package @litfamily/litopencode@1.0.41 -- litopencode install` |
-| Grok Build | [LitGrok](https://github.com/wjgoarxiv/litgrok) | `npm exec --yes --package @litfamily/litgrok@1.0.33 -- litgrok install` |
-| Muse Code | [LitMuse](https://github.com/wjgoarxiv/litmuse) | `npx @litfamily/litmuse@0.1.10 install` |
-| Antigravity CLI (`agy`) | [LitGravity](https://github.com/wjgoarxiv/litgravity) | `npx @litfamily/litgravity@0.1.7 install` |
+| Claude Code | [LitClaude](https://github.com/wjgoarxiv/litclaude) | `npm exec --yes --package @litfamily/litclaude@1.0.59 -- litclaude install --yes` |
+| Hermes Agent | [LitHermes](https://github.com/wjgoarxiv/lithermes) | `npx --yes --package @litfamily/lithermes@1.0.44 -- lithermes install --yes --no-style` |
+| Codex CLI | [LitCodex](https://github.com/wjgoarxiv/litcodex) | `npm exec --yes --package @litfamily/litcodex@1.0.44 -- litcodex install` |
+| OpenCode | [LitOpenCode](https://github.com/wjgoarxiv/litopencode) | `npm exec --package @litfamily/litopencode@1.0.48 -- litopencode install` |
+| Grok Build | [LitGrok](https://github.com/wjgoarxiv/litgrok) | `npm exec --yes --package @litfamily/litgrok@1.0.39 -- litgrok install` |
+| Muse Code | [LitMuse](https://github.com/wjgoarxiv/litmuse) | `npx @litfamily/litmuse@0.1.16 install` |
+| Antigravity CLI (`agy`) | [LitGravity](https://github.com/wjgoarxiv/litgravity) | `npx @litfamily/litgravity@0.1.13 install` |
 
 npm이 함께 설치된 Node.js와 해당 에이전트가 있어야 합니다. LitCodex는 Node.js 22 이상, LitHermes는 18 이상이 필요합니다. 설치 프로그램이 무엇을 바꾸는지, 설치 중에 무엇을 묻는지, 바뀔 내용을 미리 보는 방법과 제거하는 방법은 각 제품 README에 정리되어 있습니다.
 
@@ -98,16 +98,19 @@ LitClaude는 두 경로 가운데 하나만 골라 계속 쓰세요. 같은 플�
 
 ## 이런 걸 만들 수 있어요
 
-이 절의 그림은 모두 Claude Code용 제품인 LitClaude 1.0.43이 실제로 만든 결과입니다. 그림 밑에 프롬프트가 있으면 Claude Code 세션에서 그 요청으로 만든 것이고(긴 요청은 …로 줄였습니다), 없으면 스킬의 엔진이 스킬에 함께 들어 있는 예시로 만든 것입니다. 꾸며 낸 시안은 하나도 없습니다.
+이 절의 그림은 모두 Claude Code용 제품인 LitClaude 1.0.43이 실제로 만든 결과로, 콘텐츠 스킬이 확장으로 옮겨 가기 전에 만들었습니다. 그림 밑에 프롬프트가 있으면 Claude Code 세션에서 그 요청으로 만든 것이고(긴 요청은 …로 줄였습니다), 없으면 스킬의 엔진이 스킬에 함께 들어 있는 예시로 만든 것입니다. 꾸며 낸 시안은 하나도 없습니다.
 
-지금 똑같이 만들 수 있는지는 쓰는 제품에 따라 다릅니다. 대부분의 스킬은 일곱 제품 모두에 들어 있고, 제품마다 자기 하네스에서 돌립니다. 가장 새로운 스킬 세 개도 이제 일곱 제품 모두에 들어 있고, 더 꽉 찬 기본 스타일은 LitMuse를 뺀 여섯 제품에 들어 있습니다.
+이런 파일을 만드는 스킬은 이제 따로 떨어진 저장소 [wjgoarxiv-skills](https://github.com/wjgoarxiv/wjgoarxiv-skills), 곧 LitFamily 확장에 있습니다. 2026-11-10에 제품을 가볍게 두려고 그쪽으로 옮겼고, 필요한 묶음만 골라 설치하면 됩니다. 제품마다 원래 스킬 이름으로 짧은 안내를 남겨 두었습니다. 발표자료를 부탁하면 그 안내가 쓰는 제품 옆에 확장을 설치하는 명령 한 줄을 알려 줍니다. Claude Code에서는 묶음마다 플러그인 하나를 설치하고, 다른 에이전트는 자기에게 맞춘 폴더 하나를 복사합니다. 확장은 LitFamily 제품 없이도 돌아갑니다.
 
-| 무엇 | 지금 들어 있는 곳 |
+| 무엇 | 지금 받는 곳 |
 |---|---|
-| `lit-diagram-drawer`, `lit-scientific-visualization`, `lit-pptx`, `lit-docx`, `frontend-ui-ux`, `lit-typographic-motion`, `readme-studio` | 일곱 제품 모두 |
-| `lit-schematic`(P&ID, 실험 장치도, 컷어웨이), `lit-adhd`, `lit-hijack` | 일곱 제품 모두 |
-| 이 그림들처럼 꽉 찬 기본 스타일(촘촘한 배치, 여러 강조색, 눈에 띄는 한 가지 장치) | LitMuse를 뺀 여섯 제품 |
-| 스레드 줄이 보이는 LIT 카드 | LitClaude 1.0.43, Claude Code 상태 표시줄 |
+| `lit-pptx`(발표자료) | `decks` 확장 |
+| `lit-docx`(워드 문서) | `documents` 확장 |
+| `lit-diagram-drawer`, `lit-schematic`(P&ID, 실험 장치도, 컷어웨이), `lit-scientific-visualization` | `figures` 확장 |
+| `frontend-ui-ux`, 만든 화면을 점검하는 `visual-qa` | `design` 확장 |
+| `lit-typographic-motion`, `readme-studio` | `video-covers` 확장 |
+| `lit-adhd`, `lit-hijack` | 일곱 제품 모두 |
+| 스레드 줄이 보이는 LIT 카드 | LitClaude, Claude Code 상태 표시줄 |
 
 ### 그리기
 
