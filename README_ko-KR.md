@@ -48,13 +48,13 @@
 
 | 쓰는 에이전트 | 제품 | 설치 명령 |
 |---|---|---|
-| Claude Code | [LitClaude](https://github.com/wjgoarxiv/litclaude) | `npm exec --yes --package @litfamily/litclaude@1.0.59 -- litclaude install --yes` |
-| Hermes Agent | [LitHermes](https://github.com/wjgoarxiv/lithermes) | `npx --yes --package @litfamily/lithermes@1.0.44 -- lithermes install --yes --no-style` |
-| Codex CLI | [LitCodex](https://github.com/wjgoarxiv/litcodex) | `npm exec --yes --package @litfamily/litcodex@1.0.44 -- litcodex install` |
-| OpenCode | [LitOpenCode](https://github.com/wjgoarxiv/litopencode) | `npm exec --package @litfamily/litopencode@1.0.48 -- litopencode install` |
-| Grok Build | [LitGrok](https://github.com/wjgoarxiv/litgrok) | `npm exec --yes --package @litfamily/litgrok@1.0.39 -- litgrok install` |
-| Muse Code | [LitMuse](https://github.com/wjgoarxiv/litmuse) | `npx @litfamily/litmuse@0.1.16 install` |
-| Antigravity CLI (`agy`) | [LitGravity](https://github.com/wjgoarxiv/litgravity) | `npx @litfamily/litgravity@0.1.13 install` |
+| Claude Code | [LitClaude](https://github.com/wjgoarxiv/litclaude) | `npm exec --yes --package @litfamily/litclaude -- litclaude install --yes` |
+| Hermes Agent | [LitHermes](https://github.com/wjgoarxiv/lithermes) | `npx --yes --package @litfamily/lithermes -- lithermes install --yes --no-style` |
+| Codex CLI | [LitCodex](https://github.com/wjgoarxiv/litcodex) | `npm exec --yes --package @litfamily/litcodex -- litcodex install` |
+| OpenCode | [LitOpenCode](https://github.com/wjgoarxiv/litopencode) | `npm exec --package @litfamily/litopencode -- litopencode install` |
+| Grok Build | [LitGrok](https://github.com/wjgoarxiv/litgrok) | `npm exec --yes --package @litfamily/litgrok -- litgrok install` |
+| Muse Code | [LitMuse](https://github.com/wjgoarxiv/litmuse) | `npx @litfamily/litmuse install` |
+| Antigravity CLI (`agy`) | [LitGravity](https://github.com/wjgoarxiv/litgravity) | `npx @litfamily/litgravity install` |
 
 npm이 함께 설치된 Node.js와 해당 에이전트가 있어야 합니다. LitCodex는 Node.js 22 이상, LitHermes는 18 이상이 필요합니다. 설치 프로그램이 무엇을 바꾸는지, 설치 중에 무엇을 묻는지, 바뀔 내용을 미리 보는 방법과 제거하는 방법은 각 제품 README에 정리되어 있습니다.
 
@@ -92,13 +92,13 @@ LitClaude는 두 경로 가운데 하나만 골라 계속 쓰세요. 같은 플�
 - **Antigravity CLI (`agy`)** — [LitGravity](https://github.com/wjgoarxiv/litgravity): `doctor`로 확인한 뒤 프로젝트에서 `lit`으로 요청. 승인한 계획은 `lit start plans/<slug>.md`로 실행.
 
 > [!NOTE]
-> **npm에 출시했습니다.** LitMuse·LitGravity 0.1.0 첫 출시를 포함해 일곱 제품 모두 npm `@litfamily` 스코프로 배포되어 있습니다. 버전과 출시 커밋은 [출시 상태](docs/release-status.md)에 있습니다.
+> **npm에 출시했습니다.** 일곱 제품 모두 npm `@litfamily` 스코프로 배포되어 있습니다. 버전과 출시 커밋은 [출시 상태](docs/release-status.md)에 있습니다.
 
 같은 명령은 각 npm 페이지에서도 볼 수 있습니다: [`@litfamily/litclaude`](https://www.npmjs.com/package/@litfamily/litclaude) · [`@litfamily/lithermes`](https://www.npmjs.com/package/@litfamily/lithermes) · [`@litfamily/litcodex`](https://www.npmjs.com/package/@litfamily/litcodex) · [`@litfamily/litopencode`](https://www.npmjs.com/package/@litfamily/litopencode) · [`@litfamily/litgrok`](https://www.npmjs.com/package/@litfamily/litgrok) · [`@litfamily/litmuse`](https://www.npmjs.com/package/@litfamily/litmuse) · [`@litfamily/litgravity`](https://www.npmjs.com/package/@litfamily/litgravity). 허브에는 공통 설치기가 없습니다. 호스트 설정, 로그인, 설치 중 선택 항목과 제거 방법은 제품마다 다릅니다.
 
 ## 이런 걸 만들 수 있어요
 
-이 절의 그림은 모두 Claude Code용 제품인 LitClaude 1.0.43이 실제로 만든 결과로, 콘텐츠 스킬이 확장으로 옮겨 가기 전에 만들었습니다. 그림 밑에 프롬프트가 있으면 Claude Code 세션에서 그 요청으로 만든 것이고(긴 요청은 …로 줄였습니다), 없으면 스킬의 엔진이 스킬에 함께 들어 있는 예시로 만든 것입니다. 꾸며 낸 시안은 하나도 없습니다.
+이 절의 그림은 모두 Claude Code용 제품인 LitClaude가 실제로 만든 결과로, 콘텐츠 스킬이 확장으로 옮겨 가기 전에 만들었습니다. 그림 밑에 프롬프트가 있으면 Claude Code 세션에서 그 요청으로 만든 것이고(긴 요청은 …로 줄였습니다), 없으면 스킬의 엔진이 스킬에 함께 들어 있는 예시로 만든 것입니다. 꾸며 낸 시안은 하나도 없습니다.
 
 이런 파일을 만드는 스킬은 이제 따로 떨어진 저장소 [wjgoarxiv-skills](https://github.com/wjgoarxiv/wjgoarxiv-skills), 곧 LitFamily 확장에 있습니다. 2026-11-10에 제품을 가볍게 두려고 그쪽으로 옮겼고, 필요한 묶음만 골라 설치하면 됩니다. 제품마다 원래 스킬 이름으로 짧은 안내를 남겨 두었습니다. 발표자료를 부탁하면 그 안내가 쓰는 제품 옆에 확장을 설치하는 명령 한 줄을 알려 줍니다. Claude Code에서는 묶음마다 플러그인 하나를 설치하고, 다른 에이전트는 자기에게 맞춘 폴더 하나를 복사합니다. 확장은 LitFamily 제품 없이도 돌아갑니다.
 
@@ -178,7 +178,7 @@ lit-typographic-motion은 먼저 연출안을 쓰고, 사운드를 깔아 프레
 <!-- demo-gif -->
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wjgoarxiv/litcodex/f7107e147185af19cb020de6a1051aa9fbfdd8c4/docs/assets/screens/screen-lit-ignited-dark.webp" /><img src="https://raw.githubusercontent.com/wjgoarxiv/litcodex/f7107e147185af19cb020de6a1051aa9fbfdd8c4/docs/assets/screens/screen-lit-ignited-light.webp" width="548" alt="세 가지 요청이 보이는 Codex 터미널 창. &quot;lit add input validation to the signup form&quot; 다음에 &quot;Hook ·&quot;, 다섯 줄짜리 LIT 마크와 &quot;🔥 LIT IGNITED · lit-loop 🔥&quot;가 나옵니다. &quot;handoff&quot; 다음에는 같은 마크와 &quot;🔥 LIT IGNITED · lit-handoff 🔥&quot;가, &quot;lit recap&quot; 다음에는 마크와 &quot;🔥 LIT IGNITED · lit-recap 🔥&quot;가 나옵니다." /></picture></p>
 
-Codex CLI 세션에서 LitCodex가 동작하는 모습입니다. `lit`, `handoff`, `lit recap`으로 시작한 요청마다 LIT 마크와 그 요청을 맡은 작업 흐름의 이름이 함께 나오기 때문에, 지금 어떤 모드가 돌고 있는지 한눈에 알 수 있습니다. 다른 제품은 각 호스트에 맞는 방식으로 시작을 알리며, 제품별 화면은 각 README에서 볼 수 있습니다.
+Codex CLI 세션에서 LitCodex가 동작하는 모습입니다. `lit`이나 `handoff`로 시작한 요청마다 LIT 마크와 그 요청을 맡은 작업 흐름의 이름이 함께 나오기 때문에, 지금 어떤 모드가 돌고 있는지 한눈에 알 수 있습니다. 세 번째 요청은 세션 요약의 예전 이름이고, 지금은 `lit adhd recap`으로 부릅니다. 다른 제품은 각 호스트에 맞는 방식으로 시작을 알리며, 제품별 화면은 각 README에서 볼 수 있습니다.
 
 ## 빠른 시작
 
@@ -225,6 +225,16 @@ lit 외부 의존성 없이 HTML 파일 하나로 할 일 목록을 만들어줘
 
 “꺼지지 않는 불”은 프로그램이 끝없이 돌아간다는 뜻이 아닙니다. **세션이 끝나도, 이어갈 작업을 남긴다는 뜻입니다.**
 
+### 긴 작업, 힌트, 노을 카드
+
+**자리를 비운 사이에 긴 작업이 끝납니다.** 계획을 승인하고 점심을 먹으러 갔는데, 작업이 두 번째 줄에서 푸시를 물어보려고 멈춰 있으면 곤란합니다. 대부분의 제품에서 `start-work`는 이제 승인한 계획을 혼자 끝까지 진행합니다. 푸시나 배포처럼 혼자 해서는 안 되는 단계는 따로 보관해 두고 나머지를 계속합니다. 작업이 끝나면 기다리는 일을 한 목록으로 받습니다. `lit approve`는 보관한 단계를 실행하고, `lit deny`는 모두 버립니다. 다른 답은 각 제품 README에 있습니다. 두 호스트는 조금 다릅니다. Antigravity CLI는 훅이 셸 명령을 막을 방법을 주지 않아서 LitGravity가 모델에게 보관하라고 말할 뿐 강제하지는 못합니다. Hermes Agent에는 턴을 이어 가는 훅이 없어서 열린 작업은 다음 메시지를 보낼 때 이어집니다.
+
+**`lit` 없이 쓴 프롬프트에도 힌트가 붙을 수 있습니다.** 작업 흐름은 시작하지 않지만, CSV로 그래프를 그려 달라는 요청처럼 어떤 스킬이 할 일이 분명하면 모델에게 맞을 만한 스킬과 "해당 없음"을 함께 알려 주고, 모델이 직접 고릅니다. 저절로 불러오는 것은 없고, 힌트 규칙은 따로 떼어 둔 프롬프트로 정확도 시험을 통과해야만 들어갑니다. 대부분의 제품에 있습니다. Grok Build는 훅으로 프롬프트에 글을 덧붙일 수 없어서, LitGrok은 그 판단을 프로젝트 규칙에 맡깁니다.
+
+**설치 순서를 에이전트가 직접 읽을 수 있습니다.** 대부분의 설치 프로그램은 `install --agent`를 받습니다. 코딩 에이전트용으로 쓴 설치 안내를 출력할 뿐 아무것도 바꾸지 않습니다. [코딩 에이전트에게 설치 맡기기](#코딩-에이전트에게-설치-맡기기)에서 건넬 글이 바로 이것입니다. LitHermes는 같은 프롬프트를 설치 안내 문서에 두었습니다.
+
+**카드에 노을이 깔립니다.** 터미널이 보여 줄 수 있으면 각 제품의 상태 카드가 노을 모양으로 그려집니다. 어두운 트루컬러 터미널에서는 글자가 비워 둔 자리에 낮게 걸린 해가 들어갑니다. 그 밖의 환경에서는 평범한 카드가 나옵니다. 얼마나 움직이는지는 호스트마다 다릅니다. Antigravity CLI는 이벤트가 있을 때만 다시 그려서 그 사이에는 노을이 멈춰 있고, LitHermes는 멈춘 노을을 그리며, Codex CLI의 하단 노을은 직접 켜기 전까지 꺼져 있습니다.
+
 ## 명령과 훅
 
 호스트에 맞는 제품 하나를 고르세요. Bare route를 지원하는 호스트에서는 프롬프트 끝에 `lit`을 붙이고, Grok Build에서는 `/litwork`를 사용합니다. `handoff`로 확인한 결과를 다음 세션에 건네고, 작업 전에는 `lit-plan`, 승인한 계획 실행에는 `/start-work`, 결과 검토에는 `/review-work`를 사용하세요. `litresearch`는 해당 제품이 제공할 때만 사용할 수 있습니다.
@@ -242,7 +252,7 @@ Antigravity CLI에서는 승인한 계획을 `lit start plans/<slug>.md`로 실�
 
 기존 설정을 보관하고, 설치를 교체하기 전에 선택한 제품의 이전 안내를 읽으세요. 소유권 검사에서 설치를 거절하면 오류와 기존 파일을 보존하세요. 재시도를 위해 상태 파일부터 지우지 마세요.
 
-각 제품 문서에 나온 진단·제거 방법을 사용하세요. **LitFamily 공통 `doctor`나 제거 명령은 없습니다.** 특히 LitGrok에는 `doctor` 명령이 없고, LitOpenCode는 문서의 수동 제거 절차를 따릅니다. 직접 수정한 파일이 어떻게 처리되는지 먼저 확인하세요.
+각 제품 문서에 나온 진단·제거 방법을 사용하세요. **LitFamily 공통 `doctor`나 제거 명령은 없습니다.** 예를 들어 LitGrok은 자체 `litgrok doctor`와 `litgrok uninstall`을 쓰고, LitOpenCode는 문서의 수동 제거 절차를 따릅니다. 직접 수정한 파일이 어떻게 처리되는지 먼저 확인하세요.
 
 문제가 생기면 [지원 안내](SUPPORT.md)에 따라 제품과 호스트 버전, 민감한 내용을 가린 명령, 예상한 동작과 실제 출력을 남겨주세요. 설치, 스킬 발견, 작업 완료는 각각 확인합니다. 공개, 파괴적 작업과 접근 권한 변경에는 프로젝트에서 요구하는 승인이 계속 필요합니다.
 
@@ -279,7 +289,7 @@ LitFamily는 사람들이 서로 알려 주면서 자라요. LitClaude에서 `li
 
 ### 문서
 
-스킬 이름보다 하려는 작업을 먼저 고르세요. [전체 스킬 목록](docs/skills.md)에서 계획, 실행, 검토, 조사, 시각화, 영어와 한국어 문장 편집, Word와 PowerPoint 문서, 다이어그램, 짧은 영상, README 작성 기능과 각 호스트의 요구 사항을 살펴볼 수 있습니다. 이제 모든 제품에 `lit-humanizer`, `lit-docx`, `lit-pptx`, `lit-diagram-drawer`, `lit-typographic-motion`, `readme-studio`가 들어 있습니다. `lit-pptx`와 `lit-docx`는 만들기 전에 누가 읽을 파일인지 따져 그 독자에게 맞는 모양을 발표자료 여덟 가지, 문서 여섯 가지 가운데서 고르고, 답에서 함께 어울릴 다른 두 가지도 알려 줍니다. 새로 생긴 스킬 세 개도 이제 일곱 제품 모두에 들어 있습니다. `lit-adhd`(또는 `lit-rewind`)는 최근 세션들을 읽고 각각 어디까지 왔는지와 다음에 할 일을 알려 주고, `lit-hijack`은 읽고 탐난 기법을 내 스킬로 옮겨 오며, `lit-schematic`은 P&ID, 실험 장치 그림, 컷어웨이를 그립니다. 이름이 같은 스킬이라도 다른 호스트에서 그대로 쓸 수 있는 것은 아닙니다.
+스킬 이름보다 하려는 작업을 먼저 고르세요. [전체 스킬 목록](docs/skills.md)에서 계획, 실행, 검토, 조사, 시각화, 영어와 한국어 문장 편집, Word와 PowerPoint 문서, 다이어그램, 짧은 영상, README 작성 기능과 각 호스트의 요구 사항을 살펴볼 수 있습니다. 제품마다 작업 자체를 돌리는 작은 핵심만 들어 있습니다. `lit` 활성화, `lit-loop`, `lit-plan`, `start-work`, `review-work`, `litgoal`, `lit-handoff`, `lit-humanizer` 같은 것들입니다. 최근 세션들을 읽고 각각 어디까지 왔는지와 다음에 할 일을 알려 주는 `lit-adhd`(또는 `lit-rewind`), 읽고 탐난 기법을 내 스킬로 옮겨 오는 `lit-hijack`도 이 핵심에 들어갑니다. 파일을 만드는 스킬(발표자료, 문서, 그림, 화면, 영상과 README 표지, Claude Code에서는 스프레드시트까지)은 따로 떨어진 확장 묶음 [wjgoarxiv-skills](https://github.com/wjgoarxiv/wjgoarxiv-skills)에 있습니다. 제품에는 `lit-pptx`나 `lit-schematic`처럼 원래 이름으로 짧은 안내만 남아 있고, 그 안내가 제품 옆에 확장을 설치하는 명령을 알려 줍니다. 이름이 같은 스킬이라도 다른 호스트에서 그대로 쓸 수 있는 것은 아닙니다.
 
 실제 설치 위치, 진입점, 권한, 선택 도구와 제약은 위 일곱 제품의 README에 있습니다. 이 허브에서 필요한 제품과 문서를 찾을 수 있습니다. 제품 사이에 공통 실행 환경을 추가하지는 않습니다.
 

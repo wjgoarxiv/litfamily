@@ -208,7 +208,7 @@ test('new member installation and native registration remain host-specific', asy
   for (const name of ['README.md', 'README_ko-KR.md']) {
     const text = await readFile(new URL('../' + name, import.meta.url), 'utf8');
     for (const id of ['muse', 'gravity']) {
-      assert(text.includes('@litfamily/lit' + id + '@' + { muse: '0.1.16', gravity: '0.1.13' }[id] + ' install'));
+      assert(text.includes('npx @litfamily/lit' + id + ' install'));
       assert(text.includes('https://www.npmjs.com/package/@litfamily/lit' + id));
     }
     assert(text.includes('Muse Code'));
@@ -222,7 +222,7 @@ test('new member installation and native registration remain host-specific', asy
   }
 });
 
-test('all install routes pin the 2026-11-21 released versions', async () => {
+test('the catalog and the brand gallery pin the 2026-11-21 released versions', async () => {
   const expected = { claude: '1.0.59', hermes: '1.0.44', codex: '1.0.44', opencode: '1.0.48', grok: '1.0.39', muse: '0.1.16', gravity: '0.1.13' };
   const inventory = JSON.parse(await readFile(new URL('../docs/skill-inventory.json', import.meta.url), 'utf8'));
   assert.equal(inventory.state, 'released');
@@ -231,9 +231,18 @@ test('all install routes pin the 2026-11-21 released versions', async () => {
     assert.equal(product.sourceHistory, 'curated-public');
     assert.equal(product.releaseStatus, undefined);
   }
-  for (const name of ['README.md', 'README_ko-KR.md', 'assets/brand/gallery.html']) {
+  const gallery = await readFile(new URL('../assets/brand/gallery.html', import.meta.url), 'utf8');
+  for (const [id, version] of Object.entries(expected)) assert(gallery.includes('@litfamily/lit' + id + '@' + version), 'gallery: ' + id);
+  assert(!gallery.includes('@latest'));
+});
+
+test('both READMEs install every product without a version pin', async () => {
+  for (const name of ['README.md', 'README_ko-KR.md']) {
     const text = await readFile(new URL('../' + name, import.meta.url), 'utf8');
-    for (const [id, version] of Object.entries(expected)) assert(text.includes('@litfamily/lit' + id + '@' + version), name + ': ' + id);
+    for (const id of ['claude', 'hermes', 'codex', 'opencode', 'grok', 'muse', 'gravity']) {
+      assert(text.includes('@litfamily/lit' + id + ' '), name + ': ' + id + ' install line');
+      assert(!new RegExp('@litfamily/lit' + id + '@\\d', 'u').test(text), name + ': ' + id + ' is pinned');
+    }
     assert(!text.includes('@latest'));
   }
 });

@@ -48,13 +48,13 @@ Each product is its own npm package, written for one agent. Find the agent you a
 
 | Your agent | Product | Install command |
 |---|---|---|
-| Claude Code | [LitClaude](https://github.com/wjgoarxiv/litclaude) | `npm exec --yes --package @litfamily/litclaude@1.0.59 -- litclaude install --yes` |
-| Hermes Agent | [LitHermes](https://github.com/wjgoarxiv/lithermes) | `npx --yes --package @litfamily/lithermes@1.0.44 -- lithermes install --yes --no-style` |
-| Codex CLI | [LitCodex](https://github.com/wjgoarxiv/litcodex) | `npm exec --yes --package @litfamily/litcodex@1.0.44 -- litcodex install` |
-| OpenCode | [LitOpenCode](https://github.com/wjgoarxiv/litopencode) | `npm exec --package @litfamily/litopencode@1.0.48 -- litopencode install` |
-| Grok Build | [LitGrok](https://github.com/wjgoarxiv/litgrok) | `npm exec --yes --package @litfamily/litgrok@1.0.39 -- litgrok install` |
-| Muse Code | [LitMuse](https://github.com/wjgoarxiv/litmuse) | `npx @litfamily/litmuse@0.1.16 install` |
-| Antigravity CLI (`agy`) | [LitGravity](https://github.com/wjgoarxiv/litgravity) | `npx @litfamily/litgravity@0.1.13 install` |
+| Claude Code | [LitClaude](https://github.com/wjgoarxiv/litclaude) | `npm exec --yes --package @litfamily/litclaude -- litclaude install --yes` |
+| Hermes Agent | [LitHermes](https://github.com/wjgoarxiv/lithermes) | `npx --yes --package @litfamily/lithermes -- lithermes install --yes --no-style` |
+| Codex CLI | [LitCodex](https://github.com/wjgoarxiv/litcodex) | `npm exec --yes --package @litfamily/litcodex -- litcodex install` |
+| OpenCode | [LitOpenCode](https://github.com/wjgoarxiv/litopencode) | `npm exec --package @litfamily/litopencode -- litopencode install` |
+| Grok Build | [LitGrok](https://github.com/wjgoarxiv/litgrok) | `npm exec --yes --package @litfamily/litgrok -- litgrok install` |
+| Muse Code | [LitMuse](https://github.com/wjgoarxiv/litmuse) | `npx @litfamily/litmuse install` |
+| Antigravity CLI (`agy`) | [LitGravity](https://github.com/wjgoarxiv/litgravity) | `npx @litfamily/litgravity install` |
 
 You need Node.js with npm and the agent itself. LitCodex asks for Node.js 22 or later and LitHermes for 18 or later. Each product's README explains what its installer changes, the questions it may ask, how to preview the changes first, and how to remove it again.
 
@@ -92,13 +92,13 @@ Choose one of the two routes for LitClaude and stay with it, so the same plugin 
 - **Antigravity CLI (`agy`)** — [LitGravity](https://github.com/wjgoarxiv/litgravity): Run its `doctor`, then start with `lit` in your project. Execute an approved plan with `lit start plans/<slug>.md`.
 
 > [!NOTE]
-> **Released on npm.** All seven products are published under the `@litfamily` npm scope, including the LitMuse and LitGravity 0.1.0 first releases. The versions and release commits are listed in [release status](docs/release-status.md).
+> **Released on npm.** All seven products are published under the `@litfamily` npm scope. The versions and release commits are listed in [release status](docs/release-status.md).
 
 The same commands appear on each npm page: [`@litfamily/litclaude`](https://www.npmjs.com/package/@litfamily/litclaude) · [`@litfamily/lithermes`](https://www.npmjs.com/package/@litfamily/lithermes) · [`@litfamily/litcodex`](https://www.npmjs.com/package/@litfamily/litcodex) · [`@litfamily/litopencode`](https://www.npmjs.com/package/@litfamily/litopencode) · [`@litfamily/litgrok`](https://www.npmjs.com/package/@litfamily/litgrok) · [`@litfamily/litmuse`](https://www.npmjs.com/package/@litfamily/litmuse) · [`@litfamily/litgravity`](https://www.npmjs.com/package/@litfamily/litgravity). The hub has no universal installer. Host configuration, login, interactive choices, and removal differ by product.
 
 ## What you can make
 
-Every picture in this section is a real output of LitClaude 1.0.43, the Claude Code product, made before the content skills moved to the extensions. Where a prompt sits under a picture, that request produced it in a Claude Code session (long ones are cut short with …); where none does, the skill's own engine made it from the example the skill ships with. None of them is a mock-up.
+Every picture in this section is a real output of LitClaude, the Claude Code product, made before the content skills moved to the extensions. Where a prompt sits under a picture, that request produced it in a Claude Code session (long ones are cut short with …); where none does, the skill's own engine made it from the example the skill ships with. None of them is a mock-up.
 
 The skills that make these files now live in their own repository, [wjgoarxiv-skills](https://github.com/wjgoarxiv/wjgoarxiv-skills), the LitFamily extensions. They moved there on 2026-11-10 so each product could stay small, and you install only the families you need. Each product keeps a short note under the old skill name: ask for a deck and it answers with the line that installs the extension beside your product. On Claude Code that is one plugin per family; every other agent copies one folder made for it. The extensions also work without any LitFamily product.
 
@@ -178,7 +178,7 @@ Point <code>lit hijack</code> at an article, a post, a PDF or a repository and n
 <!-- demo-gif -->
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wjgoarxiv/litcodex/f7107e147185af19cb020de6a1051aa9fbfdd8c4/docs/assets/screens/screen-lit-ignited-dark.webp" /><img src="https://raw.githubusercontent.com/wjgoarxiv/litcodex/f7107e147185af19cb020de6a1051aa9fbfdd8c4/docs/assets/screens/screen-lit-ignited-light.webp" width="548" alt="A Codex terminal window with three prompts. &quot;lit add input validation to the signup form&quot; is followed by &quot;Hook ·&quot;, a five-row LIT mark and &quot;🔥 LIT IGNITED · lit-loop 🔥&quot;. &quot;handoff&quot; is followed by the same mark and &quot;🔥 LIT IGNITED · lit-handoff 🔥&quot;. &quot;lit recap&quot; is followed by the mark and &quot;🔥 LIT IGNITED · lit-recap 🔥&quot;." /></picture></p>
 
-This is LitCodex in a Codex CLI session. Each request that begins with `lit`, `handoff` or `lit recap` is answered with the LIT mark and the name of the workflow that took it, so you can tell at a glance which mode is running. The other products greet you in their own host's way, and each product README shows its own screens.
+This is LitCodex in a Codex CLI session. Each request that begins with `lit` or `handoff` is answered with the LIT mark and the name of the workflow that took it, so you can tell at a glance which mode is running. The third prompt uses the older spelling of the session recap, which is now `lit adhd recap`. The other products greet you in their own host's way, and each product README shows its own screens.
 
 ## Quick start
 
@@ -225,6 +225,16 @@ Before ending the session, ask it to save that handoff. In the next session, poi
 
 **Keep the work lit** means leaving work that can be continued. It does not mean that a closed session keeps running, or that a new session automatically knows everything.
 
+### Long runs, hints and the sunset card
+
+**A long run finishes while you are away.** Approve a plan, go to lunch, and the run should not sit at row two waiting to ask about a push. In most products `start-work` now carries an approved plan to the end by itself. A step it may not take alone, such as a push or a publish, is parked and the run goes on with the rest. When it ends you get one list of what waits for you: `lit approve` runs the parked steps, `lit deny` drops them, and each product's README lists the other answers. Two hosts differ. Antigravity CLI gives a hook no way to stop a shell command, so LitGravity tells the model to park and cannot force it; Hermes Agent has no turn-end hook that can continue a turn, so an open run goes on at your next message.
+
+**A prompt without `lit` can still get a hint.** It starts no workflow, but when a request clearly asks for something a skill does, such as plotting a CSV, the model is told which skill may fit, next to "none", and decides for itself. Nothing loads on its own, and a hint rule ships only after it passed an accuracy test on held-out prompts. This is in most products. Grok Build cannot add text to a prompt from a hook, so LitGrok leaves the choice to its project rule.
+
+**An agent can read the install steps itself.** Most installers take `install --agent`, which prints the install guide written for coding agents and changes nothing. That is the text to hand over when you [let a coding agent install it](#let-a-coding-agent-install-it); LitHermes keeps the same prompt in its install guide.
+
+**The card can wear a sunset.** Each product draws its status card in a sunset look where the terminal can show it: on a dark, truecolor terminal, a low sun sits in the space the words leave free. Anywhere else the card stays plain. How much it moves depends on the host. Antigravity CLI repaints only on events, so its sunset holds still between them, LitHermes draws a still one, and in Codex CLI the footer sunset stays off until you turn it on.
+
 ## Commands and hooks
 
 Choose the one product that matches your host. Append `lit` to a prompt where that host supports the bare route; Grok Build uses `/litwork`. Ask for `handoff` to carry the checked result into another session. Use `lit-plan` before work, `/start-work` only for an approved plan, and `/review-work` to inspect the result. `litresearch` is available only in products that document it.
@@ -242,7 +252,7 @@ For Antigravity CLI, execute an approved plan with `lit start plans/<slug>.md`.
 
 Keep your existing configuration and read the selected product's migration guide before replacing an installation. If an ownership check refuses a destination, retain the error and existing files; do not delete state to force a retry.
 
-Use only the diagnostic and removal commands that product documents. **There is no family-wide `doctor` or uninstall command.** In particular, LitGrok has no `doctor` command, and LitOpenCode removal follows its manual guide. Check what happens to customized files before removing anything.
+Use only the diagnostic and removal commands that product documents. **There is no family-wide `doctor` or uninstall command.** LitGrok, for example, has its own `litgrok doctor` and `litgrok uninstall`, while LitOpenCode removal follows its manual guide. Check what happens to customized files before removing anything.
 
 For a problem, follow [Support](SUPPORT.md): include the product and host version, redacted command, expected behavior, and observed output. Installation, skill discovery, and task completion are separate observations. Publishing, destructive actions, and changes to access still require your project's authorization.
 
@@ -279,7 +289,7 @@ No one is listed yet.
 
 ### Documentation
 
-Choose a task before choosing a skill. The [complete skill catalog](docs/skills.md) lets you explore planning, execution, review, research, visualization, English and Korean prose editing, Word and PowerPoint files, diagrams, short films and READMEs, with the requirements for each host. Every product now includes `lit-humanizer`, `lit-docx`, `lit-pptx`, `lit-diagram-drawer`, `lit-typographic-motion` and `readme-studio`. Before they build, `lit-pptx` and `lit-docx` work out who will read the file and choose a look for that reader, from eight for decks and six for documents, and the reply names two others that would also fit. Three newer skills now ship in all seven products: `lit-adhd` (or `lit-rewind`) reads your recent sessions and tells you where each one stands and what to do next, `lit-hijack` brings a technique you read about into one of your own skills, and `lit-schematic` draws P&IDs, apparatus figures and cutaways. A matching skill name does not make it portable between hosts.
+Choose a task before choosing a skill. The [complete skill catalog](docs/skills.md) lets you explore planning, execution, review, research, visualization, English and Korean prose editing, Word and PowerPoint files, diagrams, short films and READMEs, with the requirements for each host. Each product ships a small core that runs the work itself: the `lit` activation, `lit-loop`, `lit-plan`, `start-work`, `review-work`, `litgoal`, `lit-handoff`, `lit-humanizer` and the like. `lit-adhd` (or `lit-rewind`) is part of it and reads your recent sessions to tell you where each one stands and what to do next, and so is `lit-hijack`, which brings a technique you read about into one of your own skills. The skills that make files (decks, documents, figures, interfaces, films and README covers, plus spreadsheets for Claude Code) live in the separate extension pack [wjgoarxiv-skills](https://github.com/wjgoarxiv/wjgoarxiv-skills). Each product keeps a short pointer under the old name, such as `lit-pptx` or `lit-schematic`, that gives you the line to install the extension beside it. A matching skill name does not make it portable between hosts.
 
 The seven product READMEs above explain the actual installation paths, entry points, permissions, optional tools, and limitations. This hub helps you find them; it does not add a shared runtime.
 
