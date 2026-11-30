@@ -114,38 +114,54 @@ test('the catalog lists the new skills at canonical vendor paths without the ret
   assert.ok(inventory.entries.every((entry) => !/(?:^|\/)skills\/lit-recap\/SKILL\.md$/u.test(entry.path)), 'lit-recap is folded into lit-adhd');
 });
 
-test('both hub READMEs lead with the one robot motion cover and expose seven emphasis choices', async () => {
+test('both hub READMEs lead with the sunset motion cover and show the seven product covers', async () => {
   const expected = {
-  "litclaude": "116cd4eeb43b376b4502fc8f1768ea8dcc3252cdb5198e56ee8508d55170e75c",
-  "lithermes": "22cd11187b35caecb1ef125099502adc7045b40b40945452662a476f5c76cb3a",
-  "litcodex": "90099f77838a47c26ebd52fdec8c25a67071345a6c3b2bcbe7324d35d7ebb086",
-  "litopencode": "cd82a5abc42e6e7aff2b08184767372174ad644cad74e1681ab7784ee4a712b3",
-  "litgrok": "7a1eaf59b2292f1b879ab82d53bd645e5c2cafc83189ced49a84f946d83d58c0",
-  "litmuse": "93b900ec51a6f4fb822f7d6590cc1ff7901f0dde142996c38367ca0dd83893a7",
-  "litgravity": "c56c37cc87343632eaca21e4ab1e874522613c15b0435faf48d3b05e5ad8dcb3"
+  "litfamily-cover-motion": "96aab82b87ed188387c2451ce11a05494f09940543feb072efb3a38ba84f6f8a",
+  "litfamily-cover-motion-still": "8dcc6a91f85a2d0747adb2d8aa2e4953ec31fd7f83623d839b34ebd1446d434e",
+  "claude-cover": "4d2c685e8b85aa2af1331d8f8dcc0f81338d61b6bbf834a0cc6b20c41befbc22",
+  "hermes-cover": "914518887a88082528cfcc037ec98daf8679f7f07e69e1bd425c379ff2d143e6",
+  "codex-cover": "e64c82448126ed097bab8e7a33b5fbfb0473e4462feabe47821379f6d80172a4",
+  "opencode-cover": "9d7f730df4c9d75d71c8cf57be4b92ea3b0ad32dda1347603e519cb4b275e12c",
+  "grok-cover": "945576d2e0ad3174a9c4b83e967d5698bd2f3705d10637e24badae168ea81c55",
+  "muse-cover": "22139cdceb5bbcb70faed327c014d7a66e326f1668f86e4f33cdd6df403d7488",
+  "gravity-cover": "81de33ae0477377fd22f50eb65d95be05b6096870a35135001dccc144d35d4a9"
 };
-  const armory = await readFile(new URL('../assets/brand/exports/litfamily-armory.webp', import.meta.url));
-  assert.equal(createHash('sha256').update(armory).digest('hex'), 'eaa94fe07f86deca1bafe7a5b89b64e93c775cc9989e31ea4853d5e1281c05f2');
+  const manifest = JSON.parse(await readFile(new URL('../assets/brand/artifact-manifest.json', import.meta.url), 'utf8'));
+  for (const [slug, hash] of Object.entries(expected)) {
+    const asset = await readFile(new URL(`../assets/brand/exports/${slug}.webp`, import.meta.url));
+    assert.equal(createHash('sha256').update(asset).digest('hex'), hash, `${slug} hash`);
+    assert.equal(manifest.find((item) => item.path === `exports/${slug}.webp`)?.sha256, hash, `${slug} manifest hash`);
+  }
+  const retired = /litfamily-machines\.png|litfamily-armory|litfamily-cover-film|-emphasis\.webp|-ignition-1600|-continuity-1600|ignition-(?:poster|film|demo|motion-still)|family-poster|family-cover\.svg/u;
+  assert.ok(manifest.every((item) => !retired.test(item.path)), 'the manifest lists no robot or Ignition film art');
   for (const name of ['README.md', 'README_ko-KR.md']) {
     const text = await readFile(new URL(`../${name}`, import.meta.url), 'utf8');
     assert.match(text, /^<p align="center"><picture><source media="\(prefers-reduced-motion: reduce\)" srcset="assets\/brand\/exports\/litfamily-cover-motion-still\.webp" \/><img src="assets\/brand\/exports\/litfamily-cover-motion\.webp"/u);
     const header = text.slice(0, text.indexOf('\n# '));
     assert.equal((header.match(/<img /gu) ?? []).length, 1, `${name} shows exactly one picture above the title`);
     assert.ok(header.includes('href="assets/brand/exports/litfamily-cover-motion-still.webp"'), `${name} links the still frame`);
-    assert.ok(header.includes('href="assets/brand/exports/litfamily-cover-film.mp4"'), `${name} links the film with sound`);
-    assert.ok(!text.includes('litfamily-armory.webp'), `${name} no longer shows the static armory cover`);
-    assert.match(text, /litfamily-machines\.png/u);
-    for (const [slug, hash] of Object.entries(expected)) {
-      const asset = await readFile(new URL(`../assets/brand/exports/${slug}-emphasis.webp`, import.meta.url));
-      assert.equal(createHash('sha256').update(asset).digest('hex'), hash, `${slug} cover hash`);
-      assert.ok(text.includes(`assets/brand/exports/${slug}-emphasis.webp`), `${name} exposes ${slug} choice`);
-      assert.ok(text.includes(`https://github.com/wjgoarxiv/${slug}`), `${name} links ${slug} canonical`);
+    assert.doesNotMatch(header, /robot|로봇/u, `${name} cover text describes the sunset cover`);
+    assert.doesNotMatch(text, retired, `${name} shows no robot or Ignition film art`);
+    for (const slug of ['claude', 'hermes', 'codex', 'opencode', 'grok', 'muse', 'gravity']) {
+      assert.ok(text.includes(`assets/brand/exports/${slug}-cover.webp`), `${name} shows the ${slug} cover`);
+      assert.ok(text.includes(`https://github.com/wjgoarxiv/lit${slug}`), `${name} links lit${slug} canonical`);
     }
   }
-  const manifest = JSON.parse(await readFile(new URL('../assets/brand/artifact-manifest.json', import.meta.url), 'utf8'));
-  for (const [slug, hash] of Object.entries({ litfamily: 'eaa94fe07f86deca1bafe7a5b89b64e93c775cc9989e31ea4853d5e1281c05f2', ...expected })) {
-    const entry = manifest.find((item) => item.path === `exports/${slug === 'litfamily' ? 'litfamily-armory' : `${slug}-emphasis`}.webp`);
-    assert.equal(entry?.sha256, hash, `${slug} manifest hash`);
+});
+
+test('the hub showcase shows every product drawing its own screen, then one labelled extension row', async () => {
+  const own = ['claude-inbox', 'codex-hud', 'hermes-goal-card', 'opencode-card-lanes', 'grok-status-line', 'muse-install'];
+  const extension = ['pid-column', 'deck-newsroom', 'docx-report', 'ui-dashboard'];
+  for (const [name, gravity, heading] of [['README.md', 'gravity-adhd', '### Made with the extension pack'], ['README_ko-KR.md', 'gravity-adhd-ko', '### 확장 묶음으로 만든 파일']]) {
+    const text = await readFile(new URL(`../${name}`, import.meta.url), 'utf8');
+    const split = text.indexOf(heading);
+    assert.ok(split > 0, `${name} labels the extension row`);
+    for (const shot of [...own, gravity]) assert.ok(text.slice(0, split).includes(`assets/showcase/${shot}.webp`), `${name} shows ${shot} before the extension row`);
+    const tail = text.slice(split, text.indexOf('\n## ', split));
+    assert.ok(tail.includes('https://github.com/wjgoarxiv/wjgoarxiv-skills'), `${name} points the extension row at the extension pack`);
+    assert.deepEqual([...tail.matchAll(/assets\/showcase\/([a-z-]+)\.webp/gu)].map((match) => match[1]), extension, `${name} keeps one row of four extension pictures`);
+    assert.ok(text.includes('assets/showcase/codex-activation.webp'), `${name} shows the local activation shot`);
+    assert.doesNotMatch(text, /raw\.githubusercontent\.com|lit recap|1\.0\.43/u, `${name} carries no pinned remote screenshot or era label`);
   }
 });
 
@@ -222,17 +238,18 @@ test('new member installation and native registration remain host-specific', asy
   }
 });
 
-test('the catalog and the brand gallery pin the 2026-11-21 released versions', async () => {
-  const expected = { claude: '1.0.59', hermes: '1.0.44', codex: '1.0.44', opencode: '1.0.48', grok: '1.0.39', muse: '0.1.16', gravity: '0.1.13' };
+test('the catalog pins the 2026-11-21 releases and the brand gallery installs the 2026-11-30 releases', async () => {
+  const catalogued = { claude: '1.0.59', hermes: '1.0.44', codex: '1.0.44', opencode: '1.0.48', grok: '1.0.39', muse: '0.1.16', gravity: '0.1.13' };
+  const current = { claude: '1.0.71', hermes: '1.0.52', codex: '1.0.54', opencode: '1.0.58', grok: '1.0.48', muse: '0.1.24', gravity: '0.1.22' };
   const inventory = JSON.parse(await readFile(new URL('../docs/skill-inventory.json', import.meta.url), 'utf8'));
   assert.equal(inventory.state, 'released');
   for (const product of inventory.products) {
-    assert.equal(product.version, expected[product.id]);
+    assert.equal(product.version, catalogued[product.id]);
     assert.equal(product.sourceHistory, 'curated-public');
     assert.equal(product.releaseStatus, undefined);
   }
   const gallery = await readFile(new URL('../assets/brand/gallery.html', import.meta.url), 'utf8');
-  for (const [id, version] of Object.entries(expected)) assert(gallery.includes('@litfamily/lit' + id + '@' + version), 'gallery: ' + id);
+  for (const [id, version] of Object.entries(current)) assert(gallery.includes('@litfamily/lit' + id + '@' + version + ' '), 'gallery: ' + id);
   assert(!gallery.includes('@latest'));
 });
 

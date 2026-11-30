@@ -1,5 +1,5 @@
-<p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/brand/exports/litfamily-cover-motion-still.webp" /><img src="assets/brand/exports/litfamily-cover-motion.webp" width="100%" alt="LitFamily motion cover: seven armored robots power on and wake one by one, then LITFAMILY and KEEP THE WORK LIT. light up." /></picture></p>
-<p align="center"><a href="assets/brand/exports/litfamily-cover-motion-still.webp">View the still frame</a> · <a href="assets/brand/exports/litfamily-cover-film.mp4">Watch the 11-second film with sound</a></p>
+<p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/brand/exports/litfamily-cover-motion-still.webp" /><img src="assets/brand/exports/litfamily-cover-motion.webp" width="100%" alt="LitFamily motion cover: a LIT status card in the sunset look. The word LITFAMILY in large pixel letters over a striped setting sun on a dark sea, the stage path interview, plan, work, review, done at the top, KEEP THE WORK LIT. in the corner, the seven hosts Claude Code, Codex CLI, Hermes Agent, OpenCode, Grok Build, Muse Code and Antigravity listed on either side of the sun, and the seven product names along the bottom row." /></picture></p>
+<p align="center"><a href="assets/brand/exports/litfamily-cover-motion-still.webp">View the still frame</a></p>
 
 # LitFamily
 
@@ -33,11 +33,11 @@ You ask your agent for a feature. It writes the code and says it is finished, an
 
 **[Install](#install) · [What you can make](#what-you-can-make) · [See it work](#see-it-work) · [Quick start](#quick-start) · [Key features](#key-features) · [Commands and hooks](#commands-and-hooks) · [Links](#links) · [한국어](README_ko-KR.md)**
 
-The workflow is the core, and it works on its own. The skills that make finished things (drawings, decks, reports, pages and films) are LitFamily extensions: install the ones you want beside the product you use. Each picture below came from LitClaude and one short typed request, made before those skills moved out. [What you can make](#what-you-can-make) shows the rest, with the request that made each one and how to install its extension.
+The workflow is the core, and it works on its own. While it runs, each product draws the work in its own host: a card that shows where the plan stands and what comes next, a goal that reads done only after its checks pass, and one list at the end for the steps it would not take alone. The pictures below are four of those screens. [What you can make](#what-you-can-make) shows one from every product, then the files the LitFamily extensions make and how to add them.
 
 <table>
-<tr><td width="50%" valign="top"><img src="assets/showcase/pid-column.webp" width="400" alt="P&amp;ID of a distillation column overhead section with ISA tags, a legend and a title block." /><br /><sub>lit-schematic · P&amp;ID</sub></td><td width="50%" valign="top"><img src="assets/showcase/cutaway-reactor.webp" width="400" alt="Isometric cutaway of a jacketed stirred reactor in material colours with Korean callouts." /><br /><sub>lit-schematic · isometric cutaway</sub></td></tr>
-<tr><td width="50%" valign="top"><img src="assets/showcase/architecture.webp" width="400" alt="Food delivery platform architecture with numbered flows in five colours." /><br /><sub>lit-diagram-drawer · architecture</sub></td><td width="50%" valign="top"><img src="assets/showcase/ui-dashboard.webp" width="400" alt="Operations dashboard for a refrigerated truck fleet with figure cards, a bar chart and an excursion list." /><br /><sub>frontend-ui-ux · dashboard</sub></td></tr>
+<tr><td width="50%" valign="top"><img src="assets/showcase/card-threads.webp" width="400" alt="The LIT card in Claude Code: lit-loop paused at GREEN 2/5, start-work running at 3/6 beneath it, and three helper lanes running beside it." /><br /><sub>LitClaude · the LIT card</sub></td><td width="50%" valign="top"><img src="assets/showcase/codex-hud.webp" width="400" alt="The LitCodex card in a terminal window: lit-loop at work 2/5, the next task named, two helper lanes running, context and usage gauges, and a pixel sunset." /><br /><sub>LitCodex · the card in a second window</sub></td></tr>
+<tr><td width="50%" valign="top"><img src="assets/showcase/hermes-goal-card.webp" width="400" alt="The LitHermes goal card: PLAN, RUNS and REVIEW ticked, GATE current, proof 2/3, the run R001 and the gate CLOSED." /><br /><sub>LitHermes · a goal and its gate</sub></td><td width="50%" valign="top"><img src="assets/showcase/grok-status-line.webp" width="400" alt="The LitGrok status card in Grok Build: work 3/7 with the next task named, tests passing, two agents, context, model and branch, and a sunset." /><br /><sub>LitGrok · the status line</sub></td></tr>
 </table>
 
 ## Install
@@ -98,62 +98,17 @@ The same commands appear on each npm page: [`@litfamily/litclaude`](https://www.
 
 ## What you can make
 
-Every picture in this section is a real output of LitClaude, the Claude Code product, made before the content skills moved to the extensions. Where a prompt sits under a picture, that request produced it in a Claude Code session (long ones are cut short with …); where none does, the skill's own engine made it from the example the skill ships with. None of them is a mock-up.
+A LitFamily product makes no slides or reports of its own. What it changes is what your agent shows while it works, and what you find when you come back. Every picture in the first part of this section is a product's own output, captured from a throwaway project: its installer, its hooks, its card or status line and its lit-adhd collector. The last part shows files made by the LitFamily extensions, which you add beside the product when you want them.
 
-The skills that make these files now live in their own repository, [wjgoarxiv-skills](https://github.com/wjgoarxiv/wjgoarxiv-skills), the LitFamily extensions. They moved there on 2026-11-10 so each product could stay small, and you install only the families you need. Each product keeps a short note under the old skill name: ask for a deck and it answers with the line that installs the extension beside your product. On Claude Code that is one plugin per family; every other agent copies one folder made for it. The extensions also work without any LitFamily product.
+### What each product draws itself
 
-| What | Where it comes from today |
-|---|---|
-| `lit-pptx` (decks) | The `decks` extension |
-| `lit-docx` (Word documents) | The `documents` extension |
-| `lit-diagram-drawer`, `lit-schematic` (P&IDs, apparatus figures, cutaways), `lit-scientific-visualization` | The `figures` extension |
-| `frontend-ui-ux`, with `visual-qa` to check the built page | The `design` extension |
-| `lit-typographic-motion`, `readme-studio` | The `video-covers` extension |
-| `lit-adhd`, `lit-hijack` | All seven products |
-| The LIT card with thread rows | LitClaude, in Claude Code's status line |
-
-### Draw it
-
-Equipment, systems and data, each drawn by the skill that knows its rules: ISA-5.1 tags and a title block on a P&ID, material colours on a cutaway, numbered flows on an architecture, error bands on a figure.
+Each host gives a product different room to draw in, so each product shows the work in its own way. Some keep a card under the prompt, some a status line or a second window. Where the host prints no hook text, the product hands its list to the model, which repeats it to you.
 
 <table>
-<tr><td width="50%" valign="top"><img src="assets/showcase/pid-column.webp" width="400" alt="P&amp;ID of a distillation column overhead section: column, shell-and-tube condenser, reflux drum, two reflux pumps, ISA instrument bubbles, a legend column on the right and a title block at the bottom." /><br /><b>lit-schematic</b> · P&amp;ID on one A3 sheet<br /><code>lit draw a detailed P&amp;ID of a distillation column overhead section on one A3 sheet: shell-and-tube overhead condenser, reflux drum, duty and standby reflux pumps, LIC to FIC cascade …</code></td><td width="50%" valign="top"><img src="assets/showcase/cutaway-reactor.webp" width="400" alt="Isometric cutaway of a jacketed stirred batch reactor in material colours: motor on top, steel shell cut open to show the blue liquid, impeller and coil, green legs on a concrete pad, Korean callouts on both sides." /><br /><b>lit-schematic</b> · isometric cutaway<br /><code>lit-schematic 교반식 재킷 회분 반응기(jacketed stirred batch reactor)의 등각 단면 사시도를 그려줘</code></td></tr>
-<tr><td width="50%" valign="top"><img src="assets/showcase/architecture.webp" width="400" alt="Korean architecture diagram of a food delivery platform: client apps, an API gateway, order, payment, dispatch and tracking services, Kafka, PostgreSQL and Redis, with numbered request flows in five colours and a legend." /><br /><b>lit-diagram-drawer</b> · system architecture<br /><code>lit-diagram-drawer 음식 배달 플랫폼의 시스템 아키텍처 다이어그램을 그려줘</code></td><td width="50%" valign="top"><img src="assets/showcase/isotherm-figure.webp" width="400" alt="Two-panel figure: (a) CO2 uptake against pressure at 273, 298 and 323 K with replicate markers, Langmuir fits and an inset; (b) isosteric heat against loading with a 95% interval band." /><br /><b>lit-scientific-visualization</b> · two-panel journal figure<br /><code>/litclaude:lit-scientific-visualization 현재 폴더의 data.csv(세 온도에서 측정한 CO2 흡착 등온선, 반복 2회)를 논문용 그림으로 만들어줘</code></td></tr>
-<tr><td width="50%" valign="top"><img src="assets/showcase/optics-bench.webp" width="400" alt="Isometric optical bench: a He-Ne laser, beam expander, two mirrors, a beam splitter, a lens, the sample and two photodetectors, with the orange beam path and labelled callouts." /><br /><b>lit-schematic</b> · apparatus figure<br /><code>lit 레이저 광학 벤치 실험 장치를 저널 double column 그림 한 장으로 그려줘 …</code></td><td width="50%" valign="top"><img src="assets/showcase/cutaway-loop.webp" width="400" alt="Animated cutaway of a stirred autoclave: the parts assemble, the impeller turns and coolant flows through the internal coil." /><br /><b>lit-schematic</b> · cutaway as a loop<br /><code>lit … 오토클레이브 컷어웨이를 짧은 루프 모션 영상으로 만들어줘: 분해된 부품이 조립되고, 임펠러가 돌고, 냉각수가 코일을 따라 흐르게</code></td></tr>
-</table>
-
-### Present it
-
-Name a style, or let lit-pptx choose one from thirteen. Every deck has native, editable charts and KPI rows, Pretendard embedded, and passed a gate for overflow, contrast and empty slides.
-
-<table>
-<tr><td width="50%" valign="top"><img src="assets/showcase/deck-newsroom.webp" width="400" alt="Contact sheet of a ten-slide newsroom-style deck: black masthead bands, an orange data series, bar and line charts and big figures." /><br /><b>lit-pptx</b> · newsroom, 10 slides<br /><code>lit 우리 구 주민에게 보여줄 2026년 대중교통 이용 데이터 브리핑 발표자료 10장, 뉴스룸 스타일로</code></td><td width="50%" valign="top"><img src="assets/showcase/deck-neo.webp" width="400" alt="Contact sheet of a ten-slide neo-brutalism pitch deck: blue and yellow blocks, thick outlines, hard shadows and large bold numbers." /><br /><b>lit-pptx</b> · neo-brutalism pitch<br /><code>lit 신규 서비스 투자 피칭 덱 10장, 네오 브루탈리즘 스타일로. 글자와 숫자는 크고 굵게</code></td></tr>
-<tr><td width="50%" valign="top"><img src="assets/showcase/deck-themes.webp" width="400" alt="Grid of the same deck in thirteen tonalities, one row per tonality, from light paper styles to dark night and teal themes." /><br /><b>lit-pptx</b> · one deck, 13 tonalities<br /><sub>The same sample deck rendered by the engine in all thirteen tonalities, from paper and newsroom to riso, night and ledger.</sub></td></tr>
-</table>
-
-### Write it
-
-lit-docx writes a Word file you can keep editing: a cover, key figures with their basis, tables with right-aligned numbers and a decision box, then renders the pages and looks at them before it hands the file over.
-
-<table>
-<tr><td width="50%" valign="top"><img src="assets/showcase/docx-report.webp" width="400" alt="Three pages of a Korean operations report: a title page with three key figures and an approval box, then pages with ruled tables and numbered sections." /><br /><b>lit-docx</b> · Korean report, Report tonality<br /><sub>Built from the skill's bundled example <code>references/examples/01-report-ko.md</code> by its own converter; the layout gate passed.</sub></td><td width="50%" valign="top"><img src="assets/showcase/docx-mix.webp" width="400" alt="Pages from an English quarterly support report and a Korean pilot-project proposal, each with its own cover treatment." /><br /><b>lit-docx</b> · English report and a proposal<br /><sub>Two more bundled examples: <code>07-report-en.md</code> (Report) and <code>04-proposal-ko.md</code> (Proposal).</sub></td></tr>
-</table>
-
-### Build it
-
-frontend-ui-ux locks a house style before it writes markup, builds the page, then opens it at several widths and reviews its own screenshots. readme-studio does the same for a project cover.
-
-<table>
-<tr><td width="50%" valign="top"><img src="assets/showcase/ui-dashboard.webp" width="400" alt="Coldline operations dashboard: four figure cards (on-time rate 91.7%, five temperature excursions, trucks on the road, deliveries), a planned-versus-delivered bar chart with a now marker and an excursion list." /><br /><b>frontend-ui-ux</b> · operations dashboard<br /><code>Build the operations dashboard for Coldline, a regional delivery company that runs a fleet of refrigerated trucks. …</code></td><td width="50%" valign="top"><img src="assets/showcase/ui-landing-neo.webp" width="400" alt="Ledgerline landing page on lavender: a huge black headline, yellow buttons, and an invoice card and a fee-budget card with thick outlines and hard shadows." /><br /><b>frontend-ui-ux</b> · landing page, neo-brutalism<br /><code>Build the marketing landing page for Ledgerline … Make it neo-brutalism: loud, friendly, bold outlines and hard shadows.</code></td></tr>
-<tr><td width="50%" valign="top"><img src="assets/showcase/ui-landing-brutalist.webp" width="400" alt="Ledgerline landing page as a spec sheet: a grid background, a stacked capital headline, and a project monitor panel reading 115% over budget." /><br /><b>frontend-ui-ux</b> · landing page, computational brutalism<br /><code>Build the marketing landing page for Ledgerline … Make it retro-futurist computational brutalism: raw, mechanical, like an instrument or a spec sheet.</code></td><td width="50%" valign="top"><img src="assets/showcase/readme-cover.webp" width="400" alt="Dark README cover for a sample project, hydrate-kit: a label line, a large outlined title, an orange rule and a subtitle over a blurred reactor drawing, with a pixel notebook motif on the right." /><br /><b>readme-studio</b> · README cover<br /><sub>The skill's HyperFrames cover template with every letter outlined by its own type tool, for a sample project.</sub></td></tr>
-</table>
-
-### Film it
-
-lit-typographic-motion writes a treatment first, then renders the film frame by frame with a sound bed and checks flashes, legibility and the loop seam. The prompt below names no tool and never asks for a dense look; the layering, colour and sound came from the defaults.
-
-<table>
-<tr><td width="50%" valign="top"><img src="assets/showcase/film-hero.webp" width="400" alt="Poster frame of the film: a glowing flame keycap on a dark teal field of keys, the word LitClaude, and a stage bar reading PROMPT, PLAN, WORK 2/2, REVIEW and DONE." /><br /><b>lit-typographic-motion</b> · 13-second hero film, poster<br /><code>lit LitClaude 히어로 영상 13초짜리 만들어줘. LIT 불꽃 키가 주인공으로, 프롬프트 → 계획 → 작업 → 리뷰 → 완료로 lit-loop가 돌아가는 세계를 고퀄리티 3D로 보여줘.</code></td><td width="50%" valign="top"><img src="assets/showcase/film-frames.webp" width="400" alt="Twelve frames of the hero film in a grid: the keycap lights up, Korean captions for each stage appear, and the last row lands on the LitClaude title." /><br /><b>lit-typographic-motion</b> · frames from the same film<br /><sub>Twelve frames of that film, from the dark opening to the LitClaude title.</sub></td></tr>
+<tr><td width="50%" valign="top"><img src="assets/showcase/claude-inbox.webp" width="400" alt="End-of-run list in Claude Code: start-work is waiting on you; waiting row 4, bump to 0.3.1, tag and publish; four parked steps npm version patch, git tag v0.3.1, npm publish --access public and git push origin main --tags; answers lit approve x, lit deny, lit skip-row and lit pause." /><br /><b>LitClaude</b> · the end-of-run list<br /><sub>A planned run parks a bump, a tag, a publish and a push instead of running them, and hands you one list with the answers that settle it.</sub></td><td width="50%" valign="top"><img src="assets/showcase/codex-hud.webp" width="400" alt="The LitCodex card in a terminal window titled litcodex hud: lit-loop with interview and plan ticked and work 2/5 current, task 2/5 with the next task Handle escaped quotes inside a quoted field, two helper lanes running, a Bash step, context 23%, 5h 31%, 1w 58%, branch main, and a pixel sunset." /><br /><b>LitCodex</b> · the card in a second window<br /><sub><code>litcodex hud</code> draws the plan's stage, the next task, two helper lanes and the context and usage gauges.</sub></td></tr>
+<tr><td width="50%" valign="top"><img src="assets/showcase/hermes-goal-card.webp" width="400" alt="The LitHermes goal card after /lit-loop: PLAN, RUNS and REVIEW ticked, GATE current, proof 2/3 with the next criterion C003 still pending, the goal Keep commas inside quoted CSV fields, run R001 ticked, and gate CLOSED." /><br /><b>LitHermes</b> · a goal and its gate<br /><sub>Done waits until each criterion has a signed test run behind it. Two of three are proven here, so the gate stays closed.</sub></td><td width="50%" valign="top"><img src="assets/showcase/opencode-card-lanes.webp" width="400" alt="The LitOpenCode LIT card mid-run: stage track at work, task one of three with the next task named, three lanes in parallel, context and plan windows, and a sunset." /><br /><b>LitOpenCode</b> · the card under the prompt<br /><sub>The stage track, the task and the next one, three lanes in parallel, and how full the context and plan windows are.</sub></td></tr>
+<tr><td width="50%" valign="top"><img src="assets/showcase/grok-status-line.webp" width="400" alt="The LitGrok status card in a Grok Build session: the LIT pill and litwork on the top edge, the stage map with plan ticked and work 3/7 lit, the next task named, skills litwork and tests passing, two agents, context, model and branch on the bottom edge, and a half-sunk sun with stars." /><br /><b>LitGrok</b> · the status line<br /><sub>A framed card under the prompt: the task gauge with the next task, the tests that pass, two agents and the tool running now.</sub></td><td width="50%" valign="top"><img src="assets/showcase/muse-install.webp" width="400" alt="The LitMuse install question: Approvals [y/N] under a LIT 1/2 pill. Muse runs plugin hooks and agents only after you approve them; Yes approves these 21 (10 hooks, 11 agents) now, No prints the commands for later. Yes and No buttons, with No as the default." /><br /><b>LitMuse</b> · install, approve once<br /><sub>Muse runs plugin hooks and agents only after you approve them, so the installer asks once, with No as the default.</sub></td></tr>
+<tr><td width="50%" valign="top"><img src="assets/showcase/gravity-adhd.webp" width="400" alt="lit adhd in an agy window: Since 08:07, 0 finished, 1 waiting on you; Do now: answer the question in greet-cli; Type: nothing, answer in greet-cli; why and what happens if not; Read 2/2 sessions." /><br /><b>LitGravity</b> · back after a break<br /><code>lit adhd</code><br /><sub>The one thing to do now, what to type and why: here, a question that waits in another conversation.</sub></td><td width="50%" valign="top"></td></tr>
 </table>
 
 ### Keep track of it
@@ -173,12 +128,28 @@ Point <code>lit hijack</code> at an article, a post, a PDF or a repository and n
 <tr><td width="50%" valign="top"><img src="assets/showcase/hijack-report.webp" width="400" alt="The port report: five mechanisms taken with their parity results (2/2 new runs against 0/2 old), six left with reasons, a provenance table marking the source ideas-only, and exposure, credit and review-by sections." /><br /><b>lit-hijack</b> · port report<br /><code>lit hijack https://x.com/… into .claude/skills/promo-brief</code></td><td width="50%" valign="top"><img src="assets/showcase/hijack-ab.webp" width="400" alt="Contact sheet of four promo briefs side by side, two from the old skill and two from the new one, with the new briefs carrying takeaway, real assets, timed scenes and reject-if sections." /><br /><b>lit-hijack</b> · old skill against new<br /><sub>The proof: two runs of the old skill beside two of the new one on the same prompt. The old briefs invent product features; the new ones ask instead.</sub></td></tr>
 </table>
 
+### Made with the extension pack
+
+The pictures below are files, not screens, and the products do not make them. They come from the LitFamily extensions in their own repository, [wjgoarxiv-skills](https://github.com/wjgoarxiv/wjgoarxiv-skills). The skills moved there on 2026-11-10 so each product could stay small, and you install only the families you need. Each product keeps a short note under the old skill name: ask for a deck and it answers with the line that installs the extension beside your product. On Claude Code that is one plugin per family; every other agent copies one folder made for it. The extensions also work without any LitFamily product. [Add the extension pack](https://github.com/wjgoarxiv/wjgoarxiv-skills#quick-start) to make files like these.
+
+| What | Where it comes from today |
+|---|---|
+| `lit-pptx` (decks) | The `decks` extension |
+| `lit-docx` (Word documents) | The `documents` extension |
+| `lit-diagram-drawer`, `lit-schematic` (P&IDs, apparatus figures, cutaways), `lit-scientific-visualization` | The `figures` extension |
+| `frontend-ui-ux`, with `visual-qa` to check the built page | The `design` extension |
+| `lit-typographic-motion`, `readme-studio` | The `video-covers` extension |
+
+<table>
+<tr><td width="25%" valign="top"><img src="assets/showcase/pid-column.webp" width="200" alt="P&amp;ID of a distillation column overhead section: column, shell-and-tube condenser, reflux drum, two reflux pumps, ISA instrument bubbles, a legend column on the right and a title block at the bottom." /><br /><b>lit-schematic</b> · P&amp;ID</td><td width="25%" valign="top"><img src="assets/showcase/deck-newsroom.webp" width="200" alt="Contact sheet of a ten-slide newsroom-style deck: black masthead bands, an orange data series, bar and line charts and big figures." /><br /><b>lit-pptx</b> · newsroom deck</td><td width="25%" valign="top"><img src="assets/showcase/docx-report.webp" width="200" alt="Three pages of a Korean operations report: a title page with three key figures and an approval box, then pages with ruled tables and numbered sections." /><br /><b>lit-docx</b> · Korean report</td><td width="25%" valign="top"><img src="assets/showcase/ui-dashboard.webp" width="200" alt="Coldline operations dashboard: four figure cards, a planned-versus-delivered bar chart with a now marker and an excursion list." /><br /><b>frontend-ui-ux</b> · dashboard</td></tr>
+</table>
+
 ## See it work
 
 <!-- demo-gif -->
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wjgoarxiv/litcodex/f7107e147185af19cb020de6a1051aa9fbfdd8c4/docs/assets/screens/screen-lit-ignited-dark.webp" /><img src="https://raw.githubusercontent.com/wjgoarxiv/litcodex/f7107e147185af19cb020de6a1051aa9fbfdd8c4/docs/assets/screens/screen-lit-ignited-light.webp" width="548" alt="A Codex terminal window with three prompts. &quot;lit add input validation to the signup form&quot; is followed by &quot;Hook ·&quot;, a five-row LIT mark and &quot;🔥 LIT IGNITED · lit-loop 🔥&quot;. &quot;handoff&quot; is followed by the same mark and &quot;🔥 LIT IGNITED · lit-handoff 🔥&quot;. &quot;lit recap&quot; is followed by the mark and &quot;🔥 LIT IGNITED · lit-recap 🔥&quot;." /></picture></p>
+<p align="center"><img src="assets/showcase/codex-activation.webp" width="548" alt="A Codex terminal window. After the prompt lit loop make the CSV parser keep commas inside quoted fields come the LIT mark, the line LIT IGNITED · lit-loop, the question Set goal for this lit-loop: /goal npm test exits 0 and this is done (yes / no) with what each answer does, and then the LIT card: interview and plan ticked, work 2/5 current, and the plan's rows, one ticked, one in progress and one waiting." /></p>
 
-This is LitCodex in a Codex CLI session. Each request that begins with `lit` or `handoff` is answered with the LIT mark and the name of the workflow that took it, so you can tell at a glance which mode is running. The third prompt uses the older spelling of the session recap, which is now `lit adhd recap`. The other products greet you in their own host's way, and each product README shows its own screens.
+This is LitCodex in a Codex CLI session. A request that begins with `lit` is answered with the LIT mark and the name of the workflow that took it, so you can tell at a glance which mode is running. In a project with a test command it also offers a goal you accept with one word, and the card under it lists the plan's own rows. The other products greet you in their own host's way, and each product README shows its own screens.
 
 ## Quick start
 
@@ -329,47 +300,24 @@ flowchart TB
 
 These are seven independent alternatives to install. Products do not share a runtime or depend on one another. The diagram summarizes the workflow; commands, permissions, and record formats remain specific to each host.
 
-### Product editorial cues
+### Product covers
+
+Each product's cover is a status card in the sunset look, caught in the middle of a run, with that product's name lit in the bottom row. The card is drawn after the one the product shows while it works, so the cover already tells you what your session will look like. Pick the one for the agent you use.
 
 <table>
-<tr><td><a href="https://github.com/wjgoarxiv/litclaude"><img src="assets/brand/exports/litclaude-emphasis.webp" width="180" alt="LitClaude emphasis cover" /></a><br /><strong>LitClaude</strong><br />on npm</td>
-<td><a href="https://github.com/wjgoarxiv/lithermes"><img src="assets/brand/exports/lithermes-emphasis.webp" width="180" alt="LitHermes emphasis cover" /></a><br /><strong>LitHermes</strong><br />on npm</td></tr>
-<tr><td><a href="https://github.com/wjgoarxiv/litcodex"><img src="assets/brand/exports/litcodex-emphasis.webp" width="180" alt="LitCodex emphasis cover" /></a><br /><strong>LitCodex</strong><br />on npm</td>
-<td><a href="https://github.com/wjgoarxiv/litopencode"><img src="assets/brand/exports/litopencode-emphasis.webp" width="180" alt="LitOpenCode emphasis cover" /></a><br /><strong>LitOpenCode</strong><br />on npm</td></tr>
-<tr><td><a href="https://github.com/wjgoarxiv/litgrok"><img src="assets/brand/exports/litgrok-emphasis.webp" width="180" alt="LitGrok emphasis cover" /></a><br /><strong>LitGrok</strong><br />on npm</td>
-<td><a href="https://github.com/wjgoarxiv/litmuse"><img src="assets/brand/exports/litmuse-emphasis.webp" width="180" alt="LitMuse emphasis cover" /></a><br /><strong>LitMuse</strong><br />on npm</td></tr>
-<tr><td><a href="https://github.com/wjgoarxiv/litgravity"><img src="assets/brand/exports/litgravity-emphasis.webp" width="180" alt="LitGravity emphasis cover" /></a><br /><strong>LitGravity</strong><br />on npm</td></tr>
+<tr><td width="50%" valign="top"><a href="https://github.com/wjgoarxiv/litclaude"><img src="assets/brand/exports/claude-cover.webp" width="400" alt="LitClaude cover: its LIT status card in the sunset look, a start-work run at task 3/7, one lane running and two waiting, the word LITFAMILY over a setting sun, and CLAUDE lit in the bottom row of product names." /></a><br /><strong>LitClaude</strong> · Claude Code<br /><sub>a start-work run at task 3/7, one lane running and two waiting</sub></td><td width="50%" valign="top"><a href="https://github.com/wjgoarxiv/litcodex"><img src="assets/brand/exports/codex-cover.webp" width="400" alt="LitCodex cover: its LIT status card in the sunset look, start-work at work 2/5 in litcodex hud, with three lanes, the word LITFAMILY over a setting sun, and CODEX lit in the bottom row of product names." /></a><br /><strong>LitCodex</strong> · Codex CLI<br /><sub>start-work at work 2/5 in <code>litcodex hud</code>, with three lanes</sub></td></tr>
+<tr><td width="50%" valign="top"><a href="https://github.com/wjgoarxiv/lithermes"><img src="assets/brand/exports/hermes-cover.webp" width="400" alt="LitHermes cover: its LIT status card in the sunset look, a lit-loop goal at proof 2/3, with the gate closed, the word LITFAMILY over a setting sun, and HERMES lit in the bottom row of product names." /></a><br /><strong>LitHermes</strong> · Hermes Agent<br /><sub>a lit-loop goal at proof 2/3, with the gate closed</sub></td><td width="50%" valign="top"><a href="https://github.com/wjgoarxiv/litopencode"><img src="assets/brand/exports/opencode-cover.webp" width="400" alt="LitOpenCode cover: its LIT status card in the sunset look, lit-loop at criterion 2/5, with the criteria listed, the word LITFAMILY over a setting sun, and OPENCODE lit in the bottom row of product names." /></a><br /><strong>LitOpenCode</strong> · OpenCode<br /><sub>lit-loop at criterion 2/5, with the criteria listed</sub></td></tr>
+<tr><td width="50%" valign="top"><a href="https://github.com/wjgoarxiv/litgrok"><img src="assets/brand/exports/grok-cover.webp" width="400" alt="LitGrok cover: its LIT status card in the sunset look, litwork at work 3/7, with two agents and 12 tests passing, the word LITFAMILY over a setting sun, and GROK lit in the bottom row of product names." /></a><br /><strong>LitGrok</strong> · Grok Build<br /><sub>litwork at work 3/7, with two agents and 12 tests passing</sub></td><td width="50%" valign="top"><a href="https://github.com/wjgoarxiv/litmuse"><img src="assets/brand/exports/muse-cover.webp" width="400" alt="LitMuse cover: its LIT status card in the sunset look, start-work at task 1/3 in litmuse status --card, with two lanes, the word LITFAMILY over a setting sun, and MUSE lit in the bottom row of product names." /></a><br /><strong>LitMuse</strong> · Muse Code<br /><sub>start-work at task 1/3 in <code>litmuse status --card</code>, with two lanes</sub></td></tr>
+<tr><td width="50%" valign="top"><a href="https://github.com/wjgoarxiv/litgravity"><img src="assets/brand/exports/gravity-cover.webp" width="400" alt="LitGravity cover: its LIT status card in the sunset look, start-work at plan 1/3, with the last tools it used, the word LITFAMILY over a setting sun, and GRAVITY lit in the bottom row of product names." /></a><br /><strong>LitGravity</strong> · Antigravity CLI<br /><sub>start-work at plan 1/3, with the last tools it used</sub></td><td width="50%" valign="top"></td></tr>
 </table>
 
-[![Ignition motion poster](assets/brand/exports/ignition-poster.png)](assets/brand/exports/ignition-film.mp4)
-
-## Practical routes and editorial cues
+## Practical routes
 
 Use these routes only through the product and host you selected. `lit` starts the work loop where the host supports the bare route; `handoff` records the checked result and next step; `lit-plan` lays out an approved path; `/start-work` executes that approved plan; `/review-work` inspects the result; and `litresearch` is available only when the selected product documents it. Grok Build documents `/litwork` as its explicit entry. Each route has a product-specific host limit: this hub only explains the choices and does not execute them, install a runtime, or make unsupported routes available.
 
-<table>
-<tr><td><strong>LitClaude</strong><br /><img src="assets/brand/exports/litclaude-ignition-1600.webp" width="100%" alt="LitClaude ignition apparatus" /><img src="assets/brand/exports/litclaude-continuity-1600.webp" width="100%" alt="LitClaude continuity apparatus" /></td>
-<td><strong>LitHermes</strong><br /><img src="assets/brand/exports/lithermes-ignition-1600.webp" width="100%" alt="LitHermes ignition apparatus" /><img src="assets/brand/exports/lithermes-continuity-1600.webp" width="100%" alt="LitHermes continuity apparatus" /></td></tr>
-<tr><td><strong>LitCodex</strong><br /><img src="assets/brand/exports/litcodex-ignition-1600.webp" width="100%" alt="LitCodex ignition apparatus" /><img src="assets/brand/exports/litcodex-continuity-1600.webp" width="100%" alt="LitCodex continuity apparatus" /></td>
-<td><strong>LitOpenCode</strong><br /><img src="assets/brand/exports/litopencode-ignition-1600.webp" width="100%" alt="LitOpenCode ignition apparatus" /><img src="assets/brand/exports/litopencode-continuity-1600.webp" width="100%" alt="LitOpenCode continuity apparatus" /></td></tr>
-<tr><td><strong>LitGrok</strong><br /><img src="assets/brand/exports/litgrok-ignition-1600.webp" width="100%" alt="LitGrok ignition apparatus" /><img src="assets/brand/exports/litgrok-continuity-1600.webp" width="100%" alt="LitGrok continuity apparatus" /></td>
-<td><strong>LitMuse</strong><br /><img src="assets/brand/exports/litmuse-ignition-1600.webp" width="100%" alt="LitMuse ignition apparatus" /><img src="assets/brand/exports/litmuse-continuity-1600.webp" width="100%" alt="LitMuse continuity apparatus" /></td></tr>
-<tr><td><strong>LitGravity</strong><br /><img src="assets/brand/exports/litgravity-ignition-1600.webp" width="100%" alt="LitGravity ignition apparatus" /><img src="assets/brand/exports/litgravity-continuity-1600.webp" width="100%" alt="LitGravity continuity apparatus" /></td></tr>
-</table>
-
-## LITFAMILY
-
-![Seven armored machines representing Claude, Hermes, Codex, OpenCode, Grok, Muse, and Gravity](docs/assets/litfamily-machines.png)
-
-Claude, Hermes, Codex, OpenCode, Grok, Muse, and Gravity, pictured as seven armored machines. Choose the product for the tool you use. This is an editorial illustration of the family, not a screenshot of the software.
-
 ## See the mark
 
-[![Ignition motion graphic: signal, interlocking symbol, and Plan / Build / Verify](assets/brand/exports/ignition-poster.png)](assets/brand/exports/ignition-film.mp4)
-
-[Play the 10-second film](assets/brand/exports/ignition-film.mp4) · [Animated GIF](assets/brand/exports/ignition-demo.gif) · [Static poster](assets/brand/exports/ignition-poster.png) · [Brand gallery](assets/brand/gallery.html)
-
-An authored motion graphic illustrates the LitFamily workflow. It is a brand demonstration, not a recording of installation or host execution. The animated GIF and the 10-second film are linked above.
+The ASCII LIT mark below is plain text, so you can copy it into a terminal or a file. The [brand gallery](assets/brand/gallery.html) collects the covers, icons and social cards.
 
 <p align="center"><img src="assets/brand/readme/ascii-readme.svg" width="300" alt="LIT ASCII B mark" /></p>
 
@@ -392,15 +340,8 @@ An authored motion graphic illustrates the LitFamily workflow. It is a brand dem
 </details>
 
 <p align="center">
-<a href="docs/skills.md"><img src="assets/brand/readme/lucide-book-open.svg" width="16" alt="" /> Docs</a> &nbsp; <a href="assets/brand/exports/ignition-film.mp4"><img src="assets/brand/readme/lucide-play.svg" width="16" alt="" /> Ignition</a> &nbsp; <a href="LICENSE"><img src="assets/brand/readme/lucide-shield-check.svg" width="16" alt="" /> MIT</a>
+<a href="docs/skills.md"><img src="assets/brand/readme/lucide-book-open.svg" width="16" alt="" /> Docs</a> &nbsp; <a href="LICENSE"><img src="assets/brand/readme/lucide-shield-check.svg" width="16" alt="" /> MIT</a>
 </p>
-
-<details>
-<summary>Ignition cover</summary>
-
-![LitFamily Ignition interlocking mark, orange, lime and ivory on navy](assets/brand/exports/family-cover.svg)
-
-</details>
 
 
 </details>

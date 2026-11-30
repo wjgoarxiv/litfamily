@@ -1,5 +1,5 @@
-<p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/brand/exports/litfamily-cover-motion-still.webp" /><img src="assets/brand/exports/litfamily-cover-motion.webp" width="100%" alt="LitFamily 모션 커버: 일곱 로봇이 차례로 켜지고 깨어난 뒤 LITFAMILY와 KEEP THE WORK LIT. 문구가 밝아지는 영상" /></picture></p>
-<p align="center"><a href="assets/brand/exports/litfamily-cover-motion-still.webp">정지 프레임 보기</a> · <a href="assets/brand/exports/litfamily-cover-film.mp4">소리와 함께 11초 영상 보기</a></p>
+<p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/brand/exports/litfamily-cover-motion-still.webp" /><img src="assets/brand/exports/litfamily-cover-motion.webp" width="100%" alt="LitFamily 모션 커버: 석양 모양의 LIT 상태 카드. 어두운 바다 위로 줄무늬 해가 지는 그림 앞에 큰 픽셀 글자 LITFAMILY가 있고, 위쪽에 interview, plan, work, review, done 단계 표시와 모서리의 KEEP THE WORK LIT. 문구, 해 양옆에 일곱 호스트 Claude Code, Codex CLI, Hermes Agent, OpenCode, Grok Build, Muse Code, Antigravity, 맨 아래 줄에 일곱 제품 이름이 있다." /></picture></p>
+<p align="center"><a href="assets/brand/exports/litfamily-cover-motion-still.webp">정지 프레임 보기</a></p>
 
 # LitFamily
 
@@ -33,11 +33,11 @@
 
 **[설치](#설치) · [작업 예시](#이런-걸-만들-수-있어요) · [실제 화면](#실제-화면) · [빠른 시작](#빠른-시작) · [주요 기능](#주요-기능) · [명령과 훅](#명령과-훅) · [링크](#링크) · [English](README.md)**
 
-작업 흐름이 핵심이고, 이것만으로도 따로 돌아갑니다. 도면, 발표자료, 보고서, 웹 페이지, 영상 같은 완성된 결과물을 만드는 스킬은 LitFamily 확장입니다. 쓰는 제품 옆에 필요한 것만 골라 설치하면 됩니다. 아래 그림은 이 스킬들이 확장으로 옮겨 가기 전에 LitClaude에 짧은 요청 하나를 입력해 나온 결과입니다. 나머지 결과와 확장 설치 방법은 [이런 걸 만들 수 있어요](#이런-걸-만들-수-있어요)에 요청과 함께 모아 두었습니다.
+작업 흐름이 핵심이고, 이것만으로도 따로 돌아갑니다. 작업이 도는 동안 제품마다 자기 호스트 안에 그 작업을 그려 보여 줍니다. 계획이 어디까지 왔고 다음은 무엇인지 보여 주는 카드, 확인을 통과해야만 완료로 바뀌는 목표, 혼자 실행하지 않은 단계를 마지막에 모아 주는 목록 하나입니다. 아래 그림은 그런 화면 네 개입니다. [이런 걸 만들 수 있어요](#이런-걸-만들-수-있어요)에서 일곱 제품의 화면을 하나씩 보고, 이어서 LitFamily 확장이 만드는 파일과 설치 방법을 볼 수 있습니다.
 
 <table>
-<tr><td width="50%" valign="top"><img src="assets/showcase/pid-column.webp" width="400" alt="ISA 태그, 범례, 표제란이 있는 증류탑 탑정부 P&amp;ID." /><br /><sub>lit-schematic · P&amp;ID</sub></td><td width="50%" valign="top"><img src="assets/showcase/cutaway-reactor.webp" width="400" alt="재질별 색과 한국어 지시선이 붙은 재킷 교반 반응기의 등각 컷어웨이." /><br /><sub>lit-schematic · 등각 컷어웨이</sub></td></tr>
-<tr><td width="50%" valign="top"><img src="assets/showcase/architecture.webp" width="400" alt="다섯 가지 색의 번호 붙은 흐름으로 그린 음식 배달 플랫폼 아키텍처." /><br /><sub>lit-diagram-drawer · 아키텍처</sub></td><td width="50%" valign="top"><img src="assets/showcase/ui-dashboard.webp" width="400" alt="수치 카드, 막대 차트, 온도 이탈 목록이 있는 냉장 트럭 운영 대시보드." /><br /><sub>frontend-ui-ux · 대시보드</sub></td></tr>
+<tr><td width="50%" valign="top"><img src="assets/showcase/card-threads.webp" width="400" alt="Claude Code의 LIT 카드. GREEN 2/5에서 멈춘 lit-loop, 그 아래 3/6으로 도는 start-work, 옆에서 함께 도는 도우미 레인 세 개가 보인다." /><br /><sub>LitClaude · LIT 카드</sub></td><td width="50%" valign="top"><img src="assets/showcase/codex-hud.webp" width="400" alt="터미널 창의 LitCodex 카드. work 2/5의 lit-loop, 다음 작업 이름, 도는 중인 도우미 레인 두 개, 컨텍스트와 사용량 게이지, 픽셀 석양이 있다." /><br /><sub>LitCodex · 별도 창의 카드</sub></td></tr>
+<tr><td width="50%" valign="top"><img src="assets/showcase/hermes-goal-card.webp" width="400" alt="LitHermes 목표 카드. PLAN, RUNS, REVIEW에 체크, GATE 진행 중, proof 2/3, 실행 R001, gate CLOSED가 보인다." /><br /><sub>LitHermes · 목표와 관문</sub></td><td width="50%" valign="top"><img src="assets/showcase/grok-status-line.webp" width="400" alt="Grok Build의 LitGrok 상태 카드. 다음 작업 이름이 붙은 work 3/7, 통과한 테스트, 에이전트 두 개, 컨텍스트·모델·브랜치, 석양이 있다." /><br /><sub>LitGrok · 상태 표시줄</sub></td></tr>
 </table>
 
 ## 설치
@@ -98,62 +98,17 @@ LitClaude는 두 경로 가운데 하나만 골라 계속 쓰세요. 같은 플�
 
 ## 이런 걸 만들 수 있어요
 
-이 절의 그림은 모두 Claude Code용 제품인 LitClaude가 실제로 만든 결과로, 콘텐츠 스킬이 확장으로 옮겨 가기 전에 만들었습니다. 그림 밑에 프롬프트가 있으면 Claude Code 세션에서 그 요청으로 만든 것이고(긴 요청은 …로 줄였습니다), 없으면 스킬의 엔진이 스킬에 함께 들어 있는 예시로 만든 것입니다. 꾸며 낸 시안은 하나도 없습니다.
+LitFamily 제품이 직접 발표자료나 보고서를 만들지는 않습니다. 대신 에이전트가 일하는 동안 보여 주는 화면과, 자리를 비웠다 돌아왔을 때 보게 되는 내용이 달라집니다. 이 절 앞부분의 그림은 모두 제품이 직접 그린 화면으로, 버려도 되는 프로젝트에서 설치 프로그램, 훅, 카드나 상태 표시줄, lit-adhd 수집기를 돌려 담았습니다. 마지막 부분은 LitFamily 확장이 만든 파일입니다. 확장은 필요할 때 제품 옆에 따로 설치합니다.
 
-이런 파일을 만드는 스킬은 이제 따로 떨어진 저장소 [wjgoarxiv-skills](https://github.com/wjgoarxiv/wjgoarxiv-skills), 곧 LitFamily 확장에 있습니다. 2026-11-10에 제품을 가볍게 두려고 그쪽으로 옮겼고, 필요한 묶음만 골라 설치하면 됩니다. 제품마다 원래 스킬 이름으로 짧은 안내를 남겨 두었습니다. 발표자료를 부탁하면 그 안내가 쓰는 제품 옆에 확장을 설치하는 명령 한 줄을 알려 줍니다. Claude Code에서는 묶음마다 플러그인 하나를 설치하고, 다른 에이전트는 자기에게 맞춘 폴더 하나를 복사합니다. 확장은 LitFamily 제품 없이도 돌아갑니다.
+### 제품마다 직접 그리는 화면
 
-| 무엇 | 지금 받는 곳 |
-|---|---|
-| `lit-pptx`(발표자료) | `decks` 확장 |
-| `lit-docx`(워드 문서) | `documents` 확장 |
-| `lit-diagram-drawer`, `lit-schematic`(P&ID, 실험 장치도, 컷어웨이), `lit-scientific-visualization` | `figures` 확장 |
-| `frontend-ui-ux`, 만든 화면을 점검하는 `visual-qa` | `design` 확장 |
-| `lit-typographic-motion`, `readme-studio` | `video-covers` 확장 |
-| `lit-adhd`, `lit-hijack` | 일곱 제품 모두 |
-| 스레드 줄이 보이는 LIT 카드 | LitClaude, Claude Code 상태 표시줄 |
-
-### 그리기
-
-장비, 시스템, 데이터를 각각 그 규칙을 아는 스킬이 그립니다. P&ID에는 ISA-5.1 태그와 표제란이, 컷어웨이에는 재질별 색이, 아키텍처에는 번호 붙은 흐름이, 논문 그림에는 오차 띠가 들어갑니다.
+호스트마다 제품이 그릴 수 있는 자리가 다르기 때문에, 작업을 보여 주는 방식도 제품마다 다릅니다. 프롬프트 아래에 카드를 두는 제품도 있고, 상태 표시줄이나 별도 창을 쓰는 제품도 있습니다. 호스트가 훅 문구를 화면에 띄우지 않으면 제품이 목록을 모델에게 넘기고, 모델이 그 목록을 다시 알려 줍니다.
 
 <table>
-<tr><td width="50%" valign="top"><img src="assets/showcase/pid-column.webp" width="400" alt="증류탑 탑정부 P&amp;ID. 증류탑, 셸앤튜브 응축기, 환류 드럼, 환류 펌프 두 대, ISA 계기 기호가 있고 오른쪽에 범례, 아래에 표제란이 있다." /><br /><b>lit-schematic</b> · A3 한 장짜리 P&amp;ID<br /><code>lit draw a detailed P&amp;ID of a distillation column overhead section on one A3 sheet: shell-and-tube overhead condenser, reflux drum, duty and standby reflux pumps, LIC to FIC cascade …</code></td><td width="50%" valign="top"><img src="assets/showcase/cutaway-reactor.webp" width="400" alt="재킷 교반 회분 반응기의 등각 컷어웨이. 위에 모터가 있고 잘린 강철 동체 안으로 파란 액체, 임펠러, 코일이 보이며 초록 다리가 콘크리트 받침 위에 서 있다. 양옆에 한국어 지시선이 달려 있다." /><br /><b>lit-schematic</b> · 등각 컷어웨이<br /><code>lit-schematic 교반식 재킷 회분 반응기(jacketed stirred batch reactor)의 등각 단면 사시도를 그려줘</code></td></tr>
-<tr><td width="50%" valign="top"><img src="assets/showcase/architecture.webp" width="400" alt="음식 배달 플랫폼 아키텍처 다이어그램. 클라이언트 앱, API 게이트웨이, 주문·결제·배차·위치 추적 서비스, Kafka, PostgreSQL, Redis가 다섯 가지 색의 번호 붙은 흐름으로 이어지고 범례가 붙어 있다." /><br /><b>lit-diagram-drawer</b> · 시스템 아키텍처<br /><code>lit-diagram-drawer 음식 배달 플랫폼의 시스템 아키텍처 다이어그램을 그려줘</code></td><td width="50%" valign="top"><img src="assets/showcase/isotherm-figure.webp" width="400" alt="두 패널 그림. (a)는 273, 298, 323 K에서 압력에 따른 CO2 흡착량으로 반복 측정 점, Langmuir 맞춤선, 확대 삽입 그림이 있고, (b)는 흡착량에 따른 등량 흡착열과 95% 구간 띠다." /><br /><b>lit-scientific-visualization</b> · 두 패널 논문 그림<br /><code>/litclaude:lit-scientific-visualization 현재 폴더의 data.csv(세 온도에서 측정한 CO2 흡착 등온선, 반복 2회)를 논문용 그림으로 만들어줘</code></td></tr>
-<tr><td width="50%" valign="top"><img src="assets/showcase/optics-bench.webp" width="400" alt="등각으로 그린 광학 벤치. He-Ne 레이저, 빔 익스팬더, 미러 두 개, 빔 스플리터, 렌즈, 시료, 광검출기 두 개와 주황색 빔 경로에 지시선 이름이 붙어 있다." /><br /><b>lit-schematic</b> · 실험 장치도<br /><code>lit 레이저 광학 벤치 실험 장치를 저널 double column 그림 한 장으로 그려줘 …</code></td><td width="50%" valign="top"><img src="assets/showcase/cutaway-loop.webp" width="400" alt="교반 오토클레이브 컷어웨이 애니메이션. 부품이 조립되고 임펠러가 돌며 냉각수가 내부 코일을 따라 흐른다." /><br /><b>lit-schematic</b> · 컷어웨이 루프 영상<br /><code>lit … 오토클레이브 컷어웨이를 짧은 루프 모션 영상으로 만들어줘: 분해된 부품이 조립되고, 임펠러가 돌고, 냉각수가 코일을 따라 흐르게</code></td></tr>
-</table>
-
-### 발표하기
-
-스타일을 말하거나, 열세 가지 가운데 lit-pptx가 고르게 둡니다. 차트와 KPI 줄은 PowerPoint에서 바로 고칠 수 있고, Pretendard가 들어 있으며, 넘침·대비·빈 슬라이드 검사를 통과한 덱만 나옵니다.
-
-<table>
-<tr><td width="50%" valign="top"><img src="assets/showcase/deck-newsroom.webp" width="400" alt="뉴스룸 스타일 10장 덱의 한눈 보기. 검은 마스트헤드 띠, 주황색 데이터 계열, 막대·선 차트와 큰 숫자가 보인다." /><br /><b>lit-pptx</b> · 뉴스룸, 10장<br /><code>lit 우리 구 주민에게 보여줄 2026년 대중교통 이용 데이터 브리핑 발표자료 10장, 뉴스룸 스타일로</code></td><td width="50%" valign="top"><img src="assets/showcase/deck-neo.webp" width="400" alt="네오 브루탈리즘 피칭 덱 10장의 한눈 보기. 파랑·노랑 블록, 두꺼운 외곽선, 딱딱한 그림자, 크고 굵은 숫자." /><br /><b>lit-pptx</b> · 네오 브루탈리즘 피칭<br /><code>lit 신규 서비스 투자 피칭 덱 10장, 네오 브루탈리즘 스타일로. 글자와 숫자는 크고 굵게</code></td></tr>
-<tr><td width="50%" valign="top"><img src="assets/showcase/deck-themes.webp" width="400" alt="같은 덱을 열세 가지 톤으로 그린 격자. 톤마다 한 줄씩, 밝은 종이 스타일부터 어두운 night, 청록 테마까지." /><br /><b>lit-pptx</b> · 한 덱, 열세 가지 톤<br /><sub>같은 예시 덱을 엔진이 열세 가지 톤으로 모두 그린 것입니다. paper, newsroom부터 riso, night, ledger까지.</sub></td></tr>
-</table>
-
-### 쓰기
-
-lit-docx는 계속 고쳐 쓸 수 있는 Word 파일을 만듭니다. 표지, 근거가 붙은 핵심 수치, 숫자가 오른쪽 정렬된 표, 결정 상자를 넣고, 건네기 전에 페이지를 렌더링해 직접 봅니다.
-
-<table>
-<tr><td width="50%" valign="top"><img src="assets/showcase/docx-report.webp" width="400" alt="한국어 운영 결과 보고서 세 쪽. 첫 쪽에 핵심 수치 세 개와 승인 요청 상자가 있고, 이어지는 쪽에는 괘선 표와 번호 붙은 절이 있다." /><br /><b>lit-docx</b> · 한국어 보고서, Report 톤<br /><sub>스킬에 들어 있는 예시 <code>references/examples/01-report-ko.md</code>를 스킬의 변환기로 만든 결과이며, 레이아웃 검사를 통과했습니다.</sub></td><td width="50%" valign="top"><img src="assets/showcase/docx-mix.webp" width="400" alt="영어 분기 고객 지원 보고서와 한국어 시범 사업 제안서의 페이지. 표지 처리가 서로 다르다." /><br /><b>lit-docx</b> · 영어 보고서와 제안서<br /><sub>들어 있는 예시 두 개를 더 변환했습니다. <code>07-report-en.md</code>(Report), <code>04-proposal-ko.md</code>(Proposal).</sub></td></tr>
-</table>
-
-### 만들기
-
-frontend-ui-ux는 마크업을 쓰기 전에 하우스 스타일부터 정하고, 페이지를 만든 뒤 여러 폭에서 열어 자기 스크린샷을 검토합니다. readme-studio는 프로젝트 표지를 같은 방식으로 만듭니다.
-
-<table>
-<tr><td width="50%" valign="top"><img src="assets/showcase/ui-dashboard.webp" width="400" alt="Coldline 운영 대시보드. 정시율 91.7%, 온도 이탈 5건, 운행 트럭, 배송 완료의 수치 카드 네 장과 지금 표시가 있는 계획 대비 배송 막대 차트, 온도 이탈 목록이 있다." /><br /><b>frontend-ui-ux</b> · 운영 대시보드<br /><code>Build the operations dashboard for Coldline, a regional delivery company that runs a fleet of refrigerated trucks. …</code></td><td width="50%" valign="top"><img src="assets/showcase/ui-landing-neo.webp" width="400" alt="라벤더 바탕의 Ledgerline 랜딩 페이지. 아주 큰 검은 제목, 노란 버튼, 두꺼운 외곽선과 딱딱한 그림자를 두른 청구서 카드와 예산 카드." /><br /><b>frontend-ui-ux</b> · 랜딩 페이지, 네오 브루탈리즘<br /><code>Build the marketing landing page for Ledgerline … Make it neo-brutalism: loud, friendly, bold outlines and hard shadows.</code></td></tr>
-<tr><td width="50%" valign="top"><img src="assets/showcase/ui-landing-brutalist.webp" width="400" alt="사양서처럼 만든 Ledgerline 랜딩 페이지. 격자 배경, 대문자로 쌓은 제목, 예산 115% 초과를 보여 주는 프로젝트 모니터 패널." /><br /><b>frontend-ui-ux</b> · 랜딩 페이지, 컴퓨테이셔널 브루탈리즘<br /><code>Build the marketing landing page for Ledgerline … Make it retro-futurist computational brutalism: raw, mechanical, like an instrument or a spec sheet.</code></td><td width="50%" valign="top"><img src="assets/showcase/readme-cover.webp" width="400" alt="예시 프로젝트 hydrate-kit의 어두운 README 표지. 라벨 줄, 외곽선으로 바꾼 큰 제목, 주황 줄, 부제가 흐린 반응기 그림 위에 있고 오른쪽에 픽셀 노트 모티프가 있다." /><br /><b>readme-studio</b> · README 표지<br /><sub>스킬의 HyperFrames 표지 템플릿에 스킬의 글꼴 도구로 모든 글자를 외곽선으로 바꿔 넣은, 예시 프로젝트용 표지입니다.</sub></td></tr>
-</table>
-
-### 영상 만들기
-
-lit-typographic-motion은 먼저 연출안을 쓰고, 사운드를 깔아 프레임 단위로 렌더링한 뒤 깜빡임, 가독성, 루프 이음매를 검사합니다. 아래 프롬프트에는 도구 이름도, 빽빽하게 채워 달라는 말도 없습니다. 겹겹의 화면, 색, 소리는 기본값에서 나왔습니다.
-
-<table>
-<tr><td width="50%" valign="top"><img src="assets/showcase/film-hero.webp" width="400" alt="영상의 포스터 프레임. 어두운 청록 키보드 들판 위에 빛나는 불꽃 키캡, LitClaude 글자, PROMPT, PLAN, WORK 2/2, REVIEW, DONE 단계 막대가 있다." /><br /><b>lit-typographic-motion</b> · 13초 히어로 영상, 포스터<br /><code>lit LitClaude 히어로 영상 13초짜리 만들어줘. LIT 불꽃 키가 주인공으로, 프롬프트 → 계획 → 작업 → 리뷰 → 완료로 lit-loop가 돌아가는 세계를 고퀄리티 3D로 보여줘.</code></td><td width="50%" valign="top"><img src="assets/showcase/film-frames.webp" width="400" alt="히어로 영상의 프레임 열두 장. 키캡에 불이 들어오고 단계마다 한국어 자막이 나오며 마지막 줄에서 LitClaude 제목에 도착한다." /><br /><b>lit-typographic-motion</b> · 같은 영상의 프레임<br /><sub>그 영상의 프레임 열두 장입니다. 어두운 도입부부터 LitClaude 제목까지.</sub></td></tr>
+<tr><td width="50%" valign="top"><img src="assets/showcase/claude-inbox.webp" width="400" alt="Claude Code의 작업 끝 목록. start-work가 사용자 답을 기다리고, 대기 중인 4번 행(0.3.1로 올리고 태그 달고 배포), 보류된 단계 네 개 npm version patch, git tag v0.3.1, npm publish --access public, git push origin main --tags, 그리고 답 lit approve x, lit deny, lit skip-row, lit pause가 보인다." /><br /><b>LitClaude</b> · 작업 끝 목록<br /><sub>계획대로 돌던 작업이 버전 올리기, 태그, 배포, 푸시를 실행하지 않고 보류해 두었다가, 정리할 답과 함께 목록 하나로 건넵니다.</sub></td><td width="50%" valign="top"><img src="assets/showcase/codex-hud.webp" width="400" alt="litcodex hud라는 제목의 터미널 창에 뜬 LitCodex 카드. interview와 plan에 체크, work 2/5 진행 중, 다음 작업 Handle escaped quotes inside a quoted field, 도우미 레인 두 개 실행 중, Bash 단계, context 23%, 5h 31%, 1w 58%, main 브랜치, 픽셀 석양이 있다." /><br /><b>LitCodex</b> · 별도 창의 카드<br /><sub><code>litcodex hud</code>가 계획 단계, 다음 작업, 도우미 레인 두 개, 컨텍스트와 사용량 게이지를 그립니다.</sub></td></tr>
+<tr><td width="50%" valign="top"><img src="assets/showcase/hermes-goal-card.webp" width="400" alt="/lit-loop 뒤의 LitHermes 목표 카드. PLAN, RUNS, REVIEW에 체크, GATE 진행 중, proof 2/3과 아직 pending인 다음 기준 C003, 목표 Keep commas inside quoted CSV fields, 체크된 실행 R001, gate CLOSED가 보인다." /><br /><b>LitHermes</b> · 목표와 관문<br /><sub>기준마다 서명된 테스트 실행이 붙어야 완료가 됩니다. 여기서는 셋 중 둘만 증명되어 관문이 아직 닫혀 있습니다.</sub></td><td width="50%" valign="top"><img src="assets/showcase/opencode-card-lanes.webp" width="400" alt="작업 중인 LitOpenCode LIT 카드. work 단계의 단계 표시, 세 작업 중 첫 번째와 다음 작업 이름, 나란히 도는 레인 세 개, 컨텍스트와 계획 창 사용량, 석양이 있다." /><br /><b>LitOpenCode</b> · 프롬프트 아래 카드<br /><sub>단계 표시, 지금 작업과 다음 작업, 나란히 도는 레인 세 개, 컨텍스트와 계획 창이 얼마나 찼는지를 보여 줍니다.</sub></td></tr>
+<tr><td width="50%" valign="top"><img src="assets/showcase/grok-status-line.webp" width="400" alt="Grok Build 세션의 LitGrok 상태 카드. 위 테두리에 LIT 표시와 litwork, plan에 체크하고 work 3/7이 켜진 단계 지도, 다음 작업 이름, litwork 스킬과 통과한 테스트, 에이전트 두 개, 아래 테두리의 컨텍스트·모델·브랜치, 별과 함께 반쯤 잠긴 해가 있다." /><br /><b>LitGrok</b> · 상태 표시줄<br /><sub>프롬프트 아래 테두리 카드에 작업 게이지와 다음 작업, 통과한 테스트, 에이전트 두 개, 지금 도는 도구가 나옵니다.</sub></td><td width="50%" valign="top"><img src="assets/showcase/muse-install.webp" width="400" alt="LitMuse 설치 질문. LIT 1/2 표시 아래 Approvals [y/N]. Muse는 승인한 플러그인 훅과 에이전트만 실행하며, Yes는 21개(훅 10개, 에이전트 11개)를 지금 승인하고 No는 나중에 쓸 명령을 출력한다. Yes와 No 버튼이 있고 No가 기본값이다." /><br /><b>LitMuse</b> · 설치하고 한 번 승인<br /><sub>Muse는 승인한 플러그인 훅과 에이전트만 실행하므로, 설치 프로그램이 한 번만 묻고 기본값은 No입니다.</sub></td></tr>
+<tr><td width="50%" valign="top"><img src="assets/showcase/gravity-adhd-ko.webp" width="400" alt="agy 창에서 lit adhd를 한국어로 실행한 화면. 처음 봄, 지금 할 일, 입력, 이유, 읽음 2/2 세션 줄이 보인다." /><br /><b>LitGravity</b> · 쉬었다 돌아왔을 때<br /><code>lit adhd</code><br /><sub>지금 할 일 하나와 무엇을 입력할지, 그 이유를 알려 줍니다. 쓰는 언어로 답합니다.</sub></td><td width="50%" valign="top"></td></tr>
 </table>
 
 ### 흐름 놓치지 않기
@@ -173,12 +128,28 @@ lit-typographic-motion은 먼저 연출안을 쓰고, 사운드를 깔아 프레
 <tr><td width="50%" valign="top"><img src="assets/showcase/hijack-report.webp" width="400" alt="이식 보고서. 가져온 기법 다섯 개와 비교 결과(새 스킬 2/2, 이전 스킬 0/2), 이유를 단 남긴 기법 여섯 개, 출처를 아이디어만으로 표시한 출처 표, 노출·출처 표기·재검토 절이 있다." /><br /><b>lit-hijack</b> · 이식 보고서<br /><code>lit hijack https://x.com/… into .claude/skills/promo-brief</code></td><td width="50%" valign="top"><img src="assets/showcase/hijack-ab.webp" width="400" alt="프로모 브리프 네 개를 나란히 놓은 한눈 보기. 이전 스킬 두 개, 새 스킬 두 개이며 새 브리프에는 핵심 한 줄, 실제 자료, 시간 붙은 장면, 거절 조건 절이 있다." /><br /><b>lit-hijack</b> · 이전 스킬과 새 스킬<br /><sub>증거 화면입니다. 같은 프롬프트로 이전 스킬 두 번, 새 스킬 두 번을 돌려 나란히 놓았습니다. 이전 브리프는 없는 제품 기능을 지어내고, 새 브리프는 대신 묻습니다.</sub></td></tr>
 </table>
 
+### 확장 묶음으로 만든 파일
+
+아래 그림은 화면이 아니라 파일이고, 제품이 만든 것이 아닙니다. 따로 떨어진 저장소 [wjgoarxiv-skills](https://github.com/wjgoarxiv/wjgoarxiv-skills)에 있는 LitFamily 확장이 만듭니다. 2026-11-10에 제품을 가볍게 두려고 스킬을 그쪽으로 옮겼고, 필요한 묶음만 골라 설치하면 됩니다. 제품마다 원래 스킬 이름으로 짧은 안내를 남겨 두었습니다. 발표자료를 부탁하면 그 안내가 쓰는 제품 옆에 확장을 설치하는 명령 한 줄을 알려 줍니다. Claude Code에서는 묶음마다 플러그인 하나를 설치하고, 다른 에이전트는 자기에게 맞춘 폴더 하나를 복사합니다. 확장은 LitFamily 제품 없이도 돌아갑니다. 이런 파일을 만들려면 [확장 묶음을 설치하세요](https://github.com/wjgoarxiv/wjgoarxiv-skills/blob/main/README_ko-KR.md#빠른-시작).
+
+| 무엇 | 지금 받는 곳 |
+|---|---|
+| `lit-pptx`(발표자료) | `decks` 확장 |
+| `lit-docx`(워드 문서) | `documents` 확장 |
+| `lit-diagram-drawer`, `lit-schematic`(P&ID, 실험 장치도, 컷어웨이), `lit-scientific-visualization` | `figures` 확장 |
+| `frontend-ui-ux`, 만든 화면을 점검하는 `visual-qa` | `design` 확장 |
+| `lit-typographic-motion`, `readme-studio` | `video-covers` 확장 |
+
+<table>
+<tr><td width="25%" valign="top"><img src="assets/showcase/pid-column.webp" width="200" alt="증류탑 탑정부 P&amp;ID. 증류탑, 셸앤튜브 응축기, 환류 드럼, 환류 펌프 두 대, ISA 계기 기호가 있고 오른쪽에 범례, 아래에 표제란이 있다." /><br /><b>lit-schematic</b> · P&amp;ID</td><td width="25%" valign="top"><img src="assets/showcase/deck-newsroom.webp" width="200" alt="뉴스룸 스타일 10장 덱의 한눈 보기. 검은 마스트헤드 띠, 주황색 데이터 계열, 막대·선 차트와 큰 숫자가 보인다." /><br /><b>lit-pptx</b> · 뉴스룸 덱</td><td width="25%" valign="top"><img src="assets/showcase/docx-report.webp" width="200" alt="한국어 운영 결과 보고서 세 쪽. 첫 쪽에 핵심 수치 세 개와 승인 요청 상자가 있고, 이어지는 쪽에는 괘선 표와 번호 붙은 절이 있다." /><br /><b>lit-docx</b> · 한국어 보고서</td><td width="25%" valign="top"><img src="assets/showcase/ui-dashboard.webp" width="200" alt="Coldline 운영 대시보드. 수치 카드 네 장, 지금 표시가 있는 계획 대비 배송 막대 차트, 온도 이탈 목록이 있다." /><br /><b>frontend-ui-ux</b> · 대시보드</td></tr>
+</table>
+
 ## 실제 화면
 
 <!-- demo-gif -->
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wjgoarxiv/litcodex/f7107e147185af19cb020de6a1051aa9fbfdd8c4/docs/assets/screens/screen-lit-ignited-dark.webp" /><img src="https://raw.githubusercontent.com/wjgoarxiv/litcodex/f7107e147185af19cb020de6a1051aa9fbfdd8c4/docs/assets/screens/screen-lit-ignited-light.webp" width="548" alt="세 가지 요청이 보이는 Codex 터미널 창. &quot;lit add input validation to the signup form&quot; 다음에 &quot;Hook ·&quot;, 다섯 줄짜리 LIT 마크와 &quot;🔥 LIT IGNITED · lit-loop 🔥&quot;가 나옵니다. &quot;handoff&quot; 다음에는 같은 마크와 &quot;🔥 LIT IGNITED · lit-handoff 🔥&quot;가, &quot;lit recap&quot; 다음에는 마크와 &quot;🔥 LIT IGNITED · lit-recap 🔥&quot;가 나옵니다." /></picture></p>
+<p align="center"><img src="assets/showcase/codex-activation.webp" width="548" alt="Codex 터미널 창. 프롬프트 lit loop make the CSV parser keep commas inside quoted fields 다음에 LIT 마크, LIT IGNITED · lit-loop 줄, 목표 질문 Set goal for this lit-loop: /goal npm test exits 0 and this is done (yes / no)와 답마다 하는 일이 나오고, 이어서 LIT 카드가 interview와 plan에 체크, work 2/5 진행 중, 계획의 행 셋(끝남, 진행 중, 대기)을 보여 준다." /></p>
 
-Codex CLI 세션에서 LitCodex가 동작하는 모습입니다. `lit`이나 `handoff`로 시작한 요청마다 LIT 마크와 그 요청을 맡은 작업 흐름의 이름이 함께 나오기 때문에, 지금 어떤 모드가 돌고 있는지 한눈에 알 수 있습니다. 세 번째 요청은 세션 요약의 예전 이름이고, 지금은 `lit adhd recap`으로 부릅니다. 다른 제품은 각 호스트에 맞는 방식으로 시작을 알리며, 제품별 화면은 각 README에서 볼 수 있습니다.
+Codex CLI 세션에서 LitCodex가 동작하는 모습입니다. `lit`으로 시작한 요청마다 LIT 마크와 그 요청을 맡은 작업 흐름의 이름이 함께 나오기 때문에, 지금 어떤 모드가 돌고 있는지 한눈에 알 수 있습니다. 테스트 명령이 있는 프로젝트에서는 한 단어로 받아들일 수 있는 목표도 제안하고, 그 아래 카드에 계획의 행을 보여 줍니다. 다른 제품은 각 호스트에 맞는 방식으로 시작을 알리며, 제품별 화면은 각 README에서 볼 수 있습니다.
 
 ## 빠른 시작
 
@@ -329,47 +300,24 @@ flowchart TB
 
 일곱 제품 가운데 쓰는 도구에 맞는 하나를 고르세요. 공통 실행 환경이나 제품 사이의 의존성은 없습니다. 그림은 작업 흐름을 요약한 것이며, 실제 명령·권한·기록 형식은 각 호스트의 방식을 따릅니다.
 
-### 제품 편집 이미지
+### 제품 표지
+
+제품마다 표지는 석양 모양의 상태 카드가 작업 도중에 멈춘 장면이고, 맨 아래 줄에서 그 제품 이름이 켜져 있습니다. 카드는 제품이 작업하는 동안 실제로 보여 주는 카드를 본떠 그렸기 때문에, 표지만 봐도 내 세션이 어떤 모습일지 알 수 있습니다. 쓰는 에이전트에 맞는 것을 고르세요.
 
 <table>
-<tr><td><a href="https://github.com/wjgoarxiv/litclaude"><img src="assets/brand/exports/litclaude-emphasis.webp" width="180" alt="LitClaude 강조 표지" /></a><br /><strong>LitClaude</strong><br />npm 배포</td>
-<td><a href="https://github.com/wjgoarxiv/lithermes"><img src="assets/brand/exports/lithermes-emphasis.webp" width="180" alt="LitHermes 강조 표지" /></a><br /><strong>LitHermes</strong><br />npm 배포</td></tr>
-<tr><td><a href="https://github.com/wjgoarxiv/litcodex"><img src="assets/brand/exports/litcodex-emphasis.webp" width="180" alt="LitCodex 강조 표지" /></a><br /><strong>LitCodex</strong><br />npm 배포</td>
-<td><a href="https://github.com/wjgoarxiv/litopencode"><img src="assets/brand/exports/litopencode-emphasis.webp" width="180" alt="LitOpenCode 강조 표지" /></a><br /><strong>LitOpenCode</strong><br />npm 배포</td></tr>
-<tr><td><a href="https://github.com/wjgoarxiv/litgrok"><img src="assets/brand/exports/litgrok-emphasis.webp" width="180" alt="LitGrok 강조 표지" /></a><br /><strong>LitGrok</strong><br />npm 배포</td>
-<td><a href="https://github.com/wjgoarxiv/litmuse"><img src="assets/brand/exports/litmuse-emphasis.webp" width="180" alt="LitMuse 강조 표지" /></a><br /><strong>LitMuse</strong><br />npm 배포</td></tr>
-<tr><td><a href="https://github.com/wjgoarxiv/litgravity"><img src="assets/brand/exports/litgravity-emphasis.webp" width="180" alt="LitGravity 강조 표지" /></a><br /><strong>LitGravity</strong><br />npm 배포</td></tr>
+<tr><td width="50%" valign="top"><a href="https://github.com/wjgoarxiv/litclaude"><img src="assets/brand/exports/claude-cover.webp" width="400" alt="LitClaude 표지: 석양 모양의 LIT 상태 카드에 작업 3/7의 start-work, 레인 하나는 돌고 둘은 대기, 지는 해 위의 LITFAMILY 글자, 맨 아래 제품 이름 줄에서 켜진 CLAUDE." /></a><br /><strong>LitClaude</strong> · Claude Code<br /><sub>작업 3/7의 start-work, 레인 하나는 돌고 둘은 대기</sub></td><td width="50%" valign="top"><a href="https://github.com/wjgoarxiv/litcodex"><img src="assets/brand/exports/codex-cover.webp" width="400" alt="LitCodex 표지: 석양 모양의 LIT 상태 카드에 litcodex hud 안에서 work 2/5의 start-work와 레인 세 개, 지는 해 위의 LITFAMILY 글자, 맨 아래 제품 이름 줄에서 켜진 CODEX." /></a><br /><strong>LitCodex</strong> · Codex CLI<br /><sub><code>litcodex hud</code> 안에서 work 2/5의 start-work와 레인 세 개</sub></td></tr>
+<tr><td width="50%" valign="top"><a href="https://github.com/wjgoarxiv/lithermes"><img src="assets/brand/exports/hermes-cover.webp" width="400" alt="LitHermes 표지: 석양 모양의 LIT 상태 카드에 proof 2/3에서 관문이 닫힌 lit-loop 목표, 지는 해 위의 LITFAMILY 글자, 맨 아래 제품 이름 줄에서 켜진 HERMES." /></a><br /><strong>LitHermes</strong> · Hermes Agent<br /><sub>proof 2/3에서 관문이 닫힌 lit-loop 목표</sub></td><td width="50%" valign="top"><a href="https://github.com/wjgoarxiv/litopencode"><img src="assets/brand/exports/opencode-cover.webp" width="400" alt="LitOpenCode 표지: 석양 모양의 LIT 상태 카드에 기준 다섯 개를 늘어놓은 criterion 2/5의 lit-loop, 지는 해 위의 LITFAMILY 글자, 맨 아래 제품 이름 줄에서 켜진 OPENCODE." /></a><br /><strong>LitOpenCode</strong> · OpenCode<br /><sub>기준 다섯 개를 늘어놓은 criterion 2/5의 lit-loop</sub></td></tr>
+<tr><td width="50%" valign="top"><a href="https://github.com/wjgoarxiv/litgrok"><img src="assets/brand/exports/grok-cover.webp" width="400" alt="LitGrok 표지: 석양 모양의 LIT 상태 카드에 에이전트 두 개와 통과한 테스트 12개가 보이는 work 3/7의 litwork, 지는 해 위의 LITFAMILY 글자, 맨 아래 제품 이름 줄에서 켜진 GROK." /></a><br /><strong>LitGrok</strong> · Grok Build<br /><sub>에이전트 두 개와 통과한 테스트 12개가 보이는 work 3/7의 litwork</sub></td><td width="50%" valign="top"><a href="https://github.com/wjgoarxiv/litmuse"><img src="assets/brand/exports/muse-cover.webp" width="400" alt="LitMuse 표지: 석양 모양의 LIT 상태 카드에 litmuse status --card 안에서 작업 1/3의 start-work와 레인 두 개, 지는 해 위의 LITFAMILY 글자, 맨 아래 제품 이름 줄에서 켜진 MUSE." /></a><br /><strong>LitMuse</strong> · Muse Code<br /><sub><code>litmuse status --card</code> 안에서 작업 1/3의 start-work와 레인 두 개</sub></td></tr>
+<tr><td width="50%" valign="top"><a href="https://github.com/wjgoarxiv/litgravity"><img src="assets/brand/exports/gravity-cover.webp" width="400" alt="LitGravity 표지: 석양 모양의 LIT 상태 카드에 마지막에 쓴 도구가 보이는 plan 1/3의 start-work, 지는 해 위의 LITFAMILY 글자, 맨 아래 제품 이름 줄에서 켜진 GRAVITY." /></a><br /><strong>LitGravity</strong> · Antigravity CLI<br /><sub>마지막에 쓴 도구가 보이는 plan 1/3의 start-work</sub></td><td width="50%" valign="top"></td></tr>
 </table>
 
-[![Ignition 모션 포스터](assets/brand/exports/ignition-poster.png)](assets/brand/exports/ignition-film.mp4)
-
-## 실제 시작 경로와 편집 이미지
+## 실제 시작 경로
 
 선택한 제품과 호스트에서 지원하는 경로만 사용하세요. 호스트가 bare route를 지원하면 `lit`이 작업 루프를 시작하고, `handoff`는 확인한 결과와 다음 단계를 남기며, `lit-plan`은 승인할 작업 경로를 정리하고, `/start-work`는 승인한 계획을 실행하며, `/review-work`는 결과를 살핍니다. `litresearch`는 선택한 제품이 문서로 제공할 때만 사용할 수 있습니다. Grok Build는 명시적 진입점으로 `/litwork`를 문서화합니다. 각 경로에는 제품별 호스트 제약이 있습니다. 이 허브는 선택지를 안내할 뿐 경로를 실행하거나 runtime을 설치하지 않으며, 지원하지 않는 경로를 추가하지 않습니다.
 
-<table>
-<tr><td><strong>LitClaude</strong><br /><img src="assets/brand/exports/litclaude-ignition-1600.webp" width="100%" alt="LitClaude 점화 장치" /><img src="assets/brand/exports/litclaude-continuity-1600.webp" width="100%" alt="LitClaude 연속 장치" /></td>
-<td><strong>LitHermes</strong><br /><img src="assets/brand/exports/lithermes-ignition-1600.webp" width="100%" alt="LitHermes 점화 장치" /><img src="assets/brand/exports/lithermes-continuity-1600.webp" width="100%" alt="LitHermes 연속 장치" /></td></tr>
-<tr><td><strong>LitCodex</strong><br /><img src="assets/brand/exports/litcodex-ignition-1600.webp" width="100%" alt="LitCodex 점화 장치" /><img src="assets/brand/exports/litcodex-continuity-1600.webp" width="100%" alt="LitCodex 연속 장치" /></td>
-<td><strong>LitOpenCode</strong><br /><img src="assets/brand/exports/litopencode-ignition-1600.webp" width="100%" alt="LitOpenCode 점화 장치" /><img src="assets/brand/exports/litopencode-continuity-1600.webp" width="100%" alt="LitOpenCode 연속 장치" /></td></tr>
-<tr><td><strong>LitGrok</strong><br /><img src="assets/brand/exports/litgrok-ignition-1600.webp" width="100%" alt="LitGrok 점화 장치" /><img src="assets/brand/exports/litgrok-continuity-1600.webp" width="100%" alt="LitGrok 연속 장치" /></td>
-<td><strong>LitMuse</strong><br /><img src="assets/brand/exports/litmuse-ignition-1600.webp" width="100%" alt="LitMuse 점화 장치" /><img src="assets/brand/exports/litmuse-continuity-1600.webp" width="100%" alt="LitMuse 연속 장치" /></td></tr>
-<tr><td><strong>LitGravity</strong><br /><img src="assets/brand/exports/litgravity-ignition-1600.webp" width="100%" alt="LitGravity 점화 장치" /><img src="assets/brand/exports/litgravity-continuity-1600.webp" width="100%" alt="LitGravity 연속 장치" /></td></tr>
-</table>
+## LIT 마크
 
-## LITFAMILY
-
-![Claude, Hermes, Codex, OpenCode, Grok, Muse, Gravity를 일곱 아머드 머신으로 그린 일러스트](docs/assets/litfamily-machines.png)
-
-Claude, Hermes, Codex, OpenCode, Grok, Muse, Gravity를 일곱 아머드 머신으로 그린 편집 일러스트입니다. 쓰는 도구에 맞는 제품을 고르세요. 소프트웨어 화면이 아니라 패밀리를 그린 그림입니다.
-
-## 점화 표시
-
-[![Ignition 모션 그래픽: 신호, 맞물림 심볼, 계획·구현·검증](assets/brand/exports/ignition-poster.png)](assets/brand/exports/ignition-film.mp4)
-
-[10초 영상 재생](assets/brand/exports/ignition-film.mp4) · [움직이는 GIF](assets/brand/exports/ignition-demo.gif) · [정지 포스터](assets/brand/exports/ignition-poster.png) · [브랜드 갤러리](assets/brand/gallery.html)
-
-LitFamily의 작업 흐름을 표현한 모션 그래픽입니다. 설치나 실제 호스트 실행을 녹화한 영상은 아닙니다. 움직이는 GIF와 10초 영상은 위 링크에서 볼 수 있습니다.
+아래 ASCII LIT 마크는 일반 글자라서 터미널이나 파일에 그대로 복사해 쓸 수 있습니다. 표지, 아이콘, 소셜 카드는 [브랜드 갤러리](assets/brand/gallery.html)에 모아 두었습니다.
 
 <p align="center"><img src="assets/brand/readme/ascii-readme.svg" width="300" alt="LIT ASCII B mark" /></p>
 
@@ -392,15 +340,8 @@ LitFamily의 작업 흐름을 표현한 모션 그래픽입니다. 설치나 실
 </details>
 
 <p align="center">
-<a href="docs/skills.md"><img src="assets/brand/readme/lucide-book-open.svg" width="16" alt="" /> Docs</a> &nbsp; <a href="assets/brand/exports/ignition-film.mp4"><img src="assets/brand/readme/lucide-play.svg" width="16" alt="" /> Ignition</a> &nbsp; <a href="LICENSE"><img src="assets/brand/readme/lucide-shield-check.svg" width="16" alt="" /> MIT</a>
+<a href="docs/skills.md"><img src="assets/brand/readme/lucide-book-open.svg" width="16" alt="" /> Docs</a> &nbsp; <a href="LICENSE"><img src="assets/brand/readme/lucide-shield-check.svg" width="16" alt="" /> MIT</a>
 </p>
-
-<details>
-<summary>Ignition 커버</summary>
-
-![LitFamily Ignition 맞물림 심볼, navy 배경의 주황·라임·아이보리](assets/brand/exports/family-cover.svg)
-
-</details>
 
 
 </details>
