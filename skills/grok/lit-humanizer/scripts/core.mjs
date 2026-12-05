@@ -1,9 +1,21 @@
+import { existsSync } from 'node:fs';
 import path from 'node:path';
 
 export { parseRules } from './rules.mjs';
 
+// The path that is judged: from the project root down (the nearest folder above the file that holds a `.git`, as a
+// folder or a worktree file), so a project that lives under a folder named `plans` or a dot scratch folder is still
+// scanned. With no `.git` above the file, or for a relative name, the whole path counts.
+function judgedPath(file) {
+  if (!path.isAbsolute(file)) return path.normalize(file);
+  for (let folder = path.dirname(file); ; folder = path.dirname(folder)) {
+    if (existsSync(path.join(folder, '.git'))) return path.relative(folder, file);
+    if (path.dirname(folder) === folder) return path.normalize(file);
+  }
+}
+
 function isInternalPath(file) {
-  const segments = path.normalize(file).split(/[\\/]+/);
+  const segments = judgedPath(file).split(/[\\/]+/);
   const plansAt = segments.indexOf('plans');
   if (plansAt >= 0 && segments[plansAt + 1] === 'lit-humanizer-canonical') return false;
   return segments.some((segment) => segment === 'plans' || segment === 'evidence' ||
