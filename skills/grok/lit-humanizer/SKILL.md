@@ -1,6 +1,6 @@
 ---
 name: lit-humanizer
-description: Revise model-written prose so it fits the reader, preserves meaning, and removes only clear drafting residue.
+description: Rewrite model-written prose to fit the reader, keeping meaning; removes drafting residue (humanize, 자연스럽게).
 user-invocable: true
 argument-hint: "<draft or file>"
 ---

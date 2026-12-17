@@ -260,7 +260,7 @@ LitFamily는 사람들이 서로 알려 주면서 자라요. LitClaude에서 `li
 
 ### 문서
 
-스킬 이름보다 하려는 작업을 먼저 고르세요. [전체 스킬 목록](docs/skills.md)에서 계획, 실행, 검토, 조사, 시각화, 영어와 한국어 문장 편집, Word와 PowerPoint 문서, 다이어그램, 짧은 영상, README 작성 기능과 각 호스트의 요구 사항을 살펴볼 수 있습니다. 제품마다 작업 자체를 돌리는 작은 핵심만 들어 있습니다. `lit` 활성화, `lit-loop`, `lit-plan`, `start-work`, `review-work`, `litgoal`, `lit-handoff`, `lit-humanizer` 같은 것들입니다. 최근 세션들을 읽고 각각 어디까지 왔는지와 다음에 할 일을 알려 주는 `lit-adhd`(또는 `lit-rewind`), 읽고 탐난 기법을 내 스킬로 옮겨 오는 `lit-hijack`도 이 핵심에 들어갑니다. 파일을 만드는 스킬(발표자료, 문서, 그림, 화면, 영상과 README 표지, Claude Code에서는 스프레드시트까지)은 따로 떨어진 확장 묶음 [wjgoarxiv-skills](https://github.com/wjgoarxiv/wjgoarxiv-skills)에 있습니다. 제품에는 `lit-pptx`나 `lit-schematic`처럼 원래 이름으로 짧은 안내만 남아 있고, 그 안내가 제품 옆에 확장을 설치하는 명령을 알려 줍니다. 이름이 같은 스킬이라도 다른 호스트에서 그대로 쓸 수 있는 것은 아닙니다.
+스킬 이름보다 하려는 작업을 먼저 고르세요. [전체 스킬 목록](docs/skills.md)에서 계획, 실행, 검토, 조사, 시각화, 영어와 한국어 문장 편집, Word와 PowerPoint 문서, 다이어그램, 짧은 영상, README 작성 기능과 각 호스트의 요구 사항을 살펴볼 수 있습니다. 제품마다 작업 자체를 돌리는 작은 핵심만 들어 있습니다. `lit` 활성화, `lit-loop`, `lit-plan`, `start-work`, `review-work`, `litgoal`, `lit-handoff`, `lit-humanizer` 같은 것들입니다. 최근 세션들을 읽고 각각 어디까지 왔는지와 다음에 할 일을 알려 주는 `lit-adhd`(또는 `lit-rewind`), 읽고 탐난 기법을 내 스킬로 옮겨 오는 `lit-hijack`도 이 핵심에 들어갑니다. 파일을 만드는 스킬(발표자료, 문서, 그림, 화면, 영상과 README 표지, 스프레드시트)은 따로 떨어진 확장 묶음 [wjgoarxiv-skills](https://github.com/wjgoarxiv/wjgoarxiv-skills)에 있습니다. 제품에는 `lit-pptx`나 `lit-schematic`처럼 원래 이름으로 짧은 안내만 남아 있고, 그 안내가 제품 옆에 확장을 설치하는 명령을 알려 줍니다. 이름이 같은 스킬이라도 다른 호스트에서 그대로 쓸 수 있는 것은 아닙니다.
 
 실제 설치 위치, 진입점, 권한, 선택 도구와 제약은 위 일곱 제품의 README에 있습니다. 이 허브에서 필요한 제품과 문서를 찾을 수 있습니다. 제품 사이에 공통 실행 환경을 추가하지는 않습니다.
 
