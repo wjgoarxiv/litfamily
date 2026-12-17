@@ -18,14 +18,14 @@
     {
       "id": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "repository": "https://github.com/wjgoarxiv/lithermes",
-      "sourceCommit": "d44e6451b0e9d2206cc1f6fb9deb7dae4e09aef4",
+      "sourceCommit": "1d72df5c178711c51b832726ee14f6462a3c5821",
       "licensePath": "licenses/hermes-MIT.txt",
       "licenseSha256": "8b63387196e2fa43a40bfc4c7b8a367ed72ea9b421954a9f4e5050e43b91026e",
       "licenseBytes": 1066,
       "sourceHistory": "curated-public",
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/tree/d44e6451b0e9d2206cc1f6fb9deb7dae4e09aef4"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/tree/1d72df5c178711c51b832726ee14f6462a3c5821"
     },
     {
       "id": "codex",
@@ -1835,7 +1835,7 @@
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "id": "autoconference",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/autoconference/SKILL.md",
       "role": "native-entry",
@@ -1862,12 +1862,12 @@
           "text": "  - lithermes:autoconference"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d44e6451b0e9d2206cc1f6fb9deb7dae4e09aef4/packages/lithermes-installer/assets/lithermes-plugin/skills/autoconference/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/1d72df5c178711c51b832726ee14f6462a3c5821/packages/lithermes-installer/assets/lithermes-plugin/skills/autoconference/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "id": "autoconference-analyze-mode",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/autoconference/modes/analyze/SKILL.md",
       "role": "nested-mode",
@@ -1886,12 +1886,12 @@
           "text": "This mode is selected only as `analyze` by the registered `lithermes:autoconference` root; it is not a callable skill or route."
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d44e6451b0e9d2206cc1f6fb9deb7dae4e09aef4/packages/lithermes-installer/assets/lithermes-plugin/skills/autoconference/modes/analyze/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/1d72df5c178711c51b832726ee14f6462a3c5821/packages/lithermes-installer/assets/lithermes-plugin/skills/autoconference/modes/analyze/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "id": "autoconference",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/autoconference/modes/core/SKILL.md",
       "role": "nested-mode",
@@ -1906,12 +1906,12 @@
           "text": "## LitHermes child boundary"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d44e6451b0e9d2206cc1f6fb9deb7dae4e09aef4/packages/lithermes-installer/assets/lithermes-plugin/skills/autoconference/modes/core/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/1d72df5c178711c51b832726ee14f6462a3c5821/packages/lithermes-installer/assets/lithermes-plugin/skills/autoconference/modes/core/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "id": "autoconference-debate-mode",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/autoconference/modes/debate/SKILL.md",
       "role": "nested-mode",
@@ -1930,12 +1930,12 @@
           "text": "This mode is selected only as `debate` by the registered `lithermes:autoconference` root; it is not a callable skill or route."
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d44e6451b0e9d2206cc1f6fb9deb7dae4e09aef4/packages/lithermes-installer/assets/lithermes-plugin/skills/autoconference/modes/debate/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/1d72df5c178711c51b832726ee14f6462a3c5821/packages/lithermes-installer/assets/lithermes-plugin/skills/autoconference/modes/debate/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "id": "autoconference-plan-mode",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/autoconference/modes/plan/SKILL.md",
       "role": "nested-mode",
@@ -1962,12 +1962,12 @@
           "text": "approves a real host scheduler. LitHermes does not ship or fabricate a daemon,"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d44e6451b0e9d2206cc1f6fb9deb7dae4e09aef4/packages/lithermes-installer/assets/lithermes-plugin/skills/autoconference/modes/plan/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/1d72df5c178711c51b832726ee14f6462a3c5821/packages/lithermes-installer/assets/lithermes-plugin/skills/autoconference/modes/plan/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "id": "autoconference-resume-mode",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/autoconference/modes/resume/SKILL.md",
       "role": "nested-mode",
@@ -1986,12 +1986,12 @@
           "text": "This mode is selected only as `resume` by the registered `lithermes:autoconference` root; it is not a callable skill or route."
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d44e6451b0e9d2206cc1f6fb9deb7dae4e09aef4/packages/lithermes-installer/assets/lithermes-plugin/skills/autoconference/modes/resume/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/1d72df5c178711c51b832726ee14f6462a3c5821/packages/lithermes-installer/assets/lithermes-plugin/skills/autoconference/modes/resume/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "id": "autoconference-ship-mode",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/autoconference/modes/ship/SKILL.md",
       "role": "nested-mode",
@@ -2010,12 +2010,12 @@
           "text": "This mode is selected only as `ship` by the registered `lithermes:autoconference` root; it is not a callable skill or route."
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d44e6451b0e9d2206cc1f6fb9deb7dae4e09aef4/packages/lithermes-installer/assets/lithermes-plugin/skills/autoconference/modes/ship/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/1d72df5c178711c51b832726ee14f6462a3c5821/packages/lithermes-installer/assets/lithermes-plugin/skills/autoconference/modes/ship/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "id": "autoconference-survey-mode",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/autoconference/modes/survey/SKILL.md",
       "role": "nested-mode",
@@ -2034,12 +2034,12 @@
           "text": "This mode is selected only as `survey` by the registered `lithermes:autoconference` root; it is not a callable skill or route."
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d44e6451b0e9d2206cc1f6fb9deb7dae4e09aef4/packages/lithermes-installer/assets/lithermes-plugin/skills/autoconference/modes/survey/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/1d72df5c178711c51b832726ee14f6462a3c5821/packages/lithermes-installer/assets/lithermes-plugin/skills/autoconference/modes/survey/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "id": "autoresearch",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/autoresearch/SKILL.md",
       "role": "native-entry",
@@ -2066,12 +2066,12 @@
           "text": "  - lithermes:autoresearch"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d44e6451b0e9d2206cc1f6fb9deb7dae4e09aef4/packages/lithermes-installer/assets/lithermes-plugin/skills/autoresearch/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/1d72df5c178711c51b832726ee14f6462a3c5821/packages/lithermes-installer/assets/lithermes-plugin/skills/autoresearch/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "id": "autoresearch",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/autoresearch/modes/core/SKILL.md",
       "role": "nested-mode",
@@ -2098,12 +2098,12 @@
           "text": "| **Tier 2** | Hermes Agent with approved public retrieval | host retrieval lanes | Web research, literature review, synthesis |"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d44e6451b0e9d2206cc1f6fb9deb7dae4e09aef4/packages/lithermes-installer/assets/lithermes-plugin/skills/autoresearch/modes/core/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/1d72df5c178711c51b832726ee14f6462a3c5821/packages/lithermes-installer/assets/lithermes-plugin/skills/autoresearch/modes/core/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "id": "autoresearch:debug",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/autoresearch/modes/debug/SKILL.md",
       "role": "nested-mode",
@@ -2126,12 +2126,12 @@
           "text": "Select the family `fix` mode through `lithermes:autoresearch` to implement and verify the fix iteratively."
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d44e6451b0e9d2206cc1f6fb9deb7dae4e09aef4/packages/lithermes-installer/assets/lithermes-plugin/skills/autoresearch/modes/debug/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/1d72df5c178711c51b832726ee14f6462a3c5821/packages/lithermes-installer/assets/lithermes-plugin/skills/autoresearch/modes/debug/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "id": "autoresearch:fix",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/autoresearch/modes/fix/SKILL.md",
       "role": "nested-mode",
@@ -2150,12 +2150,12 @@
           "text": "## LitHermes child boundary"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d44e6451b0e9d2206cc1f6fb9deb7dae4e09aef4/packages/lithermes-installer/assets/lithermes-plugin/skills/autoresearch/modes/fix/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/1d72df5c178711c51b832726ee14f6462a3c5821/packages/lithermes-installer/assets/lithermes-plugin/skills/autoresearch/modes/fix/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "id": "autoresearch:learn",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/autoresearch/modes/learn/SKILL.md",
       "role": "nested-mode",
@@ -2174,12 +2174,12 @@
           "text": "## LitHermes child boundary"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d44e6451b0e9d2206cc1f6fb9deb7dae4e09aef4/packages/lithermes-installer/assets/lithermes-plugin/skills/autoresearch/modes/learn/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/1d72df5c178711c51b832726ee14f6462a3c5821/packages/lithermes-installer/assets/lithermes-plugin/skills/autoresearch/modes/learn/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "id": "autoresearch:plan",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/autoresearch/modes/plan/SKILL.md",
       "role": "nested-mode",
@@ -2206,12 +2206,12 @@
           "text": "   report. The LitHermes port does not publish or deploy.\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d44e6451b0e9d2206cc1f6fb9deb7dae4e09aef4/packages/lithermes-installer/assets/lithermes-plugin/skills/autoresearch/modes/plan/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/1d72df5c178711c51b832726ee14f6462a3c5821/packages/lithermes-installer/assets/lithermes-plugin/skills/autoresearch/modes/plan/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "id": "autoresearch:predict",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/autoresearch/modes/predict/SKILL.md",
       "role": "nested-mode",
@@ -2226,12 +2226,12 @@
           "text": "## LitHermes child boundary"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d44e6451b0e9d2206cc1f6fb9deb7dae4e09aef4/packages/lithermes-installer/assets/lithermes-plugin/skills/autoresearch/modes/predict/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/1d72df5c178711c51b832726ee14f6462a3c5821/packages/lithermes-installer/assets/lithermes-plugin/skills/autoresearch/modes/predict/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "id": "autoresearch:reason",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/autoresearch/modes/reason/SKILL.md",
       "role": "nested-mode",
@@ -2250,12 +2250,12 @@
           "text": "## LitHermes child boundary"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d44e6451b0e9d2206cc1f6fb9deb7dae4e09aef4/packages/lithermes-installer/assets/lithermes-plugin/skills/autoresearch/modes/reason/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/1d72df5c178711c51b832726ee14f6462a3c5821/packages/lithermes-installer/assets/lithermes-plugin/skills/autoresearch/modes/reason/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "id": "autoresearch:scenario",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/autoresearch/modes/scenario/SKILL.md",
       "role": "nested-mode",
@@ -2274,12 +2274,12 @@
           "text": "## LitHermes child boundary"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d44e6451b0e9d2206cc1f6fb9deb7dae4e09aef4/packages/lithermes-installer/assets/lithermes-plugin/skills/autoresearch/modes/scenario/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/1d72df5c178711c51b832726ee14f6462a3c5821/packages/lithermes-installer/assets/lithermes-plugin/skills/autoresearch/modes/scenario/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "id": "autoresearch:security",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/autoresearch/modes/security/SKILL.md",
       "role": "nested-mode",
@@ -2294,12 +2294,12 @@
           "text": "## LitHermes child boundary"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d44e6451b0e9d2206cc1f6fb9deb7dae4e09aef4/packages/lithermes-installer/assets/lithermes-plugin/skills/autoresearch/modes/security/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/1d72df5c178711c51b832726ee14f6462a3c5821/packages/lithermes-installer/assets/lithermes-plugin/skills/autoresearch/modes/security/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "id": "autoresearch:ship",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/autoresearch/modes/ship/SKILL.md",
       "role": "nested-mode",
@@ -2314,12 +2314,12 @@
           "text": "## LitHermes child boundary"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d44e6451b0e9d2206cc1f6fb9deb7dae4e09aef4/packages/lithermes-installer/assets/lithermes-plugin/skills/autoresearch/modes/ship/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/1d72df5c178711c51b832726ee14f6462a3c5821/packages/lithermes-installer/assets/lithermes-plugin/skills/autoresearch/modes/ship/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "id": "browser-drive",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/browser-drive/SKILL.md",
       "role": "native-entry",
@@ -2346,12 +2346,12 @@
           "text": "  invocation: \"lithermes:<frontmatter.name>\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d44e6451b0e9d2206cc1f6fb9deb7dae4e09aef4/packages/lithermes-installer/assets/lithermes-plugin/skills/browser-drive/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/1d72df5c178711c51b832726ee14f6462a3c5821/packages/lithermes-installer/assets/lithermes-plugin/skills/browser-drive/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "id": "comment-checker",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/comment-checker/SKILL.md",
       "role": "native-entry",
@@ -2370,12 +2370,12 @@
           "text": "- It only concerns comments. It does not lint or reformat code; use Hermes-native LSP /"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d44e6451b0e9d2206cc1f6fb9deb7dae4e09aef4/packages/lithermes-installer/assets/lithermes-plugin/skills/comment-checker/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/1d72df5c178711c51b832726ee14f6462a3c5821/packages/lithermes-installer/assets/lithermes-plugin/skills/comment-checker/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "id": "debugging",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/debugging/SKILL.md",
       "role": "native-entry",
@@ -2426,12 +2426,12 @@
           "text": "- `hermes -z \"Reply READY then stop. lit\"` → expect `READY`, exit 0"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d44e6451b0e9d2206cc1f6fb9deb7dae4e09aef4/packages/lithermes-installer/assets/lithermes-plugin/skills/debugging/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/1d72df5c178711c51b832726ee14f6462a3c5821/packages/lithermes-installer/assets/lithermes-plugin/skills/debugging/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "id": "deep-interview",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/deep-interview/SKILL.md",
       "role": "native-entry",
@@ -2458,12 +2458,12 @@
           "text": "2. Attempt to load the latest relevant context snapshot from `.hermes/lithermes/deep-interview/{slug}-context.md`."
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d44e6451b0e9d2206cc1f6fb9deb7dae4e09aef4/packages/lithermes-installer/assets/lithermes-plugin/skills/deep-interview/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/1d72df5c178711c51b832726ee14f6462a3c5821/packages/lithermes-installer/assets/lithermes-plugin/skills/deep-interview/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "id": "frontend-ui-ux",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/frontend-ui-ux/SKILL.md",
       "role": "native-entry",
@@ -2494,12 +2494,12 @@
           "text": "schema_version: lithermes_llm_contract/v1"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d44e6451b0e9d2206cc1f6fb9deb7dae4e09aef4/packages/lithermes-installer/assets/lithermes-plugin/skills/frontend-ui-ux/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/1d72df5c178711c51b832726ee14f6462a3c5821/packages/lithermes-installer/assets/lithermes-plugin/skills/frontend-ui-ux/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "id": "lit-adhd",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/lit-adhd/SKILL.md",
       "role": "native-entry",
@@ -2526,12 +2526,12 @@
           "text": "- The default run: `node <skill-root>/scripts/adhd.mjs --verdict --session <id> --lang <ko|en>`, once. On a detail request run `node <skill-root>/scripts/adhd.mjs --json --detail --session <id> --lang <ko|en>` instead. Add `--here`, `--sinc"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d44e6451b0e9d2206cc1f6fb9deb7dae4e09aef4/packages/lithermes-installer/assets/lithermes-plugin/skills/lit-adhd/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/1d72df5c178711c51b832726ee14f6462a3c5821/packages/lithermes-installer/assets/lithermes-plugin/skills/lit-adhd/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "id": "lit-brainstorm",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/lit-brainstorm/SKILL.md",
       "role": "native-entry",
@@ -2558,12 +2558,12 @@
           "text": "   `.hermes/lithermes/brainstorm/`."
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d44e6451b0e9d2206cc1f6fb9deb7dae4e09aef4/packages/lithermes-installer/assets/lithermes-plugin/skills/lit-brainstorm/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/1d72df5c178711c51b832726ee14f6462a3c5821/packages/lithermes-installer/assets/lithermes-plugin/skills/lit-brainstorm/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "id": "lit-burnoff-file",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/lit-burnoff-file/SKILL.md",
       "role": "native-entry",
@@ -2573,12 +2573,12 @@
       "reason": "The native contract requires Hermes Agent discovery, routing and host-owned tools; use this product's native installation.",
       "localMarkdownReferences": [],
       "hostEvidence": [],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d44e6451b0e9d2206cc1f6fb9deb7dae4e09aef4/packages/lithermes-installer/assets/lithermes-plugin/skills/lit-burnoff-file/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/1d72df5c178711c51b832726ee14f6462a3c5821/packages/lithermes-installer/assets/lithermes-plugin/skills/lit-burnoff-file/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "id": "lit-burnoff",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/lit-burnoff/SKILL.md",
       "role": "native-entry",
@@ -2605,12 +2605,12 @@
           "text": "| `background_output(task_id=...)` / `wait_agent(...)` | nothing to call — Hermes re-enters each child result separately; update the parent receipt tracker instead of polling |"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d44e6451b0e9d2206cc1f6fb9deb7dae4e09aef4/packages/lithermes-installer/assets/lithermes-plugin/skills/lit-burnoff/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/1d72df5c178711c51b832726ee14f6462a3c5821/packages/lithermes-installer/assets/lithermes-plugin/skills/lit-burnoff/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "id": "lit-code",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/lit-code/SKILL.md",
       "role": "native-entry",
@@ -2620,12 +2620,12 @@
       "reason": "The native contract requires Hermes Agent discovery, routing and host-owned tools; use this product's native installation.",
       "localMarkdownReferences": [],
       "hostEvidence": [],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d44e6451b0e9d2206cc1f6fb9deb7dae4e09aef4/packages/lithermes-installer/assets/lithermes-plugin/skills/lit-code/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/1d72df5c178711c51b832726ee14f6462a3c5821/packages/lithermes-installer/assets/lithermes-plugin/skills/lit-code/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "id": "lit-commit",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/lit-commit/SKILL.md",
       "role": "native-entry",
@@ -2648,12 +2648,12 @@
           "text": "operations. Per LitHermes discipline, do **not** commit, push, force-push, reset,"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d44e6451b0e9d2206cc1f6fb9deb7dae4e09aef4/packages/lithermes-installer/assets/lithermes-plugin/skills/lit-commit/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/1d72df5c178711c51b832726ee14f6462a3c5821/packages/lithermes-installer/assets/lithermes-plugin/skills/lit-commit/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "id": "lit-comprehend",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/lit-comprehend/SKILL.md",
       "role": "native-entry",
@@ -2680,12 +2680,12 @@
           "text": "plugin: lithermes"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d44e6451b0e9d2206cc1f6fb9deb7dae4e09aef4/packages/lithermes-installer/assets/lithermes-plugin/skills/lit-comprehend/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/1d72df5c178711c51b832726ee14f6462a3c5821/packages/lithermes-installer/assets/lithermes-plugin/skills/lit-comprehend/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "id": "lit-crucible",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/lit-crucible/SKILL.md",
       "role": "native-entry",
@@ -2708,12 +2708,12 @@
           "text": "section in `/lit-plan`. Name only executors Hermes has; when every step stays in"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d44e6451b0e9d2206cc1f6fb9deb7dae4e09aef4/packages/lithermes-installer/assets/lithermes-plugin/skills/lit-crucible/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/1d72df5c178711c51b832726ee14f6462a3c5821/packages/lithermes-installer/assets/lithermes-plugin/skills/lit-crucible/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "id": "lit-diagram-drawer",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/lit-diagram-drawer/SKILL.md",
       "role": "native-entry",
@@ -2744,12 +2744,12 @@
           "text": "schema_version: lithermes_llm_contract/v1"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d44e6451b0e9d2206cc1f6fb9deb7dae4e09aef4/packages/lithermes-installer/assets/lithermes-plugin/skills/lit-diagram-drawer/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/1d72df5c178711c51b832726ee14f6462a3c5821/packages/lithermes-installer/assets/lithermes-plugin/skills/lit-diagram-drawer/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "id": "lit-docx",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/lit-docx/SKILL.md",
       "role": "native-entry",
@@ -2780,12 +2780,12 @@
           "text": "schema_version: lithermes_llm_contract/v1"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d44e6451b0e9d2206cc1f6fb9deb7dae4e09aef4/packages/lithermes-installer/assets/lithermes-plugin/skills/lit-docx/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/1d72df5c178711c51b832726ee14f6462a3c5821/packages/lithermes-installer/assets/lithermes-plugin/skills/lit-docx/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "id": "lit-handoff",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/lit-handoff/SKILL.md",
       "role": "native-entry",
@@ -2812,12 +2812,12 @@
           "text": "host: Hermes Agent"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d44e6451b0e9d2206cc1f6fb9deb7dae4e09aef4/packages/lithermes-installer/assets/lithermes-plugin/skills/lit-handoff/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/1d72df5c178711c51b832726ee14f6462a3c5821/packages/lithermes-installer/assets/lithermes-plugin/skills/lit-handoff/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "id": "lit-hijack",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/lit-hijack/SKILL.md",
       "role": "native-entry",
@@ -2844,12 +2844,12 @@
           "text": "{\"schema_version\":\"lithermes_llm_contract/v1\",\"skill_id\":\"lit-hijack\"}"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d44e6451b0e9d2206cc1f6fb9deb7dae4e09aef4/packages/lithermes-installer/assets/lithermes-plugin/skills/lit-hijack/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/1d72df5c178711c51b832726ee14f6462a3c5821/packages/lithermes-installer/assets/lithermes-plugin/skills/lit-hijack/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "id": "lit-humanizer",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/lit-humanizer/SKILL.md",
       "role": "native-entry",
@@ -2876,12 +2876,12 @@
           "text": "For a file edit, the Hermes `pre_tool_call` guard blocks block-tier findings in added text passed to `write_file` or `patch` for Markdown, HTML, text, TeX, CSV, SVG, reStructuredText, and AsciiDoc files. Warn-tier findings arrive as advisor"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d44e6451b0e9d2206cc1f6fb9deb7dae4e09aef4/packages/lithermes-installer/assets/lithermes-plugin/skills/lit-humanizer/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/1d72df5c178711c51b832726ee14f6462a3c5821/packages/lithermes-installer/assets/lithermes-plugin/skills/lit-humanizer/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "id": "lit-init",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/lit-init/SKILL.md",
       "role": "native-entry",
@@ -2908,12 +2908,12 @@
           "text": "read-only `delegate_task` children for discovery, Hermes' `lsp` tools for the code map, and parallel"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d44e6451b0e9d2206cc1f6fb9deb7dae4e09aef4/packages/lithermes-installer/assets/lithermes-plugin/skills/lit-init/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/1d72df5c178711c51b832726ee14f6462a3c5821/packages/lithermes-installer/assets/lithermes-plugin/skills/lit-init/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "id": "lit-plan",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/lit-plan/SKILL.md",
       "role": "native-entry",
@@ -2940,12 +2940,12 @@
           "text": "> per-child model selection, and no `agents/*.toml`. LitHermes adds durable tools"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d44e6451b0e9d2206cc1f6fb9deb7dae4e09aef4/packages/lithermes-installer/assets/lithermes-plugin/skills/lit-plan/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/1d72df5c178711c51b832726ee14f6462a3c5821/packages/lithermes-installer/assets/lithermes-plugin/skills/lit-plan/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "id": "lit-pptx",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/lit-pptx/SKILL.md",
       "role": "native-entry",
@@ -2976,12 +2976,12 @@
           "text": "schema_version: lithermes_llm_contract/v1"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d44e6451b0e9d2206cc1f6fb9deb7dae4e09aef4/packages/lithermes-installer/assets/lithermes-plugin/skills/lit-pptx/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/1d72df5c178711c51b832726ee14f6462a3c5821/packages/lithermes-installer/assets/lithermes-plugin/skills/lit-pptx/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "id": "lit-schematic",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/lit-schematic/SKILL.md",
       "role": "native-entry",
@@ -3012,12 +3012,12 @@
           "text": "schema_version: lithermes_llm_contract/v1"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d44e6451b0e9d2206cc1f6fb9deb7dae4e09aef4/packages/lithermes-installer/assets/lithermes-plugin/skills/lit-schematic/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/1d72df5c178711c51b832726ee14f6462a3c5821/packages/lithermes-installer/assets/lithermes-plugin/skills/lit-schematic/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "id": "lit-scientific-visualization",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/lit-scientific-visualization/SKILL.md",
       "role": "native-entry",
@@ -3048,12 +3048,12 @@
           "text": "The scientific-visualization source it reads before plotting moved with it and sits inside that folder, at `variants/lithermes/lit-scientific-visualization/vendor/scientific-visualization`."
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d44e6451b0e9d2206cc1f6fb9deb7dae4e09aef4/packages/lithermes-installer/assets/lithermes-plugin/skills/lit-scientific-visualization/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/1d72df5c178711c51b832726ee14f6462a3c5821/packages/lithermes-installer/assets/lithermes-plugin/skills/lit-scientific-visualization/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "id": "lit-team",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/lit-team/SKILL.md",
       "role": "native-entry",
@@ -3080,12 +3080,12 @@
           "text": "# LitHermes Team Lead"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d44e6451b0e9d2206cc1f6fb9deb7dae4e09aef4/packages/lithermes-installer/assets/lithermes-plugin/skills/lit-team/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/1d72df5c178711c51b832726ee14f6462a3c5821/packages/lithermes-installer/assets/lithermes-plugin/skills/lit-team/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "id": "lit-typographic-motion",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/lit-typographic-motion/SKILL.md",
       "role": "native-entry",
@@ -3116,12 +3116,12 @@
           "text": "schema_version: lithermes_llm_contract/v1"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d44e6451b0e9d2206cc1f6fb9deb7dae4e09aef4/packages/lithermes-installer/assets/lithermes-plugin/skills/lit-typographic-motion/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/1d72df5c178711c51b832726ee14f6462a3c5821/packages/lithermes-installer/assets/lithermes-plugin/skills/lit-typographic-motion/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "id": "lit-xlsx",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/lit-xlsx/SKILL.md",
       "role": "native-entry",
@@ -3152,12 +3152,12 @@
           "text": "schema_version: lithermes_llm_contract/v1"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d44e6451b0e9d2206cc1f6fb9deb7dae4e09aef4/packages/lithermes-installer/assets/lithermes-plugin/skills/lit-xlsx/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/1d72df5c178711c51b832726ee14f6462a3c5821/packages/lithermes-installer/assets/lithermes-plugin/skills/lit-xlsx/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "id": "litgoal",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/litgoal/SKILL.md",
       "role": "native-entry",
@@ -3184,12 +3184,12 @@
           "text": "`<workspace>/.hermes/lithermes/litgoal/`:"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d44e6451b0e9d2206cc1f6fb9deb7dae4e09aef4/packages/lithermes-installer/assets/lithermes-plugin/skills/litgoal/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/1d72df5c178711c51b832726ee14f6462a3c5821/packages/lithermes-installer/assets/lithermes-plugin/skills/litgoal/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "id": "litresearch",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/litresearch/SKILL.md",
       "role": "native-entry",
@@ -3216,17 +3216,17 @@
           "text": "3. Use Hermes-native surfaces only: slash commands, `pre_llm_call` context,"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d44e6451b0e9d2206cc1f6fb9deb7dae4e09aef4/packages/lithermes-installer/assets/lithermes-plugin/skills/litresearch/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/1d72df5c178711c51b832726ee14f6462a3c5821/packages/lithermes-installer/assets/lithermes-plugin/skills/litresearch/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "id": "litwork",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/litwork/SKILL.md",
       "role": "native-entry",
-      "sha256": "e523c4c9c5e8a30920c867ee34b5846f4b317a43ea4a2f736d4d31df5daa7c2a",
-      "bytes": 19233,
+      "sha256": "de2cb9f7682cf041d9967d97c323739453a9b885e54ab10f42bb36ba03a86335",
+      "bytes": 19256,
       "classification": "host-dependent",
       "reason": "The native contract requires Hermes Agent discovery, routing and host-owned tools; use this product's native installation.",
       "localMarkdownReferences": [],
@@ -3248,12 +3248,12 @@
           "text": "  Hermes working directory. Do not copy or install them in the account home"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d44e6451b0e9d2206cc1f6fb9deb7dae4e09aef4/packages/lithermes-installer/assets/lithermes-plugin/skills/litwork/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/1d72df5c178711c51b832726ee14f6462a3c5821/packages/lithermes-installer/assets/lithermes-plugin/skills/litwork/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "id": "lsp-setup",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/lsp-setup/SKILL.md",
       "role": "native-entry",
@@ -3280,12 +3280,12 @@
           "text": "config when Hermes does not already ship it, then verify with a real"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d44e6451b0e9d2206cc1f6fb9deb7dae4e09aef4/packages/lithermes-installer/assets/lithermes-plugin/skills/lsp-setup/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/1d72df5c178711c51b832726ee14f6462a3c5821/packages/lithermes-installer/assets/lithermes-plugin/skills/lsp-setup/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "id": "lsp",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/lsp/SKILL.md",
       "role": "native-entry",
@@ -3312,12 +3312,12 @@
           "text": "here. After edits, read the diagnostics Hermes already reported; to manage"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d44e6451b0e9d2206cc1f6fb9deb7dae4e09aef4/packages/lithermes-installer/assets/lithermes-plugin/skills/lsp/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/1d72df5c178711c51b832726ee14f6462a3c5821/packages/lithermes-installer/assets/lithermes-plugin/skills/lsp/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "id": "readme-studio",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/readme-studio/SKILL.md",
       "role": "native-entry",
@@ -3348,12 +3348,12 @@
           "text": "schema_version: lithermes_llm_contract/v1"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d44e6451b0e9d2206cc1f6fb9deb7dae4e09aef4/packages/lithermes-installer/assets/lithermes-plugin/skills/readme-studio/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/1d72df5c178711c51b832726ee14f6462a3c5821/packages/lithermes-installer/assets/lithermes-plugin/skills/readme-studio/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "id": "refactor",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/refactor/SKILL.md",
       "role": "native-entry",
@@ -3380,12 +3380,12 @@
           "text": "| any background-output / wait-for-agent poll | nothing to call — Hermes re-enters separate child results; update the parent-owned receipt tracker instead of polling |"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d44e6451b0e9d2206cc1f6fb9deb7dae4e09aef4/packages/lithermes-installer/assets/lithermes-plugin/skills/refactor/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/1d72df5c178711c51b832726ee14f6462a3c5821/packages/lithermes-installer/assets/lithermes-plugin/skills/refactor/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "id": "review-work",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/review-work/SKILL.md",
       "role": "native-entry",
@@ -3412,12 +3412,12 @@
           "text": "| copy sibling repo prose or foreign harness names | rewrite in Hermes vocabulary: `plugin.yaml`, Python hooks, `delegate_task`, `goal_*` |"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d44e6451b0e9d2206cc1f6fb9deb7dae4e09aef4/packages/lithermes-installer/assets/lithermes-plugin/skills/review-work/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/1d72df5c178711c51b832726ee14f6462a3c5821/packages/lithermes-installer/assets/lithermes-plugin/skills/review-work/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "id": "rules",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/rules/SKILL.md",
       "role": "native-entry",
@@ -3444,17 +3444,17 @@
           "text": "   up to the project root and additionally discovers `.lithermes/rules`,"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d44e6451b0e9d2206cc1f6fb9deb7dae4e09aef4/packages/lithermes-installer/assets/lithermes-plugin/skills/rules/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/1d72df5c178711c51b832726ee14f6462a3c5821/packages/lithermes-installer/assets/lithermes-plugin/skills/rules/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "id": "start-work",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/start-work/SKILL.md",
       "role": "native-entry",
-      "sha256": "20d8a871df7c003e7124f7f683fc74d0b9c0bafc20b5582d301d11d2296c3bb0",
-      "bytes": 35967,
+      "sha256": "eb44ce6a23075001e376b4862c38cdfeaa8ad8156d2066b6968838b3f88d0e8d",
+      "bytes": 36044,
       "classification": "host-dependent",
       "reason": "The native contract requires Hermes Agent discovery, routing and host-owned tools; use this product's native installation.",
       "localMarkdownReferences": [],
@@ -3476,12 +3476,12 @@
           "text": "  `$HERMES_HOME/lithermes/goal/`); only the hook handles approval. A `yes` you did not see answered by"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d44e6451b0e9d2206cc1f6fb9deb7dae4e09aef4/packages/lithermes-installer/assets/lithermes-plugin/skills/start-work/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/1d72df5c178711c51b832726ee14f6462a3c5821/packages/lithermes-installer/assets/lithermes-plugin/skills/start-work/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "id": "structural-search",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/structural-search/SKILL.md",
       "role": "native-entry",
@@ -3508,12 +3508,12 @@
           "text": "  \"schema_version\": \"lithermes_llm_contract/v1\","
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d44e6451b0e9d2206cc1f6fb9deb7dae4e09aef4/packages/lithermes-installer/assets/lithermes-plugin/skills/structural-search/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/1d72df5c178711c51b832726ee14f6462a3c5821/packages/lithermes-installer/assets/lithermes-plugin/skills/structural-search/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "id": "ultra-brainstorm",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/ultra-brainstorm/SKILL.md",
       "role": "native-entry",
@@ -3540,12 +3540,12 @@
           "text": "- Never change the Hermes config. When the profile would run the children on an expensive model,"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d44e6451b0e9d2206cc1f6fb9deb7dae4e09aef4/packages/lithermes-installer/assets/lithermes-plugin/skills/ultra-brainstorm/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/1d72df5c178711c51b832726ee14f6462a3c5821/packages/lithermes-installer/assets/lithermes-plugin/skills/ultra-brainstorm/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "id": "visual-qa",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/visual-qa/SKILL.md",
       "role": "native-entry",
@@ -3576,12 +3576,12 @@
           "text": "schema_version: lithermes_llm_contract/v1"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d44e6451b0e9d2206cc1f6fb9deb7dae4e09aef4/packages/lithermes-installer/assets/lithermes-plugin/skills/visual-qa/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/1d72df5c178711c51b832726ee14f6462a3c5821/packages/lithermes-installer/assets/lithermes-plugin/skills/visual-qa/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "id": "wikify",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/wikify/SKILL.md",
       "role": "native-entry",
@@ -3608,12 +3608,12 @@
           "text": "`hermes lithermes knowledge` CLI. Code, fences, quotations, paths, substrings,"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d44e6451b0e9d2206cc1f6fb9deb7dae4e09aef4/packages/lithermes-installer/assets/lithermes-plugin/skills/wikify/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/1d72df5c178711c51b832726ee14f6462a3c5821/packages/lithermes-installer/assets/lithermes-plugin/skills/wikify/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "id": "ingest",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/wikify/modes/ingest/SKILL.md",
       "role": "nested-mode",
@@ -3628,12 +3628,12 @@
           "text": "## LitHermes child boundary"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d44e6451b0e9d2206cc1f6fb9deb7dae4e09aef4/packages/lithermes-installer/assets/lithermes-plugin/skills/wikify/modes/ingest/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/1d72df5c178711c51b832726ee14f6462a3c5821/packages/lithermes-installer/assets/lithermes-plugin/skills/wikify/modes/ingest/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "id": "init",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/wikify/modes/init/SKILL.md",
       "role": "nested-mode",
@@ -3648,12 +3648,12 @@
           "text": "## LitHermes child boundary"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d44e6451b0e9d2206cc1f6fb9deb7dae4e09aef4/packages/lithermes-installer/assets/lithermes-plugin/skills/wikify/modes/init/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/1d72df5c178711c51b832726ee14f6462a3c5821/packages/lithermes-installer/assets/lithermes-plugin/skills/wikify/modes/init/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "id": "lint",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/wikify/modes/lint/SKILL.md",
       "role": "nested-mode",
@@ -3668,12 +3668,12 @@
           "text": "## LitHermes child boundary"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d44e6451b0e9d2206cc1f6fb9deb7dae4e09aef4/packages/lithermes-installer/assets/lithermes-plugin/skills/wikify/modes/lint/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/1d72df5c178711c51b832726ee14f6462a3c5821/packages/lithermes-installer/assets/lithermes-plugin/skills/wikify/modes/lint/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "id": "query",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/wikify/modes/query/SKILL.md",
       "role": "nested-mode",
@@ -3688,12 +3688,12 @@
           "text": "## LitHermes child boundary"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d44e6451b0e9d2206cc1f6fb9deb7dae4e09aef4/packages/lithermes-installer/assets/lithermes-plugin/skills/wikify/modes/query/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/1d72df5c178711c51b832726ee14f6462a3c5821/packages/lithermes-installer/assets/lithermes-plugin/skills/wikify/modes/query/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "id": "save",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/wikify/modes/save/SKILL.md",
       "role": "nested-mode",
@@ -3708,12 +3708,12 @@
           "text": "## LitHermes child boundary"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d44e6451b0e9d2206cc1f6fb9deb7dae4e09aef4/packages/lithermes-installer/assets/lithermes-plugin/skills/wikify/modes/save/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/1d72df5c178711c51b832726ee14f6462a3c5821/packages/lithermes-installer/assets/lithermes-plugin/skills/wikify/modes/save/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "id": "handoff",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/vendor/handoff/SKILL.md",
       "role": "vendor-reference",
@@ -3723,7 +3723,7 @@
       "reason": "This supporting document belongs to its enclosing native distribution, not an independent installation.",
       "localMarkdownReferences": [],
       "hostEvidence": [],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d44e6451b0e9d2206cc1f6fb9deb7dae4e09aef4/packages/lithermes-installer/assets/lithermes-plugin/vendor/handoff/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/1d72df5c178711c51b832726ee14f6462a3c5821/packages/lithermes-installer/assets/lithermes-plugin/vendor/handoff/SKILL.md"
     },
     {
       "product": "codex",

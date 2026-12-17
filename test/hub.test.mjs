@@ -39,8 +39,8 @@ test('the hub binds the 2026-12-17 public release commits', async () => {
     "name": "LitClaude"
   },
   "hermes": {
-    "version": "1.1.1",
-    "sourceCommit": "d44e6451b0e9d2206cc1f6fb9deb7dae4e09aef4",
+    "version": "1.1.2",
+    "sourceCommit": "1d72df5c178711c51b832726ee14f6462a3c5821",
     "repository": "https://github.com/wjgoarxiv/lithermes",
     "name": "LitHermes"
   },
@@ -88,7 +88,7 @@ test('the hub binds the 2026-12-17 public release commits', async () => {
   assert.equal(marketplace.plugins[0].source.sha, release.claude.sourceCommit);
   const status = await readFile(new URL('../docs/release-status.md', import.meta.url), 'utf8');
   for (const expected of Object.values(release)) {
-    const row = status.split('\n').find((line) => line.startsWith(`| ${expected.name} | ${expected.version} | published |`));
+    const row = status.split('\n').find((line) => line.startsWith(`| ${expected.name} | ${expected.version} | ${expected.state ?? 'published'} |`));
     assert(row && row.includes(expected.sourceCommit), `Missing release row for ${expected.name}`);
   }
 });
@@ -240,8 +240,8 @@ test('new member installation and native registration remain host-specific', asy
 });
 
 test('the catalog pins the 2026-12-17 releases and the brand gallery installs the 2026-12-17 releases', async () => {
-  const catalogued = { claude: '1.1.0', hermes: '1.1.1', codex: '1.1.1', opencode: '1.1.2', grok: '1.1.1', muse: '1.1.1', gravity: '1.1.1' };
-  const current = { claude: '1.1.0', hermes: '1.1.1', codex: '1.1.1', opencode: '1.1.2', grok: '1.1.1', muse: '1.1.1', gravity: '1.1.1' };
+  const catalogued = { claude: '1.1.0', hermes: '1.1.2', codex: '1.1.1', opencode: '1.1.2', grok: '1.1.1', muse: '1.1.1', gravity: '1.1.1' };
+  const current = { claude: '1.1.0', hermes: '1.1.2', codex: '1.1.1', opencode: '1.1.2', grok: '1.1.1', muse: '1.1.1', gravity: '1.1.1' };
   const inventory = JSON.parse(await readFile(new URL('../docs/skill-inventory.json', import.meta.url), 'utf8'));
   assert.equal(inventory.state, 'released');
   for (const product of inventory.products) {
