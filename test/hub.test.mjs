@@ -45,8 +45,8 @@ test('the hub binds the 2026-12-18 public release commits', async () => {
     "name": "LitHermes"
   },
   "codex": {
-    "version": "1.1.2",
-    "sourceCommit": "a0c7aade5daf5064457410d54502068575f1f581",
+    "version": "1.1.3",
+    "sourceCommit": "503309c33526020514eab2c9a2a8a1cf32c9b4b6",
     "repository": "https://github.com/wjgoarxiv/litcodex",
     "name": "LitCodex"
   },
@@ -240,8 +240,8 @@ test('new member installation and native registration remain host-specific', asy
 });
 
 test('the catalog pins the 2026-12-18 releases and the brand gallery installs the 2026-12-18 releases', async () => {
-  const catalogued = { claude: '1.1.1', hermes: '1.1.3', codex: '1.1.2', opencode: '1.1.3', grok: '1.1.2', muse: '1.1.2', gravity: '1.1.2' };
-  const current = { claude: '1.1.1', hermes: '1.1.3', codex: '1.1.2', opencode: '1.1.3', grok: '1.1.2', muse: '1.1.2', gravity: '1.1.2' };
+  const catalogued = { claude: '1.1.1', hermes: '1.1.3', codex: '1.1.3', opencode: '1.1.3', grok: '1.1.2', muse: '1.1.2', gravity: '1.1.2' };
+  const current = { claude: '1.1.1', hermes: '1.1.3', codex: '1.1.3', opencode: '1.1.3', grok: '1.1.2', muse: '1.1.2', gravity: '1.1.2' };
   const inventory = JSON.parse(await readFile(new URL('../docs/skill-inventory.json', import.meta.url), 'utf8'));
   assert.equal(inventory.state, 'released');
   for (const product of inventory.products) {

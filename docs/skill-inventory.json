@@ -30,14 +30,14 @@
     {
       "id": "codex",
       "host": "Codex CLI",
-      "version": "1.1.2",
+      "version": "1.1.3",
       "repository": "https://github.com/wjgoarxiv/litcodex",
-      "sourceCommit": "a0c7aade5daf5064457410d54502068575f1f581",
+      "sourceCommit": "503309c33526020514eab2c9a2a8a1cf32c9b4b6",
       "licensePath": "licenses/codex-MIT.txt",
       "licenseSha256": "d554c256cf439e9ffd704b37e61b45f6f618a44b3dae62304b86cb67634c077b",
       "licenseBytes": 1073,
       "sourceHistory": "curated-public",
-      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/tree/a0c7aade5daf5064457410d54502068575f1f581"
+      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/tree/503309c33526020514eab2c9a2a8a1cf32c9b4b6"
     },
     {
       "id": "opencode",
@@ -3728,7 +3728,7 @@
     {
       "product": "codex",
       "host": "Codex CLI",
-      "version": "1.1.2",
+      "version": "1.1.3",
       "id": "lit-korean",
       "path": "packages/litcodex-ai/src/install/test-fixtures/legacy-lit-korean/SKILL.md",
       "role": "test-fixture",
@@ -3755,12 +3755,12 @@
           "text": "registration_surface: \"Codex plugin skills root at plugins/litcodex/skills/lit-korean/SKILL.md\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/a0c7aade5daf5064457410d54502068575f1f581/packages/litcodex-ai/src/install/test-fixtures/legacy-lit-korean/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/503309c33526020514eab2c9a2a8a1cf32c9b4b6/packages/litcodex-ai/src/install/test-fixtures/legacy-lit-korean/SKILL.md"
     },
     {
       "product": "codex",
       "host": "Codex CLI",
-      "version": "1.1.2",
+      "version": "1.1.3",
       "id": "autoconference",
       "path": "plugins/litcodex/skills/autoconference/SKILL.md",
       "role": "native-entry",
@@ -3787,12 +3787,12 @@
           "text": "selection_surface: \"$litcodex:autoconference in the Codex skill picker\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/a0c7aade5daf5064457410d54502068575f1f581/plugins/litcodex/skills/autoconference/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/503309c33526020514eab2c9a2a8a1cf32c9b4b6/plugins/litcodex/skills/autoconference/SKILL.md"
     },
     {
       "product": "codex",
       "host": "Codex CLI",
-      "version": "1.1.2",
+      "version": "1.1.3",
       "id": "autoresearch",
       "path": "plugins/litcodex/skills/autoresearch/SKILL.md",
       "role": "native-entry",
@@ -3819,12 +3819,12 @@
           "text": "selection_surface: \"$litcodex:autoresearch in the Codex skill picker\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/a0c7aade5daf5064457410d54502068575f1f581/plugins/litcodex/skills/autoresearch/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/503309c33526020514eab2c9a2a8a1cf32c9b4b6/plugins/litcodex/skills/autoresearch/SKILL.md"
     },
     {
       "product": "codex",
       "host": "Codex CLI",
-      "version": "1.1.2",
+      "version": "1.1.3",
       "id": "browser-drive",
       "path": "plugins/litcodex/skills/browser-drive/SKILL.md",
       "role": "native-entry",
@@ -3853,12 +3853,12 @@
           "text": "  - \"exact $litcodex:browser-drive\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/a0c7aade5daf5064457410d54502068575f1f581/plugins/litcodex/skills/browser-drive/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/503309c33526020514eab2c9a2a8a1cf32c9b4b6/plugins/litcodex/skills/browser-drive/SKILL.md"
     },
     {
       "product": "codex",
       "host": "Codex CLI",
-      "version": "1.1.2",
+      "version": "1.1.3",
       "id": "coding-session-audit",
       "path": "plugins/litcodex/skills/coding-session-audit/SKILL.md",
       "role": "native-entry",
@@ -3889,12 +3889,12 @@
           "text": "| The installed Codex CLI has no verified resume/fork surface | Do not invent syntax; provide a handoff instead |"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/a0c7aade5daf5064457410d54502068575f1f581/plugins/litcodex/skills/coding-session-audit/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/503309c33526020514eab2c9a2a8a1cf32c9b4b6/plugins/litcodex/skills/coding-session-audit/SKILL.md"
     },
     {
       "product": "codex",
       "host": "Codex CLI",
-      "version": "1.1.2",
+      "version": "1.1.3",
       "id": "comment-checker",
       "path": "plugins/litcodex/skills/comment-checker/SKILL.md",
       "role": "native-entry",
@@ -3923,12 +3923,12 @@
           "text": "registration_surface: \"Codex plugin skills root at plugins/litcodex/skills/comment-checker/SKILL.md\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/a0c7aade5daf5064457410d54502068575f1f581/plugins/litcodex/skills/comment-checker/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/503309c33526020514eab2c9a2a8a1cf32c9b4b6/plugins/litcodex/skills/comment-checker/SKILL.md"
     },
     {
       "product": "codex",
       "host": "Codex CLI",
-      "version": "1.1.2",
+      "version": "1.1.3",
       "id": "debugging",
       "path": "plugins/litcodex/skills/debugging/SKILL.md",
       "role": "native-entry",
@@ -3979,12 +3979,12 @@
           "text": "registration_surface: \"Codex plugin skills root at plugins/litcodex/skills/debugging/SKILL.md\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/a0c7aade5daf5064457410d54502068575f1f581/plugins/litcodex/skills/debugging/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/503309c33526020514eab2c9a2a8a1cf32c9b4b6/plugins/litcodex/skills/debugging/SKILL.md"
     },
     {
       "product": "codex",
       "host": "Codex CLI",
-      "version": "1.1.2",
+      "version": "1.1.3",
       "id": "deep-interview",
       "path": "plugins/litcodex/skills/deep-interview/SKILL.md",
       "role": "native-entry",
@@ -4011,12 +4011,12 @@
           "text": "registration_surface: \"plugins/litcodex/skills/deep-interview/SKILL.md\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/a0c7aade5daf5064457410d54502068575f1f581/plugins/litcodex/skills/deep-interview/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/503309c33526020514eab2c9a2a8a1cf32c9b4b6/plugins/litcodex/skills/deep-interview/SKILL.md"
     },
     {
       "product": "codex",
       "host": "Codex CLI",
-      "version": "1.1.2",
+      "version": "1.1.3",
       "id": "frontend-ui-ux",
       "path": "plugins/litcodex/skills/frontend-ui-ux/SKILL.md",
       "role": "native-entry",
@@ -4047,12 +4047,12 @@
           "text": "This is a stub. frontend-ui-ux makes a web interface from one locked design direction, inspected across the responsive matrix. It is now a LitFamily extension, kept in **wjgoarxiv-skills** (`design` family); its self-contained Codex edition"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/a0c7aade5daf5064457410d54502068575f1f581/plugins/litcodex/skills/frontend-ui-ux/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/503309c33526020514eab2c9a2a8a1cf32c9b4b6/plugins/litcodex/skills/frontend-ui-ux/SKILL.md"
     },
     {
       "product": "codex",
       "host": "Codex CLI",
-      "version": "1.1.2",
+      "version": "1.1.3",
       "id": "lit-adhd",
       "path": "plugins/litcodex/skills/lit-adhd/SKILL.md",
       "role": "native-entry",
@@ -4079,12 +4079,12 @@
           "text": "host: Codex CLI"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/a0c7aade5daf5064457410d54502068575f1f581/plugins/litcodex/skills/lit-adhd/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/503309c33526020514eab2c9a2a8a1cf32c9b4b6/plugins/litcodex/skills/lit-adhd/SKILL.md"
     },
     {
       "product": "codex",
       "host": "Codex CLI",
-      "version": "1.1.2",
+      "version": "1.1.3",
       "id": "lit-brainstorm",
       "path": "plugins/litcodex/skills/lit-brainstorm/SKILL.md",
       "role": "native-entry",
@@ -4111,12 +4111,12 @@
           "text": "registration_surface: \"Codex plugin skills root at plugins/litcodex/skills/lit-brainstorm/SKILL.md\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/a0c7aade5daf5064457410d54502068575f1f581/plugins/litcodex/skills/lit-brainstorm/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/503309c33526020514eab2c9a2a8a1cf32c9b4b6/plugins/litcodex/skills/lit-brainstorm/SKILL.md"
     },
     {
       "product": "codex",
       "host": "Codex CLI",
-      "version": "1.1.2",
+      "version": "1.1.3",
       "id": "lit-burnoff-file",
       "path": "plugins/litcodex/skills/lit-burnoff-file/SKILL.md",
       "role": "native-entry",
@@ -4147,12 +4147,12 @@
           "text": "registration_surface: \"Codex plugin skills root at plugins/litcodex/skills/lit-burnoff-file/SKILL.md\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/a0c7aade5daf5064457410d54502068575f1f581/plugins/litcodex/skills/lit-burnoff-file/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/503309c33526020514eab2c9a2a8a1cf32c9b4b6/plugins/litcodex/skills/lit-burnoff-file/SKILL.md"
     },
     {
       "product": "codex",
       "host": "Codex CLI",
-      "version": "1.1.2",
+      "version": "1.1.3",
       "id": "lit-burnoff",
       "path": "plugins/litcodex/skills/lit-burnoff/SKILL.md",
       "role": "native-entry",
@@ -4181,12 +4181,12 @@
           "text": "registration_surface: \"Codex plugin skills root at plugins/litcodex/skills/lit-burnoff/SKILL.md\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/a0c7aade5daf5064457410d54502068575f1f581/plugins/litcodex/skills/lit-burnoff/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/503309c33526020514eab2c9a2a8a1cf32c9b4b6/plugins/litcodex/skills/lit-burnoff/SKILL.md"
     },
     {
       "product": "codex",
       "host": "Codex CLI",
-      "version": "1.1.2",
+      "version": "1.1.3",
       "id": "lit-code",
       "path": "plugins/litcodex/skills/lit-code/SKILL.md",
       "role": "native-entry",
@@ -4216,12 +4216,12 @@
           "text": "registration_surface: \"Codex plugin skills root at plugins/litcodex/skills/lit-code/SKILL.md\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/a0c7aade5daf5064457410d54502068575f1f581/plugins/litcodex/skills/lit-code/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/503309c33526020514eab2c9a2a8a1cf32c9b4b6/plugins/litcodex/skills/lit-code/SKILL.md"
     },
     {
       "product": "codex",
       "host": "Codex CLI",
-      "version": "1.1.2",
+      "version": "1.1.3",
       "id": "lit-commit",
       "path": "plugins/litcodex/skills/lit-commit/SKILL.md",
       "role": "native-entry",
@@ -4250,12 +4250,12 @@
           "text": "registration_surface: \"Codex plugin skills root at plugins/litcodex/skills/lit-commit/SKILL.md\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/a0c7aade5daf5064457410d54502068575f1f581/plugins/litcodex/skills/lit-commit/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/503309c33526020514eab2c9a2a8a1cf32c9b4b6/plugins/litcodex/skills/lit-commit/SKILL.md"
     },
     {
       "product": "codex",
       "host": "Codex CLI",
-      "version": "1.1.2",
+      "version": "1.1.3",
       "id": "lit-comprehend",
       "path": "plugins/litcodex/skills/lit-comprehend/SKILL.md",
       "role": "native-entry",
@@ -4282,12 +4282,12 @@
           "text": "registration_surface: \"Codex plugin skills root at plugins/litcodex/skills/lit-comprehend/SKILL.md\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/a0c7aade5daf5064457410d54502068575f1f581/plugins/litcodex/skills/lit-comprehend/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/503309c33526020514eab2c9a2a8a1cf32c9b4b6/plugins/litcodex/skills/lit-comprehend/SKILL.md"
     },
     {
       "product": "codex",
       "host": "Codex CLI",
-      "version": "1.1.2",
+      "version": "1.1.3",
       "id": "lit-crucible",
       "path": "plugins/litcodex/skills/lit-crucible/SKILL.md",
       "role": "native-entry",
@@ -4314,12 +4314,12 @@
           "text": "registration_surface: \"Codex plugin skills root at plugins/litcodex/skills/lit-crucible/SKILL.md\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/a0c7aade5daf5064457410d54502068575f1f581/plugins/litcodex/skills/lit-crucible/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/503309c33526020514eab2c9a2a8a1cf32c9b4b6/plugins/litcodex/skills/lit-crucible/SKILL.md"
     },
     {
       "product": "codex",
       "host": "Codex CLI",
-      "version": "1.1.2",
+      "version": "1.1.3",
       "id": "lit-diagram-drawer",
       "path": "plugins/litcodex/skills/lit-diagram-drawer/SKILL.md",
       "role": "native-entry",
@@ -4350,12 +4350,12 @@
           "text": "This is a stub. lit-diagram-drawer makes an architecture, workflow, sequence or concept diagram as checked HTML and SVG with PNG export. It is now a LitFamily extension, kept in **wjgoarxiv-skills** (`figures` family); its self-contained Co"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/a0c7aade5daf5064457410d54502068575f1f581/plugins/litcodex/skills/lit-diagram-drawer/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/503309c33526020514eab2c9a2a8a1cf32c9b4b6/plugins/litcodex/skills/lit-diagram-drawer/SKILL.md"
     },
     {
       "product": "codex",
       "host": "Codex CLI",
-      "version": "1.1.2",
+      "version": "1.1.3",
       "id": "lit-docx",
       "path": "plugins/litcodex/skills/lit-docx/SKILL.md",
       "role": "native-entry",
@@ -4386,12 +4386,12 @@
           "text": "This is a stub. lit-docx makes a finished Word document (.docx) in a chosen direction or publisher profile, plus DOCX or PDF to Markdown and in-place edits. It is now a LitFamily extension, kept in **wjgoarxiv-skills** (`documents` family);"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/a0c7aade5daf5064457410d54502068575f1f581/plugins/litcodex/skills/lit-docx/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/503309c33526020514eab2c9a2a8a1cf32c9b4b6/plugins/litcodex/skills/lit-docx/SKILL.md"
     },
     {
       "product": "codex",
       "host": "Codex CLI",
-      "version": "1.1.2",
+      "version": "1.1.3",
       "id": "lit-fetch",
       "path": "plugins/litcodex/skills/lit-fetch/SKILL.md",
       "role": "native-entry",
@@ -4418,12 +4418,12 @@
           "text": "registration_surface: \"Codex plugin skills root at plugins/litcodex/skills/lit-fetch/SKILL.md\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/a0c7aade5daf5064457410d54502068575f1f581/plugins/litcodex/skills/lit-fetch/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/503309c33526020514eab2c9a2a8a1cf32c9b4b6/plugins/litcodex/skills/lit-fetch/SKILL.md"
     },
     {
       "product": "codex",
       "host": "Codex CLI",
-      "version": "1.1.2",
+      "version": "1.1.3",
       "id": "lit-handoff",
       "path": "plugins/litcodex/skills/lit-handoff/SKILL.md",
       "role": "native-entry",
@@ -4450,12 +4450,12 @@
           "text": "  - \"$litcodex:lit-handoff\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/a0c7aade5daf5064457410d54502068575f1f581/plugins/litcodex/skills/lit-handoff/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/503309c33526020514eab2c9a2a8a1cf32c9b4b6/plugins/litcodex/skills/lit-handoff/SKILL.md"
     },
     {
       "product": "codex",
       "host": "Codex CLI",
-      "version": "1.1.2",
+      "version": "1.1.3",
       "id": "lit-hijack",
       "path": "plugins/litcodex/skills/lit-hijack/SKILL.md",
       "role": "native-entry",
@@ -4482,12 +4482,12 @@
           "text": "registration_surface: \"Codex plugin skills root at plugins/litcodex/skills/lit-hijack/SKILL.md\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/a0c7aade5daf5064457410d54502068575f1f581/plugins/litcodex/skills/lit-hijack/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/503309c33526020514eab2c9a2a8a1cf32c9b4b6/plugins/litcodex/skills/lit-hijack/SKILL.md"
     },
     {
       "product": "codex",
       "host": "Codex CLI",
-      "version": "1.1.2",
+      "version": "1.1.3",
       "id": "lit-humanizer",
       "path": "plugins/litcodex/skills/lit-humanizer/SKILL.md",
       "role": "native-entry",
@@ -4514,12 +4514,12 @@
           "text": "Treat this file as the Codex skill contract. The Codex skill picker and `plugin.json` entry `skills: \"./skills/\"` are the native discovery surfaces. Invoke with `$litcodex:lit-humanizer` or an explicit leading bare invocation; compatibility"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/a0c7aade5daf5064457410d54502068575f1f581/plugins/litcodex/skills/lit-humanizer/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/503309c33526020514eab2c9a2a8a1cf32c9b4b6/plugins/litcodex/skills/lit-humanizer/SKILL.md"
     },
     {
       "product": "codex",
       "host": "Codex CLI",
-      "version": "1.1.2",
+      "version": "1.1.3",
       "id": "lit-init",
       "path": "plugins/litcodex/skills/lit-init/SKILL.md",
       "role": "native-entry",
@@ -4548,12 +4548,12 @@
           "text": "registration_surface: \"Codex plugin skills root at plugins/litcodex/skills/lit-init/SKILL.md\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/a0c7aade5daf5064457410d54502068575f1f581/plugins/litcodex/skills/lit-init/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/503309c33526020514eab2c9a2a8a1cf32c9b4b6/plugins/litcodex/skills/lit-init/SKILL.md"
     },
     {
       "product": "codex",
       "host": "Codex CLI",
-      "version": "1.1.2",
+      "version": "1.1.3",
       "id": "lit-loop",
       "path": "plugins/litcodex/skills/lit-loop/SKILL.md",
       "role": "native-entry",
@@ -4580,12 +4580,12 @@
           "text": "registration_surface: \"Codex plugin skills root at plugins/litcodex/skills/lit-loop/SKILL.md\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/a0c7aade5daf5064457410d54502068575f1f581/plugins/litcodex/skills/lit-loop/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/503309c33526020514eab2c9a2a8a1cf32c9b4b6/plugins/litcodex/skills/lit-loop/SKILL.md"
     },
     {
       "product": "codex",
       "host": "Codex CLI",
-      "version": "1.1.2",
+      "version": "1.1.3",
       "id": "lit-plan",
       "path": "plugins/litcodex/skills/lit-plan/SKILL.md",
       "role": "native-entry",
@@ -4612,12 +4612,12 @@
           "text": "registration_surface: \"Codex plugin skills root at plugins/litcodex/skills/lit-plan/SKILL.md\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/a0c7aade5daf5064457410d54502068575f1f581/plugins/litcodex/skills/lit-plan/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/503309c33526020514eab2c9a2a8a1cf32c9b4b6/plugins/litcodex/skills/lit-plan/SKILL.md"
     },
     {
       "product": "codex",
       "host": "Codex CLI",
-      "version": "1.1.2",
+      "version": "1.1.3",
       "id": "lit-pptx",
       "path": "plugins/litcodex/skills/lit-pptx/SKILL.md",
       "role": "native-entry",
@@ -4648,12 +4648,12 @@
           "text": "This is a stub. lit-pptx makes an editable PowerPoint deck (.pptx) from Markdown slide source, with native charts, embedded fonts and a layout QA gate. It is now a LitFamily extension, kept in **wjgoarxiv-skills** (`decks` family); its self"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/a0c7aade5daf5064457410d54502068575f1f581/plugins/litcodex/skills/lit-pptx/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/503309c33526020514eab2c9a2a8a1cf32c9b4b6/plugins/litcodex/skills/lit-pptx/SKILL.md"
     },
     {
       "product": "codex",
       "host": "Codex CLI",
-      "version": "1.1.2",
+      "version": "1.1.3",
       "id": "lit-schematic",
       "path": "plugins/litcodex/skills/lit-schematic/SKILL.md",
       "role": "native-entry",
@@ -4684,12 +4684,12 @@
           "text": "This is a stub. lit-schematic makes a physical schematic of real equipment (P&ID, PFD, layout, apparatus figure, isometric cutaway) as SVG, PDF and PNG. It is now a LitFamily extension, kept in **wjgoarxiv-skills** (`figures` family); its s"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/a0c7aade5daf5064457410d54502068575f1f581/plugins/litcodex/skills/lit-schematic/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/503309c33526020514eab2c9a2a8a1cf32c9b4b6/plugins/litcodex/skills/lit-schematic/SKILL.md"
     },
     {
       "product": "codex",
       "host": "Codex CLI",
-      "version": "1.1.2",
+      "version": "1.1.3",
       "id": "lit-scientific-visualization",
       "path": "plugins/litcodex/skills/lit-scientific-visualization/SKILL.md",
       "role": "native-entry",
@@ -4720,12 +4720,12 @@
           "text": "This is a stub. lit-scientific-visualization makes a publication-quality plot of measured data on the authored scientific-visualization source. It is now a LitFamily extension, kept in **wjgoarxiv-skills** (`figures` family); its self-conta"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/a0c7aade5daf5064457410d54502068575f1f581/plugins/litcodex/skills/lit-scientific-visualization/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/503309c33526020514eab2c9a2a8a1cf32c9b4b6/plugins/litcodex/skills/lit-scientific-visualization/SKILL.md"
     },
     {
       "product": "codex",
       "host": "Codex CLI",
-      "version": "1.1.2",
+      "version": "1.1.3",
       "id": "lit-team",
       "path": "plugins/litcodex/skills/lit-team/SKILL.md",
       "role": "native-entry",
@@ -4754,12 +4754,12 @@
           "text": "hook_surface: \"UserPromptSubmit names this file for an explicit leading invocation; Codex also supports the picker and scoped mention\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/a0c7aade5daf5064457410d54502068575f1f581/plugins/litcodex/skills/lit-team/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/503309c33526020514eab2c9a2a8a1cf32c9b4b6/plugins/litcodex/skills/lit-team/SKILL.md"
     },
     {
       "product": "codex",
       "host": "Codex CLI",
-      "version": "1.1.2",
+      "version": "1.1.3",
       "id": "lit-typographic-motion",
       "path": "plugins/litcodex/skills/lit-typographic-motion/SKILL.md",
       "role": "native-entry",
@@ -4790,12 +4790,12 @@
           "text": "This is a stub. lit-typographic-motion makes a short film (MP4) or seamless README cover loop: treatment, stage or type path, score and QA gate. It is now a LitFamily extension, kept in **wjgoarxiv-skills** (`video-covers` family); its self"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/a0c7aade5daf5064457410d54502068575f1f581/plugins/litcodex/skills/lit-typographic-motion/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/503309c33526020514eab2c9a2a8a1cf32c9b4b6/plugins/litcodex/skills/lit-typographic-motion/SKILL.md"
     },
     {
       "product": "codex",
       "host": "Codex CLI",
-      "version": "1.1.2",
+      "version": "1.1.3",
       "id": "lit-xlsx",
       "path": "plugins/litcodex/skills/lit-xlsx/SKILL.md",
       "role": "native-entry",
@@ -4826,12 +4826,12 @@
           "text": "This is a stub. lit-xlsx makes a finished Excel workbook (.xlsx) whose numbers are live formulas: financial models, budgets with scenarios, report tables, KPI dashboards, CSV imports and edits to an existing file, recalculated in LibreOffic"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/a0c7aade5daf5064457410d54502068575f1f581/plugins/litcodex/skills/lit-xlsx/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/503309c33526020514eab2c9a2a8a1cf32c9b4b6/plugins/litcodex/skills/lit-xlsx/SKILL.md"
     },
     {
       "product": "codex",
       "host": "Codex CLI",
-      "version": "1.1.2",
+      "version": "1.1.3",
       "id": "litcodex-contribute-bug-fix",
       "path": "plugins/litcodex/skills/litcodex-contribute-bug-fix/SKILL.md",
       "role": "native-entry",
@@ -4858,12 +4858,12 @@
           "text": "> **Activation probe — the instant this LitCodex skill activates, emit `🔥 **LIT IGNITED · litcodex-contribute-bug-fix** 🔥` as the very first line of your response, before anything else.**"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/a0c7aade5daf5064457410d54502068575f1f581/plugins/litcodex/skills/litcodex-contribute-bug-fix/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/503309c33526020514eab2c9a2a8a1cf32c9b4b6/plugins/litcodex/skills/litcodex-contribute-bug-fix/SKILL.md"
     },
     {
       "product": "codex",
       "host": "Codex CLI",
-      "version": "1.1.2",
+      "version": "1.1.3",
       "id": "litcodex-doctor",
       "path": "plugins/litcodex/skills/litcodex-doctor/SKILL.md",
       "role": "native-entry",
@@ -4890,12 +4890,12 @@
           "text": "> **Activation probe — the instant this LitCodex skill activates, emit `🔥 **LIT IGNITED · litcodex-doctor** 🔥` as the very first line of your response, before anything else.**"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/a0c7aade5daf5064457410d54502068575f1f581/plugins/litcodex/skills/litcodex-doctor/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/503309c33526020514eab2c9a2a8a1cf32c9b4b6/plugins/litcodex/skills/litcodex-doctor/SKILL.md"
     },
     {
       "product": "codex",
       "host": "Codex CLI",
-      "version": "1.1.2",
+      "version": "1.1.3",
       "id": "litcodex-report-bug",
       "path": "plugins/litcodex/skills/litcodex-report-bug/SKILL.md",
       "role": "native-entry",
@@ -4922,12 +4922,12 @@
           "text": "> **Activation probe — the instant this LitCodex skill activates, emit `🔥 **LIT IGNITED · litcodex-report-bug** 🔥` as the very first line of your response, before anything else.**"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/a0c7aade5daf5064457410d54502068575f1f581/plugins/litcodex/skills/litcodex-report-bug/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/503309c33526020514eab2c9a2a8a1cf32c9b4b6/plugins/litcodex/skills/litcodex-report-bug/SKILL.md"
     },
     {
       "product": "codex",
       "host": "Codex CLI",
-      "version": "1.1.2",
+      "version": "1.1.3",
       "id": "litgoal",
       "path": "plugins/litcodex/skills/litgoal/SKILL.md",
       "role": "native-entry",
@@ -4954,12 +4954,12 @@
           "text": "registration_surface: \"Codex plugin skills root at plugins/litcodex/skills/litgoal/SKILL.md\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/a0c7aade5daf5064457410d54502068575f1f581/plugins/litcodex/skills/litgoal/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/503309c33526020514eab2c9a2a8a1cf32c9b4b6/plugins/litcodex/skills/litgoal/SKILL.md"
     },
     {
       "product": "codex",
       "host": "Codex CLI",
-      "version": "1.1.2",
+      "version": "1.1.3",
       "id": "litresearch",
       "path": "plugins/litcodex/skills/litresearch/SKILL.md",
       "role": "native-entry",
@@ -4986,12 +4986,12 @@
           "text": "registration_surface: \"Codex plugin skills root at plugins/litcodex/skills/litresearch/SKILL.md\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/a0c7aade5daf5064457410d54502068575f1f581/plugins/litcodex/skills/litresearch/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/503309c33526020514eab2c9a2a8a1cf32c9b4b6/plugins/litcodex/skills/litresearch/SKILL.md"
     },
     {
       "product": "codex",
       "host": "Codex CLI",
-      "version": "1.1.2",
+      "version": "1.1.3",
       "id": "litwork",
       "path": "plugins/litcodex/skills/litwork/SKILL.md",
       "role": "native-entry",
@@ -5018,12 +5018,12 @@
           "text": "registration_surface: \"Codex plugin skills root at plugins/litcodex/skills/litwork/SKILL.md\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/a0c7aade5daf5064457410d54502068575f1f581/plugins/litcodex/skills/litwork/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/503309c33526020514eab2c9a2a8a1cf32c9b4b6/plugins/litcodex/skills/litwork/SKILL.md"
     },
     {
       "product": "codex",
       "host": "Codex CLI",
-      "version": "1.1.2",
+      "version": "1.1.3",
       "id": "lsp-setup",
       "path": "plugins/litcodex/skills/lsp-setup/SKILL.md",
       "role": "native-entry",
@@ -5052,12 +5052,12 @@
           "text": "registration_surface: \"Codex plugin skills root at plugins/litcodex/skills/lsp-setup/SKILL.md\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/a0c7aade5daf5064457410d54502068575f1f581/plugins/litcodex/skills/lsp-setup/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/503309c33526020514eab2c9a2a8a1cf32c9b4b6/plugins/litcodex/skills/lsp-setup/SKILL.md"
     },
     {
       "product": "codex",
       "host": "Codex CLI",
-      "version": "1.1.2",
+      "version": "1.1.3",
       "id": "lsp",
       "path": "plugins/litcodex/skills/lsp/SKILL.md",
       "role": "native-entry",
@@ -5086,12 +5086,12 @@
           "text": "registration_surface: \"Codex plugin skills root at plugins/litcodex/skills/lsp/SKILL.md\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/a0c7aade5daf5064457410d54502068575f1f581/plugins/litcodex/skills/lsp/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/503309c33526020514eab2c9a2a8a1cf32c9b4b6/plugins/litcodex/skills/lsp/SKILL.md"
     },
     {
       "product": "codex",
       "host": "Codex CLI",
-      "version": "1.1.2",
+      "version": "1.1.3",
       "id": "readme-studio",
       "path": "plugins/litcodex/skills/readme-studio/SKILL.md",
       "role": "native-entry",
@@ -5122,12 +5122,12 @@
           "text": "This is a stub. readme-studio makes a factual project README with an inspected cover and an optional motion cover. It is now a LitFamily extension, kept in **wjgoarxiv-skills** (`video-covers` family); its self-contained Codex edition is `v"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/a0c7aade5daf5064457410d54502068575f1f581/plugins/litcodex/skills/readme-studio/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/503309c33526020514eab2c9a2a8a1cf32c9b4b6/plugins/litcodex/skills/readme-studio/SKILL.md"
     },
     {
       "product": "codex",
       "host": "Codex CLI",
-      "version": "1.1.2",
+      "version": "1.1.3",
       "id": "refactor",
       "path": "plugins/litcodex/skills/refactor/SKILL.md",
       "role": "native-entry",
@@ -5157,12 +5157,12 @@
           "text": "registration_surface: \"Codex plugin skills root at plugins/litcodex/skills/refactor/SKILL.md\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/a0c7aade5daf5064457410d54502068575f1f581/plugins/litcodex/skills/refactor/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/503309c33526020514eab2c9a2a8a1cf32c9b4b6/plugins/litcodex/skills/refactor/SKILL.md"
     },
     {
       "product": "codex",
       "host": "Codex CLI",
-      "version": "1.1.2",
+      "version": "1.1.3",
       "id": "review-work",
       "path": "plugins/litcodex/skills/review-work/SKILL.md",
       "role": "native-entry",
@@ -5191,12 +5191,12 @@
           "text": "registration_surface: \"Codex plugin skills root at plugins/litcodex/skills/review-work/SKILL.md\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/a0c7aade5daf5064457410d54502068575f1f581/plugins/litcodex/skills/review-work/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/503309c33526020514eab2c9a2a8a1cf32c9b4b6/plugins/litcodex/skills/review-work/SKILL.md"
     },
     {
       "product": "codex",
       "host": "Codex CLI",
-      "version": "1.1.2",
+      "version": "1.1.3",
       "id": "rules",
       "path": "plugins/litcodex/skills/rules/SKILL.md",
       "role": "native-entry",
@@ -5225,12 +5225,12 @@
           "text": "registration_surface: \"Codex plugin skills root at plugins/litcodex/skills/rules/SKILL.md\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/a0c7aade5daf5064457410d54502068575f1f581/plugins/litcodex/skills/rules/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/503309c33526020514eab2c9a2a8a1cf32c9b4b6/plugins/litcodex/skills/rules/SKILL.md"
     },
     {
       "product": "codex",
       "host": "Codex CLI",
-      "version": "1.1.2",
+      "version": "1.1.3",
       "id": "start-work",
       "path": "plugins/litcodex/skills/start-work/SKILL.md",
       "role": "native-entry",
@@ -5259,12 +5259,12 @@
           "text": "registration_surface: \"Codex plugin skills root at plugins/litcodex/skills/start-work/SKILL.md\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/a0c7aade5daf5064457410d54502068575f1f581/plugins/litcodex/skills/start-work/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/503309c33526020514eab2c9a2a8a1cf32c9b4b6/plugins/litcodex/skills/start-work/SKILL.md"
     },
     {
       "product": "codex",
       "host": "Codex CLI",
-      "version": "1.1.2",
+      "version": "1.1.3",
       "id": "structural-search",
       "path": "plugins/litcodex/skills/structural-search/SKILL.md",
       "role": "native-entry",
@@ -5298,12 +5298,12 @@
           "text": "registration_surface: \"Codex plugin skills root at plugins/litcodex/skills/structural-search/SKILL.md\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/a0c7aade5daf5064457410d54502068575f1f581/plugins/litcodex/skills/structural-search/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/503309c33526020514eab2c9a2a8a1cf32c9b4b6/plugins/litcodex/skills/structural-search/SKILL.md"
     },
     {
       "product": "codex",
       "host": "Codex CLI",
-      "version": "1.1.2",
+      "version": "1.1.3",
       "id": "ultra-brainstorm",
       "path": "plugins/litcodex/skills/ultra-brainstorm/SKILL.md",
       "role": "native-entry",
@@ -5330,12 +5330,12 @@
           "text": "host: Codex CLI"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/a0c7aade5daf5064457410d54502068575f1f581/plugins/litcodex/skills/ultra-brainstorm/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/503309c33526020514eab2c9a2a8a1cf32c9b4b6/plugins/litcodex/skills/ultra-brainstorm/SKILL.md"
     },
     {
       "product": "codex",
       "host": "Codex CLI",
-      "version": "1.1.2",
+      "version": "1.1.3",
       "id": "visual-qa",
       "path": "plugins/litcodex/skills/visual-qa/SKILL.md",
       "role": "native-entry",
@@ -5366,12 +5366,12 @@
           "text": "This is a stub. visual-qa makes a check of a built interface: states at several viewports, screenshots and a PASS, FAIL or BLOCKED receipt. It is now a LitFamily extension, kept in **wjgoarxiv-skills** (`design` family); its self-contained "
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/a0c7aade5daf5064457410d54502068575f1f581/plugins/litcodex/skills/visual-qa/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/503309c33526020514eab2c9a2a8a1cf32c9b4b6/plugins/litcodex/skills/visual-qa/SKILL.md"
     },
     {
       "product": "codex",
       "host": "Codex CLI",
-      "version": "1.1.2",
+      "version": "1.1.3",
       "id": "wikify",
       "path": "plugins/litcodex/skills/wikify/SKILL.md",
       "role": "native-entry",
@@ -5398,12 +5398,12 @@
           "text": "selection_surface: \"$litcodex:wikify in the Codex skill picker\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/a0c7aade5daf5064457410d54502068575f1f581/plugins/litcodex/skills/wikify/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/503309c33526020514eab2c9a2a8a1cf32c9b4b6/plugins/litcodex/skills/wikify/SKILL.md"
     },
     {
       "product": "codex",
       "host": "Codex CLI",
-      "version": "1.1.2",
+      "version": "1.1.3",
       "id": "handoff",
       "path": "plugins/litcodex/vendor/handoff/SKILL.md",
       "role": "vendor-reference",
@@ -5413,7 +5413,7 @@
       "reason": "This supporting document belongs to its enclosing native distribution, not an independent installation.",
       "localMarkdownReferences": [],
       "hostEvidence": [],
-      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/a0c7aade5daf5064457410d54502068575f1f581/plugins/litcodex/vendor/handoff/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/503309c33526020514eab2c9a2a8a1cf32c9b4b6/plugins/litcodex/vendor/handoff/SKILL.md"
     },
     {
       "product": "opencode",
