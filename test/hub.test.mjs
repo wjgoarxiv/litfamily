@@ -23,8 +23,8 @@ test('the standalone Grok export pins the LitGrok humanizer final public release
   const inventory = JSON.parse(await readFile(new URL('../docs/skill-inventory.json', import.meta.url), 'utf8'));
   const entry = inventory.exports.find((item) => item.id === 'lit-humanizer');
   assert.equal(entry.product, 'grok');
-  assert.equal(entry.sourceVersion, '1.1.4');
-  assert.equal(entry.sourceCommit, '25229df647d60c8725f017a229fd4bf697eba5c6');
+  assert.equal(entry.sourceVersion, '1.1.5');
+  assert.equal(entry.sourceCommit, 'c6bae5232ca672eedc4f164d823b108b08762a2a');
   assert.equal(entry.sourcePath, '.grok/skills/lit-humanizer');
   assert.equal(entry.destinationPath, 'skills/grok/lit-humanizer');
   assert.equal(entry.files.length, 74);
@@ -33,44 +33,44 @@ test('the standalone Grok export pins the LitGrok humanizer final public release
 test('the hub binds the 2026-12-19 public release commits', async () => {
   const release = {
   "claude": {
-    "version": "1.1.3",
-    "sourceCommit": "28376588c5ee209f3dc3fa018d7e3e5aff59537b",
+    "version": "1.1.4",
+    "sourceCommit": "87880858602be14e9f92e44d47c2c65667527ecf",
     "repository": "https://github.com/wjgoarxiv/litclaude",
     "name": "LitClaude"
   },
   "hermes": {
-    "version": "1.1.5",
-    "sourceCommit": "712873add3c067410534a05795e2e1abce7624a6",
+    "version": "1.1.6",
+    "sourceCommit": "d28d4b2ebb88e677417f4221c96e026b1e242468",
     "repository": "https://github.com/wjgoarxiv/lithermes",
     "name": "LitHermes"
   },
   "codex": {
-    "version": "1.1.5",
-    "sourceCommit": "910142c6b05305e56a2fda5d79e90d21bd250093",
+    "version": "1.1.6",
+    "sourceCommit": "254d1e3b6bdc045fd2dd7692a620ddad1a41666a",
     "repository": "https://github.com/wjgoarxiv/litcodex",
     "name": "LitCodex"
   },
   "opencode": {
-    "version": "1.1.5",
-    "sourceCommit": "080395f90dcb89804a834c4bdb3d890dcb99d8ea",
+    "version": "1.1.7",
+    "sourceCommit": "4cf7c768848750916efdf7a1e76186a0dc82af12",
     "repository": "https://github.com/wjgoarxiv/litopencode",
     "name": "LitOpenCode"
   },
   "grok": {
-    "version": "1.1.4",
-    "sourceCommit": "25229df647d60c8725f017a229fd4bf697eba5c6",
+    "version": "1.1.5",
+    "sourceCommit": "c6bae5232ca672eedc4f164d823b108b08762a2a",
     "repository": "https://github.com/wjgoarxiv/litgrok",
     "name": "LitGrok"
   },
   "muse": {
-    "version": "1.1.4",
-    "sourceCommit": "9e5a00212a618caec9cc9d929e391d8444e3a46d",
+    "version": "1.1.5",
+    "sourceCommit": "8bc402f6e4af8a4487210756d1fd1309589a766c",
     "repository": "https://github.com/wjgoarxiv/litmuse",
     "name": "LitMuse"
   },
   "gravity": {
-    "version": "1.1.4",
-    "sourceCommit": "bd3e4d513679aba9dac8e3d1cdf696e81caefde9",
+    "version": "1.1.5",
+    "sourceCommit": "82e72bb0390255a129bc49b6873846ffcea55831",
     "repository": "https://github.com/wjgoarxiv/litgravity",
     "name": "LitGravity"
   }
@@ -115,7 +115,7 @@ test('the catalog lists the new skills at canonical vendor paths without the ret
   assert.ok(inventory.entries.every((entry) => !/(?:^|\/)skills\/lit-recap\/SKILL\.md$/u.test(entry.path)), 'lit-recap is folded into lit-adhd');
 });
 
-test('both hub READMEs lead with the sunset motion cover and show the seven product covers', async () => {
+test('both hub READMEs lead with the sunset motion cover and their reference pages show the seven product covers', async () => {
   const expected = {
   "litfamily-cover-motion": "96aab82b87ed188387c2451ce11a05494f09940543feb072efb3a38ba84f6f8a",
   "litfamily-cover-motion-still": "8dcc6a91f85a2d0747adb2d8aa2e4953ec31fd7f83623d839b34ebd1446d434e",
@@ -135,34 +135,37 @@ test('both hub READMEs lead with the sunset motion cover and show the seven prod
   }
   const retired = /litfamily-machines\.png|litfamily-armory|litfamily-cover-film|-emphasis\.webp|-ignition-1600|-continuity-1600|ignition-(?:poster|film|demo|motion-still)|family-poster|family-cover\.svg/u;
   assert.ok(manifest.every((item) => !retired.test(item.path)), 'the manifest lists no robot or Ignition film art');
-  for (const name of ['README.md', 'README_ko-KR.md']) {
+  for (const [name, page] of [['README.md', 'docs/reference.md'], ['README_ko-KR.md', 'docs/reference_ko-KR.md']]) {
     const text = await readFile(new URL(`../${name}`, import.meta.url), 'utf8');
+    const reference = await readFile(new URL(`../${page}`, import.meta.url), 'utf8');
+    assert.ok(text.includes(`](${page})`), `${name} links ${page}`);
     assert.match(text, /^<p align="center"><picture><source media="\(prefers-reduced-motion: reduce\)" srcset="assets\/brand\/exports\/litfamily-cover-motion-still\.webp" \/><img src="assets\/brand\/exports\/litfamily-cover-motion\.webp"/u);
     const header = text.slice(0, text.indexOf('\n# '));
     assert.equal((header.match(/<img /gu) ?? []).length, 1, `${name} shows exactly one picture above the title`);
     assert.ok(header.includes('href="assets/brand/exports/litfamily-cover-motion-still.webp"'), `${name} links the still frame`);
     assert.doesNotMatch(header, /robot|로봇/u, `${name} cover text describes the sunset cover`);
-    assert.doesNotMatch(text, retired, `${name} shows no robot or Ignition film art`);
+    assert.doesNotMatch(text + reference, retired, `${name} and ${page} show no robot or Ignition film art`);
     for (const slug of ['claude', 'hermes', 'codex', 'opencode', 'grok', 'muse', 'gravity']) {
-      assert.ok(text.includes(`assets/brand/exports/${slug}-cover.webp`), `${name} shows the ${slug} cover`);
+      assert.ok(reference.includes(`../assets/brand/exports/${slug}-cover.webp`), `${page} shows the ${slug} cover`);
       assert.ok(text.includes(`https://github.com/wjgoarxiv/lit${slug}`), `${name} links lit${slug} canonical`);
     }
   }
 });
 
-test('the hub showcase shows every product drawing its own screen, then one labelled extension row', async () => {
+test('the reference showcase shows every product drawing its own screen, then one labelled extension row', async () => {
   const own = ['claude-inbox', 'codex-hud', 'hermes-goal-card', 'opencode-card-lanes', 'grok-status-line', 'muse-install'];
   const extension = ['pid-column', 'deck-newsroom', 'docx-report', 'ui-dashboard'];
-  for (const [name, gravity, heading] of [['README.md', 'gravity-adhd', '### Made with the extension pack'], ['README_ko-KR.md', 'gravity-adhd-ko', '### 확장 묶음으로 만든 파일']]) {
+  for (const [name, gravity, heading] of [['docs/reference.md', 'gravity-adhd', '\n## Made with the extension pack'], ['docs/reference_ko-KR.md', 'gravity-adhd-ko', '\n## 확장 묶음으로 만든 파일']]) {
     const text = await readFile(new URL(`../${name}`, import.meta.url), 'utf8');
     const split = text.indexOf(heading);
     assert.ok(split > 0, `${name} labels the extension row`);
     for (const shot of [...own, gravity]) assert.ok(text.slice(0, split).includes(`assets/showcase/${shot}.webp`), `${name} shows ${shot} before the extension row`);
-    const tail = text.slice(split, text.indexOf('\n## ', split));
+    const tail = text.slice(split, text.indexOf('\n## ', split + 1));
     assert.ok(tail.includes('https://github.com/wjgoarxiv/wjgoarxiv-skills'), `${name} points the extension row at the extension pack`);
     assert.deepEqual([...tail.matchAll(/assets\/showcase\/([a-z-]+)\.webp/gu)].map((match) => match[1]), extension, `${name} keeps one row of four extension pictures`);
     assert.ok(text.includes('assets/showcase/codex-activation.webp'), `${name} shows the local activation shot`);
-    assert.doesNotMatch(text, /raw\.githubusercontent\.com|lit recap|1\.0\.43/u, `${name} carries no pinned remote screenshot or era label`);
+    const readme = await readFile(new URL(`../${name.replace('docs/reference', 'README')}`, import.meta.url), 'utf8');
+    assert.doesNotMatch(text + readme, /raw\.githubusercontent\.com|lit recap|1\.0\.43/u, `${name} and its README carry no pinned remote screenshot or era label`);
   }
 });
 
@@ -224,13 +227,14 @@ test('README HTML assets and motion posters are enrolled in local link validatio
 test('new member installation and native registration remain host-specific', async () => {
   for (const name of ['README.md', 'README_ko-KR.md']) {
     const text = await readFile(new URL('../' + name, import.meta.url), 'utf8');
+    const reference = await readFile(new URL('../docs/' + name.replace('README', 'reference'), import.meta.url), 'utf8');
     for (const id of ['muse', 'gravity']) {
       assert(text.includes('npx @litfamily/lit' + id + ' install'));
-      assert(text.includes('https://www.npmjs.com/package/@litfamily/lit' + id));
+      assert(reference.includes('https://www.npmjs.com/package/@litfamily/lit' + id));
     }
     assert(text.includes('Muse Code'));
     assert(text.includes('Antigravity CLI'));
-    assert(text.includes('lit start plans/<slug>.md'));
+    assert(reference.includes('lit start plans/<slug>.md'));
     assert(text.includes('Meta'));
   }
   const gallery = await readFile(new URL('../assets/brand/gallery.html', import.meta.url), 'utf8');
@@ -240,8 +244,8 @@ test('new member installation and native registration remain host-specific', asy
 });
 
 test('the catalog pins the 2026-12-19 releases and the brand gallery installs the 2026-12-19 releases', async () => {
-  const catalogued = { claude: '1.1.3', hermes: '1.1.5', codex: '1.1.5', opencode: '1.1.5', grok: '1.1.4', muse: '1.1.4', gravity: '1.1.4' };
-  const current = { claude: '1.1.3', hermes: '1.1.5', codex: '1.1.5', opencode: '1.1.5', grok: '1.1.4', muse: '1.1.4', gravity: '1.1.4' };
+  const catalogued = { claude: '1.1.4', hermes: '1.1.6', codex: '1.1.6', opencode: '1.1.7', grok: '1.1.5', muse: '1.1.5', gravity: '1.1.5' };
+  const current = { claude: '1.1.4', hermes: '1.1.6', codex: '1.1.6', opencode: '1.1.7', grok: '1.1.5', muse: '1.1.5', gravity: '1.1.5' };
   const inventory = JSON.parse(await readFile(new URL('../docs/skill-inventory.json', import.meta.url), 'utf8'));
   assert.equal(inventory.state, 'released');
   for (const product of inventory.products) {

@@ -18,7 +18,7 @@ Both hub READMEs open with `exports/litfamily-cover-motion.webp`, a 960×640 ani
 
 ## Product covers and social cards
 
-`exports/<product>-cover.webp` is a 960×640 still of each product's sunset cover, and `exports/family-cover.webp` is the family one. The hub README's brand section shows the seven product covers. `exports/<product>-social.png` and `exports/family-social.png` are the 1280×640 social cards in the same look. The `<product>-cover.svg` files are the earlier Ignition vector covers, kept as vector downloads in the gallery.
+`exports/<product>-cover.webp` is a 960×640 still of each product's sunset cover, and `exports/family-cover.webp` is the family one. The hub's [reference page](../../docs/reference.md#product-covers) shows the seven product covers. `exports/<product>-social.png` and `exports/family-social.png` are the 1280×640 social cards in the same look. The `<product>-cover.svg` files are the earlier Ignition vector covers, kept as vector downloads in the gallery.
 
 ## Muse Code and Antigravity CLI exports
 
