@@ -27,7 +27,7 @@ Schema authority: [Claude Code marketplace documentation](https://code.claude.co
 
 The native marketplace remains in the independent LitCodex repository at `.agents/plugins/marketplace.json`. Its marketplace name is `litcodex`; its plugin name is `litcodex`; its source is `./plugins/litcodex`. The current native policy uses installation `AVAILABLE` and authentication `ON_INSTALL`.
 
-Use the [LitCodex repository](https://github.com/wjgoarxiv/litcodex/tree/254d1e3b6bdc045fd2dd7692a620ddad1a41666a) and its own installer and `/plugins` guidance. This hub does not duplicate that manifest with a relative path pointing outside itself, declare a Claude-compatible Codex plugin, or claim official directory acceptance. The plugin icon and brand color remain product-owned.
+Use the [LitCodex repository](https://github.com/wjgoarxiv/litcodex/tree/e44a4ef591e3204f460138baa83ee0f66504fa37) and its own installer and `/plugins` guidance. This hub does not duplicate that manifest with a relative path pointing outside itself, declare a Claude-compatible Codex plugin, or claim official directory acceptance. The plugin icon and brand color remain product-owned.
 
 ## Other harnesses
 
