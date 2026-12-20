@@ -23,8 +23,8 @@ test('the standalone Grok export pins the LitGrok humanizer final public release
   const inventory = JSON.parse(await readFile(new URL('../docs/skill-inventory.json', import.meta.url), 'utf8'));
   const entry = inventory.exports.find((item) => item.id === 'lit-humanizer');
   assert.equal(entry.product, 'grok');
-  assert.equal(entry.sourceVersion, '1.1.7');
-  assert.equal(entry.sourceCommit, 'c5af84038059bb37a9864a9f59532c5567a27c91');
+  assert.equal(entry.sourceVersion, '1.1.8');
+  assert.equal(entry.sourceCommit, 'aeca5940774aa8139b9d7acde2cf91cc21800d2d');
   assert.equal(entry.sourcePath, '.grok/skills/lit-humanizer');
   assert.equal(entry.destinationPath, 'skills/grok/lit-humanizer');
   assert.equal(entry.files.length, 74);
@@ -33,44 +33,44 @@ test('the standalone Grok export pins the LitGrok humanizer final public release
 test('the hub binds the 2026-12-20 public release commits', async () => {
   const release = {
   "claude": {
-    "version": "1.1.5",
-    "sourceCommit": "bafb1a5d113794025621fe1a8c5a4be389112ea9",
+    "version": "1.1.6",
+    "sourceCommit": "e83a7e074606753cb5a5bec584335de3283ec9ea",
     "repository": "https://github.com/wjgoarxiv/litclaude",
     "name": "LitClaude"
   },
   "hermes": {
-    "version": "1.1.8",
-    "sourceCommit": "d4f3931673d0249816f76829b0693aff24b6d493",
+    "version": "1.1.9",
+    "sourceCommit": "694522d3a29f0305233ef1319882d3dd93a0da31",
     "repository": "https://github.com/wjgoarxiv/lithermes",
     "name": "LitHermes"
   },
   "codex": {
-    "version": "1.1.9",
-    "sourceCommit": "ed6be87cf4285ffab0d2888b2728e198528c828a",
+    "version": "1.1.10",
+    "sourceCommit": "1b9be69286342ef79338fd517e9812654a3648d3",
     "repository": "https://github.com/wjgoarxiv/litcodex",
     "name": "LitCodex"
   },
   "opencode": {
-    "version": "1.1.9",
-    "sourceCommit": "cf0c9c90aa9d95493c68fd6bbac5a38cad688a88",
+    "version": "1.1.10",
+    "sourceCommit": "7f0d288a8955878416527e711fbf79a4fef75f61",
     "repository": "https://github.com/wjgoarxiv/litopencode",
     "name": "LitOpenCode"
   },
   "grok": {
-    "version": "1.1.7",
-    "sourceCommit": "c5af84038059bb37a9864a9f59532c5567a27c91",
+    "version": "1.1.8",
+    "sourceCommit": "aeca5940774aa8139b9d7acde2cf91cc21800d2d",
     "repository": "https://github.com/wjgoarxiv/litgrok",
     "name": "LitGrok"
   },
   "muse": {
-    "version": "1.1.7",
-    "sourceCommit": "b81d6296d8ca5534699a8aaa14144227a69a8d18",
+    "version": "1.1.8",
+    "sourceCommit": "44fc82505140043fddca42dc2a7f4e409ab5da80",
     "repository": "https://github.com/wjgoarxiv/litmuse",
     "name": "LitMuse"
   },
   "gravity": {
-    "version": "1.1.7",
-    "sourceCommit": "fb7b57d8f742b61fbe35f041eaecb4b5ed72a66a",
+    "version": "1.1.8",
+    "sourceCommit": "163971dcce4be910569cecec3a68090ac5c47827",
     "repository": "https://github.com/wjgoarxiv/litgravity",
     "name": "LitGravity"
   }
@@ -244,8 +244,8 @@ test('new member installation and native registration remain host-specific', asy
 });
 
 test('the catalog pins the 2026-12-20 releases and the brand gallery installs the 2026-12-20 releases', async () => {
-  const catalogued = { claude: '1.1.5', hermes: '1.1.8', codex: '1.1.9', opencode: '1.1.9', grok: '1.1.7', muse: '1.1.7', gravity: '1.1.7' };
-  const current = { claude: '1.1.5', hermes: '1.1.8', codex: '1.1.9', opencode: '1.1.9', grok: '1.1.7', muse: '1.1.7', gravity: '1.1.7' };
+  const catalogued = { claude: '1.1.6', hermes: '1.1.9', codex: '1.1.10', opencode: '1.1.10', grok: '1.1.8', muse: '1.1.8', gravity: '1.1.8' };
+  const current = { claude: '1.1.6', hermes: '1.1.9', codex: '1.1.10', opencode: '1.1.10', grok: '1.1.8', muse: '1.1.8', gravity: '1.1.8' };
   const inventory = JSON.parse(await readFile(new URL('../docs/skill-inventory.json', import.meta.url), 'utf8'));
   assert.equal(inventory.state, 'released');
   for (const product of inventory.products) {
