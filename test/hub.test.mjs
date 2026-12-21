@@ -23,54 +23,54 @@ test('the standalone Grok export pins the LitGrok humanizer final public release
   const inventory = JSON.parse(await readFile(new URL('../docs/skill-inventory.json', import.meta.url), 'utf8'));
   const entry = inventory.exports.find((item) => item.id === 'lit-humanizer');
   assert.equal(entry.product, 'grok');
-  assert.equal(entry.sourceVersion, '1.1.9');
-  assert.equal(entry.sourceCommit, 'a0988807e5ab57d30ddb2c98ae00884e1415a11a');
+  assert.equal(entry.sourceVersion, '1.1.10');
+  assert.equal(entry.sourceCommit, 'eb557a27b819b2d9e46cc19c8ce959b0ed50a677');
   assert.equal(entry.sourcePath, '.grok/skills/lit-humanizer');
   assert.equal(entry.destinationPath, 'skills/grok/lit-humanizer');
   assert.equal(entry.files.length, 74);
 });
 
-test('the hub binds the 2026-12-20 public release commits', async () => {
+test('the hub binds the 2026-12-21 public release commits', async () => {
   const release = {
   "claude": {
-    "version": "1.1.7",
-    "sourceCommit": "1b293502e9564b74c1a8cf09386a2172dca69bc1",
+    "version": "1.1.8",
+    "sourceCommit": "f9e5b06162f35344fc9e5683a103a4b14d0953ae",
     "repository": "https://github.com/wjgoarxiv/litclaude",
     "name": "LitClaude"
   },
   "hermes": {
-    "version": "1.1.10",
-    "sourceCommit": "510e5017e03afd62094cadbb449917c2d8c94d9e",
+    "version": "1.1.11",
+    "sourceCommit": "b5e0e975dff3af04489111fea65b42819f034775",
     "repository": "https://github.com/wjgoarxiv/lithermes",
     "name": "LitHermes"
   },
   "codex": {
-    "version": "1.1.11",
-    "sourceCommit": "842e4a8765bcf00a07b00477ac549cc4d38156cd",
+    "version": "1.1.12",
+    "sourceCommit": "d774ad6b67d23aee8bba5307d3364e152fd71c37",
     "repository": "https://github.com/wjgoarxiv/litcodex",
     "name": "LitCodex"
   },
   "opencode": {
-    "version": "1.1.11",
-    "sourceCommit": "e2888e6b0897be441298a548d675830c07315e88",
+    "version": "1.1.12",
+    "sourceCommit": "ba31fddd5d714c629e14086ae2d4a313d5f7bcc1",
     "repository": "https://github.com/wjgoarxiv/litopencode",
     "name": "LitOpenCode"
   },
   "grok": {
-    "version": "1.1.9",
-    "sourceCommit": "a0988807e5ab57d30ddb2c98ae00884e1415a11a",
+    "version": "1.1.10",
+    "sourceCommit": "eb557a27b819b2d9e46cc19c8ce959b0ed50a677",
     "repository": "https://github.com/wjgoarxiv/litgrok",
     "name": "LitGrok"
   },
   "muse": {
-    "version": "1.1.9",
-    "sourceCommit": "211ae70d0d727ebfbd2c8a474f595f277ffd8915",
+    "version": "1.1.10",
+    "sourceCommit": "f9c5ee865ded7efe4002fca8c3ba098d931c1d46",
     "repository": "https://github.com/wjgoarxiv/litmuse",
     "name": "LitMuse"
   },
   "gravity": {
-    "version": "1.1.9",
-    "sourceCommit": "548319fa60fadcbe8a7a2baf5fb086d0ee4d6a74",
+    "version": "1.1.10",
+    "sourceCommit": "a9caf87e94d7b1ea7df2cd4bce3dcb98d5dea4a9",
     "repository": "https://github.com/wjgoarxiv/litgravity",
     "name": "LitGravity"
   }
@@ -243,9 +243,9 @@ test('new member installation and native registration remain host-specific', asy
   }
 });
 
-test('the catalog pins the 2026-12-20 releases and the brand gallery installs the 2026-12-20 releases', async () => {
-  const catalogued = { claude: '1.1.7', hermes: '1.1.10', codex: '1.1.11', opencode: '1.1.11', grok: '1.1.9', muse: '1.1.9', gravity: '1.1.9' };
-  const current = { claude: '1.1.7', hermes: '1.1.10', codex: '1.1.11', opencode: '1.1.11', grok: '1.1.9', muse: '1.1.9', gravity: '1.1.9' };
+test('the catalog pins the 2026-12-21 releases and the brand gallery installs the 2026-12-21 releases', async () => {
+  const catalogued = { claude: '1.1.8', hermes: '1.1.11', codex: '1.1.12', opencode: '1.1.12', grok: '1.1.10', muse: '1.1.10', gravity: '1.1.10' };
+  const current = { claude: '1.1.8', hermes: '1.1.11', codex: '1.1.12', opencode: '1.1.12', grok: '1.1.10', muse: '1.1.10', gravity: '1.1.10' };
   const inventory = JSON.parse(await readFile(new URL('../docs/skill-inventory.json', import.meta.url), 'utf8'));
   assert.equal(inventory.state, 'released');
   for (const product of inventory.products) {
