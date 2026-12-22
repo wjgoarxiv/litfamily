@@ -10,7 +10,7 @@
         "source": "git-subdir",
         "url": "https://github.com/wjgoarxiv/litclaude.git",
         "path": "plugins/litclaude",
-        "sha": "5ffb85d59e208eaa36a64e501767738d9994171d"
+        "sha": "ea2206fcdfba52bfcee3e00cd8c51e5ec74a6d29"
       },
       "description": "Claude Code-native planning, implementation, research and review workflows.",
       "strict": true

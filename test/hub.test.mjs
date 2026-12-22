@@ -23,54 +23,54 @@ test('the standalone Grok export pins the LitGrok humanizer final public release
   const inventory = JSON.parse(await readFile(new URL('../docs/skill-inventory.json', import.meta.url), 'utf8'));
   const entry = inventory.exports.find((item) => item.id === 'lit-humanizer');
   assert.equal(entry.product, 'grok');
-  assert.equal(entry.sourceVersion, '1.1.11');
-  assert.equal(entry.sourceCommit, '3ffffae9f7fe7f01fc9c88af1167639b1daf589a');
+  assert.equal(entry.sourceVersion, '1.1.12');
+  assert.equal(entry.sourceCommit, 'c709e03fe746607028a5c8a6bc5608d23b022216');
   assert.equal(entry.sourcePath, '.grok/skills/lit-humanizer');
   assert.equal(entry.destinationPath, 'skills/grok/lit-humanizer');
   assert.equal(entry.files.length, 74);
 });
 
-test('the hub binds the 2026-12-21 public release commits', async () => {
+test('the hub binds the 2026-12-22 public release commits', async () => {
   const release = {
   "claude": {
-    "version": "1.1.9",
-    "sourceCommit": "5ffb85d59e208eaa36a64e501767738d9994171d",
+    "version": "1.1.10",
+    "sourceCommit": "ea2206fcdfba52bfcee3e00cd8c51e5ec74a6d29",
     "repository": "https://github.com/wjgoarxiv/litclaude",
     "name": "LitClaude"
   },
   "hermes": {
-    "version": "1.1.12",
-    "sourceCommit": "595c8b51f7325f023d74bba8209e0f12269f2116",
+    "version": "1.1.13",
+    "sourceCommit": "a0f331102192632c5708bd923c51899b16e1b766",
     "repository": "https://github.com/wjgoarxiv/lithermes",
     "name": "LitHermes"
   },
   "codex": {
-    "version": "1.1.13",
-    "sourceCommit": "e5a991db871de6968a7a52090453a27a77816cb8",
+    "version": "1.1.14",
+    "sourceCommit": "dfba09146449b760e3c098c338042df718592c6c",
     "repository": "https://github.com/wjgoarxiv/litcodex",
     "name": "LitCodex"
   },
   "opencode": {
-    "version": "1.1.13",
-    "sourceCommit": "853b3bb37a960914000dc49922a0dad518fbf939",
+    "version": "1.1.14",
+    "sourceCommit": "badc4eb9c1ee5ceff5d41fb179288ede45b0d011",
     "repository": "https://github.com/wjgoarxiv/litopencode",
     "name": "LitOpenCode"
   },
   "grok": {
-    "version": "1.1.11",
-    "sourceCommit": "3ffffae9f7fe7f01fc9c88af1167639b1daf589a",
+    "version": "1.1.12",
+    "sourceCommit": "c709e03fe746607028a5c8a6bc5608d23b022216",
     "repository": "https://github.com/wjgoarxiv/litgrok",
     "name": "LitGrok"
   },
   "muse": {
-    "version": "1.1.11",
-    "sourceCommit": "22ab559c8f8a5640d9d4ea87530ca5c53c8aeb4a",
+    "version": "1.1.12",
+    "sourceCommit": "77cee29df35e1172763705a3d17ff96eb91a4cd5",
     "repository": "https://github.com/wjgoarxiv/litmuse",
     "name": "LitMuse"
   },
   "gravity": {
-    "version": "1.1.11",
-    "sourceCommit": "88baede38d0954f6efb5c097224246fb53d2822b",
+    "version": "1.1.12",
+    "sourceCommit": "bab21b7f4592bf135ea96ee6f2ee643094ffb6fa",
     "repository": "https://github.com/wjgoarxiv/litgravity",
     "name": "LitGravity"
   }
@@ -243,9 +243,9 @@ test('new member installation and native registration remain host-specific', asy
   }
 });
 
-test('the catalog pins the 2026-12-21 releases and the brand gallery installs the 2026-12-21 releases', async () => {
-  const catalogued = { claude: '1.1.9', hermes: '1.1.12', codex: '1.1.13', opencode: '1.1.13', grok: '1.1.11', muse: '1.1.11', gravity: '1.1.11' };
-  const current = { claude: '1.1.9', hermes: '1.1.12', codex: '1.1.13', opencode: '1.1.13', grok: '1.1.11', muse: '1.1.11', gravity: '1.1.11' };
+test('the catalog pins the 2026-12-22 releases and the brand gallery installs the 2026-12-22 releases', async () => {
+  const catalogued = { claude: '1.1.10', hermes: '1.1.13', codex: '1.1.14', opencode: '1.1.14', grok: '1.1.12', muse: '1.1.12', gravity: '1.1.12' };
+  const current = { claude: '1.1.10', hermes: '1.1.13', codex: '1.1.14', opencode: '1.1.14', grok: '1.1.12', muse: '1.1.12', gravity: '1.1.12' };
   const inventory = JSON.parse(await readFile(new URL('../docs/skill-inventory.json', import.meta.url), 'utf8'));
   assert.equal(inventory.state, 'released');
   for (const product of inventory.products) {
