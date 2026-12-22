@@ -33,14 +33,14 @@ test('the standalone Grok export pins the LitGrok humanizer final public release
 test('the hub binds the 2026-12-22 public release commits', async () => {
   const release = {
   "claude": {
-    "version": "1.1.10",
-    "sourceCommit": "ea2206fcdfba52bfcee3e00cd8c51e5ec74a6d29",
+    "version": "1.1.11",
+    "sourceCommit": "ec4f2d4c7fdcef73b258cd7737dcaec6ed76170f",
     "repository": "https://github.com/wjgoarxiv/litclaude",
     "name": "LitClaude"
   },
   "hermes": {
-    "version": "1.1.13",
-    "sourceCommit": "a0f331102192632c5708bd923c51899b16e1b766",
+    "version": "1.1.14",
+    "sourceCommit": "96ceeae0088a2b5b3255c78b4595b5f4fcbebdfe",
     "repository": "https://github.com/wjgoarxiv/lithermes",
     "name": "LitHermes"
   },
@@ -51,8 +51,8 @@ test('the hub binds the 2026-12-22 public release commits', async () => {
     "name": "LitCodex"
   },
   "opencode": {
-    "version": "1.1.14",
-    "sourceCommit": "badc4eb9c1ee5ceff5d41fb179288ede45b0d011",
+    "version": "1.1.15",
+    "sourceCommit": "ceb8c2a2724aa1b1650d49b5208ee55e59107d56",
     "repository": "https://github.com/wjgoarxiv/litopencode",
     "name": "LitOpenCode"
   },
@@ -63,14 +63,14 @@ test('the hub binds the 2026-12-22 public release commits', async () => {
     "name": "LitGrok"
   },
   "muse": {
-    "version": "1.1.12",
-    "sourceCommit": "77cee29df35e1172763705a3d17ff96eb91a4cd5",
+    "version": "1.1.13",
+    "sourceCommit": "c62fdfbf6b306cd911df87e65408021248f78374",
     "repository": "https://github.com/wjgoarxiv/litmuse",
     "name": "LitMuse"
   },
   "gravity": {
-    "version": "1.1.12",
-    "sourceCommit": "bab21b7f4592bf135ea96ee6f2ee643094ffb6fa",
+    "version": "1.1.13",
+    "sourceCommit": "b2879ab819a52f21e5b82a65b761c10a6a20bf39",
     "repository": "https://github.com/wjgoarxiv/litgravity",
     "name": "LitGravity"
   }
@@ -244,8 +244,8 @@ test('new member installation and native registration remain host-specific', asy
 });
 
 test('the catalog pins the 2026-12-22 releases and the brand gallery installs the 2026-12-22 releases', async () => {
-  const catalogued = { claude: '1.1.10', hermes: '1.1.13', codex: '1.1.14', opencode: '1.1.14', grok: '1.1.12', muse: '1.1.12', gravity: '1.1.12' };
-  const current = { claude: '1.1.10', hermes: '1.1.13', codex: '1.1.14', opencode: '1.1.14', grok: '1.1.12', muse: '1.1.12', gravity: '1.1.12' };
+  const catalogued = { claude: '1.1.11', hermes: '1.1.14', codex: '1.1.14', opencode: '1.1.15', grok: '1.1.12', muse: '1.1.13', gravity: '1.1.13' };
+  const current = { claude: '1.1.11', hermes: '1.1.14', codex: '1.1.14', opencode: '1.1.15', grok: '1.1.12', muse: '1.1.13', gravity: '1.1.13' };
   const inventory = JSON.parse(await readFile(new URL('../docs/skill-inventory.json', import.meta.url), 'utf8'));
   assert.equal(inventory.state, 'released');
   for (const product of inventory.products) {
