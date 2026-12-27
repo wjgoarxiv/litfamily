@@ -56,13 +56,13 @@ LitClaude는 두 경로 가운데 하나만 골라 계속 쓰세요. 그래야 �
 
 | 제품 | 작업 시작 | 계획하고 실행하기 | 오늘은 여기까지 | 돌아와서 이어 가기 |
 | --- | --- | --- | --- | --- |
-| LitClaude | `lit <할 일>` | `lit plan <할 일>` 다음 `yes` | `handoff` | `lit adhd`, `lit adhd recap` |
-| LitCodex | `lit <할 일>` | `lit plan <할 일>` 다음 `yes` | `handoff` | `lit adhd`, `lit adhd recap` |
-| LitOpenCode | `lit <할 일>` | `lit plan <할 일>` 다음 `/start-work` | `handoff` | `lit adhd`, `lit adhd recap` |
-| LitHermes | `lit <할 일>` 또는 `/lit <할 일>` | `lit plan <할 일>` 다음 `yes` | `/lit-handoff` | `lit adhd`, `lit adhd recap` |
-| LitGrok | `lit <할 일>` 또는 `/litwork <할 일>` | `lit plan <할 일>` 다음 `yes` | `handoff` 또는 `/lit-handoff` | `lit adhd`, `lit adhd recap` |
-| LitMuse | `lit <할 일>` | `lit plan <할 일>` 다음 `yes` | `lit handoff` | `lit adhd`, `lit adhd recap` |
-| LitGravity | `lit <할 일>` | `lit plan <할 일>` 다음 `yes` 또는 `lit start plans/<slug>.md` | `lit handoff` | `lit adhd`, `lit adhd recap` |
+| LitClaude | `lit <할 일>` | `lit plan <할 일>` 다음 `yes` | `handoff` | `lit now`, `lit now detail` |
+| LitCodex | `lit <할 일>` | `lit plan <할 일>` 다음 `yes` | `handoff` | `lit now`, `lit now detail` |
+| LitOpenCode | `lit <할 일>` | `lit plan <할 일>` 다음 `/start-work` | `handoff` | `lit now`, `lit now detail` |
+| LitHermes | `lit <할 일>` 또는 `/lit <할 일>` | `lit plan <할 일>` 다음 `yes` | `/lit-handoff` | `lit now`, `lit now detail` |
+| LitGrok | `lit <할 일>` 또는 `/litwork <할 일>` | `lit plan <할 일>` 다음 `yes` | `handoff` 또는 `/lit-handoff` | `lit now`, `lit now detail` |
+| LitMuse | `lit <할 일>` | `lit plan <할 일>` 다음 `yes` | `lit handoff` | `lit now`, `lit now detail` |
+| LitGravity | `lit <할 일>` | `lit plan <할 일>` 다음 `yes` 또는 `lit start plans/<slug>.md` | `lit handoff` | `lit now`, `lit now detail` |
 
 다음 세션에서는 저장한 인수인계 기록의 경로를 알려 주고, 읽은 뒤 이어서 해 달라고 부탁하세요. 파일 위치는 제품마다 다릅니다. 세션을 닫으면 작업도 멈추고, 새 세션이 앞일을 저절로 아는 것도 아닙니다. 그 사이를 잇는 것이 이 파일입니다.
 
@@ -109,7 +109,7 @@ lit 외부 의존성 없이 HTML 파일 하나로 할 일 목록을 만들어줘
 
 계획을 승인하고 점심을 먹으러 갔는데, 작업이 두 번째 줄에서 푸시를 물어보려고 멈춰 있으면 곤란합니다. 일곱 제품 모두 승인한 계획을 아무것도 묻지 않고 끝까지 진행합니다. 첫 단계에 들어가기 전에 프로젝트 파일의 사본을 저장하고, 내 컴퓨터 안에서 끝나는 단계는 에이전트가 직접 처리합니다. 푸시, 배포, 태그, 버전 올리기처럼 되돌릴 수 없거나 컴퓨터 밖으로 나가는 일은 하지 않습니다. 끝나면 보고서 하나에 끝낸 줄, 막힌 줄과 그 이유, 건너뛴 단계, 파일을 되돌리는 방법을 적습니다.
 
-비밀 정보가 든 파일과 아주 큰 파일은 사본에서 빠집니다. Git이 없거나 500MB 또는 파일 5만 개를 넘는 프로젝트에서는 사본을 만들 수 없어서, 물어보며 하는 실행으로 바뀝니다.
+비밀 정보가 든 파일과 아주 큰 파일은 사본에서 빠집니다. 500MB 또는 파일 5만 개를 넘는 프로젝트에서는 가장 큰 폴더들도 빠집니다. 그 안에서 바뀐 것은 되돌릴 수 없으므로, 시작할 때와 보고서에서 그 폴더의 이름을 알려 줍니다. Git이 없는 프로젝트에서는 사본을 만들 수 없어서, 물어보며 하는 실행으로 바뀝니다.
 
 직접 정하고 싶다면 제품의 `config autonomy ask`로 물어보는 실행을 켜세요(LitOpenCode는 `litopencode autonomy ask`, LitHermes는 `hermes lithermes config autonomy ask`). 그러면 그런 단계를 목록에 모아 둡니다. `lit approve`는 컴퓨터 안의 단계를, `lit approve x`는 밖으로 나가는 단계를 실행하고, `lit deny`는 모두 버립니다. 다른 답은 각 제품 페이지에 있습니다.
 
@@ -122,7 +122,7 @@ lit 외부 의존성 없이 HTML 파일 하나로 할 일 목록을 만들어줘
 
 ## 힌트, 설치 안내, 노을 카드
 
-**`lit` 없이 쓴 프롬프트에도 힌트가 붙을 수 있습니다.** 작업 흐름은 시작하지 않습니다. CSV로 그래프를 그려 달라는 요청처럼 어떤 스킬이 할 일이 분명하면 모델에게 맞을 만한 스킬과 "해당 없음"을 함께 알려 주고, 모델이 직접 고릅니다. 저절로 불러오는 것은 없습니다. Grok Build는 훅으로 프롬프트에 글을 덧붙일 수 없어서, LitGrok은 그 판단을 프로젝트 규칙에 맡깁니다.
+**`lit` 없이 쓴 프롬프트에도 힌트가 붙을 수 있습니다.** 작업 흐름은 시작하지 않습니다. CSV로 그래프를 그려 달라는 요청처럼 어떤 스킬이 할 일이 분명하면 모델에게 맞을 만한 스킬과 "해당 없음"을 함께 알려 주고, 모델이 직접 고릅니다. 저절로 불러오는 것은 없습니다. `lit` 없이도 답하는 질문이 하나 있습니다. 메시지 전체가 "현재 상황은?"처럼 어디까지 왔는지만 묻는 말이면 `lit now`와 같은 답이 나옵니다. Grok Build는 훅으로 프롬프트에 글을 덧붙일 수 없어서, LitGrok은 그 판단을 프로젝트 규칙에 맡깁니다.
 
 **설치 순서를 에이전트가 직접 읽을 수 있습니다.** 모든 설치 프로그램이 `install --agent`를 받습니다. 코딩 에이전트용으로 쓴 설치 안내를 출력할 뿐 아무것도 바꾸지 않습니다. README의 [설치 프롬프트](../README_ko-KR.md#내-에이전트-고르기)도 에이전트를 같은 순서로 안내합니다.
 
@@ -151,11 +151,11 @@ Codex CLI 세션에서 LitCodex가 동작하는 모습입니다. `lit`으로 시
 
 ### 흐름 놓치지 않기
 
-워크플로 두 개와 도우미 세 개가 함께 돌면 LIT 카드가 그 흐름을 줄로 그립니다. 정신없던 하루 끝에 `lit adhd`를 치면 최근 세션을 읽고 지금 할 일 하나와 무엇을 입력할지, 그 이유를 알려 줍니다. `lit adhd recap`은 지나온 길 전체를 그리고, `go`를 치면 다음 단계를 이어서 시작합니다.
+워크플로 두 개와 도우미 세 개가 함께 돌면 LIT 카드가 그 흐름을 줄로 그립니다. 정신없던 하루 끝에 새 세션에서 `lit now`를 치면 최근 세션을 읽고 지금 할 일 하나와 무엇을 입력할지, 그 이유를 알려 줍니다. `lit now detail`은 최근 세션 전체를 보여 주고, `go`를 치면 다음 단계를 이어서 시작합니다. 이미 일하던 세션에서는 `lit now`가 그 일이 어디까지 왔는지 알려 줍니다. `lit adhd`도 같은 명령입니다.
 
 <table>
 <tr><td colspan="2" valign="top"><img src="../assets/showcase/card-threads.webp" width="820" alt="스레드 줄이 보이는 LIT 카드. 실행 중인 lit-loop, 그 아래 GREEN 2/5에서 막힘으로 표시된 start-work, 실행 중인 세 레인 executor 3/6, librarian-researcher 1/4, lit-verifier 1/3으로 갈라지는 줄이 있다. 아래에 start-work와 lit-loop 스킬, 컨텍스트 23%, 5h 31%, 1w 58%, main 브랜치가 있고 오른쪽에 픽셀 노을이 있다." /><br /><b>LIT card</b> · 스레드 줄<br /><sub>LitClaude 화면입니다. lit-loop 아래에 start-work가 있고 레인 세 개가 나란히 움직입니다.</sub></td></tr>
-<tr><td width="50%" valign="top"><img src="../assets/showcase/adhd-verdict-ko.webp" width="400" alt="LitClaude의 lit adhd 화면. 09:10 이후 1개 끝남, 1개가 기다림. 지금 할 일은 payments-api에서 release-v2의 멈춘 단계를 승인하거나 취소하는 것이고, 입력은 lit approve, 이유와 안 했을 때의 결과, 읽음 2/2 세션이 이어진다." /><br /><b>lit-adhd</b> · 지금 할 일 하나<br /><code>lit adhd</code></td><td width="50%" valign="top"><img src="../assets/showcase/recap-ko.webp" width="400" alt="LitClaude의 lit adhd recap 화면. 끝난 계획 세 개가 있는 지나온 길, 돌아가는 것 없음, 기다리는 질문 하나, 게이지 두 개, 다음 한 걸음이 있다." /><br /><b>lit-adhd</b> · 지나온 길 지도<br /><code>lit adhd recap</code></td></tr>
+<tr><td colspan="2" valign="top"><img src="../assets/showcase/adhd-verdict-ko.webp" width="820" alt="LitClaude의 lit adhd 화면. 09:10 이후 1개 끝남, 1개가 기다림. 지금 할 일은 payments-api에서 release-v2의 멈춘 단계를 승인하거나 취소하는 것이고, 입력은 lit approve, 이유와 안 했을 때의 결과, 읽음 2/2 세션이 이어진다." /><br /><b>lit-adhd</b> · 지금 할 일 하나<br /><code>lit now</code>, <code>lit adhd</code>와 같은 명령</td></tr>
 </table>
 
 ### 남의 기법 배워 오기

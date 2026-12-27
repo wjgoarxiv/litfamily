@@ -77,7 +77,7 @@ These four are enough for most days, and they mean the same thing in every produ
 | Get a task done and checked | `lit <task>` | The change, the checks that ran, and what is left |
 | Plan before building | `lit plan <task>` | A written plan. No code changes until you approve it |
 | Stop for now | `handoff` | Decisions and the next step, saved to a file |
-| Come back | `lit adhd` | The one thing to do now. `lit adhd recap` draws the whole map |
+| Come back | `lit now` | Where things stand and what you do now. `lit now detail` opens the board of all your recent sessions |
 
 One word is spelled differently in three products: type `/lit-handoff` in LitHermes, and `lit handoff` in LitMuse and LitGravity. [The words in each product, and the full workflow for bigger jobs](docs/reference.md#the-words-in-each-product)
 
@@ -93,9 +93,9 @@ Each product draws its screens inside its own agent. These three come from the p
 
 <p align="center"><img src="assets/showcase/end-report.webp" width="860" alt="The LitClaude end-of-run report: start-work ended by itself and nothing waits for an answer; done 1 of 2 rows; blocked, the second task needs the release token; skipped, git push origin main; and the restore line litclaude-ai start-work restore work-pics." /></p>
 
-**When you come back,** `lit adhd recap` draws the road so far: finished plans, what is running, what waits for you, and one next step.
+**When you come back,** `lit now` in a new session gives you a short card: what changed, the one thing to do now, and what to type. This is LitClaude. (`lit adhd`, in the picture, is the same command.)
 
-<p align="center"><img src="assets/showcase/recap-en.webp" width="860" alt="lit adhd recap in LitClaude for a made-up csv-tools project: a one-line summary, a route with three finished plans and the next one before the north star, nothing running, one question waiting for you, two gauges (2 of 3 bars on record, 4 of 7 roadmap rows) and the next step, start Get ready for 1.0 with go." /></p>
+<p align="center"><img src="assets/showcase/adhd-verdict-en.webp" width="860" alt="The lit adhd card in LitClaude: since 09:10, 1 finished and 1 waiting on you; do now, approve or cancel the parked step of release-v2 in payments-api; type lit approve; why, and what happens if not; read 2/2 sessions." /></p>
 
 [A screen from every product](docs/reference.md#screens) · [how long runs behave in each agent](docs/reference.md#long-runs)
 

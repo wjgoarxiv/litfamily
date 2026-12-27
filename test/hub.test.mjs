@@ -23,54 +23,54 @@ test('the standalone Grok export pins the LitGrok humanizer final public release
   const inventory = JSON.parse(await readFile(new URL('../docs/skill-inventory.json', import.meta.url), 'utf8'));
   const entry = inventory.exports.find((item) => item.id === 'lit-humanizer');
   assert.equal(entry.product, 'grok');
-  assert.equal(entry.sourceVersion, '1.1.14');
-  assert.equal(entry.sourceCommit, '96117af5260273ed2e6ea822a02b304c1092476a');
+  assert.equal(entry.sourceVersion, '1.1.18');
+  assert.equal(entry.sourceCommit, '8d2e5fdb1d3b4e84e6036af629e2ee557fc3c77f');
   assert.equal(entry.sourcePath, '.grok/skills/lit-humanizer');
   assert.equal(entry.destinationPath, 'skills/grok/lit-humanizer');
   assert.equal(entry.files.length, 74);
 });
 
-test('the hub binds the 2026-12-23 public release commits', async () => {
+test('the hub binds the 2026-12-27 public release commits', async () => {
   const release = {
   "claude": {
-    "version": "1.1.13",
-    "sourceCommit": "8d3d386702720ae2d9d4250830bd10af37b15fca",
+    "version": "1.1.17",
+    "sourceCommit": "5c30e1d358206aa9599797e7646874ed55f394cf",
     "repository": "https://github.com/wjgoarxiv/litclaude",
     "name": "LitClaude"
   },
   "hermes": {
-    "version": "1.1.16",
-    "sourceCommit": "11ee51078f82d2d304542c0f98765cfba4fde2e5",
+    "version": "1.1.20",
+    "sourceCommit": "20fa27793e3370eb9e4c8a7fb410ff76207deec7",
     "repository": "https://github.com/wjgoarxiv/lithermes",
     "name": "LitHermes"
   },
   "codex": {
-    "version": "1.1.16",
-    "sourceCommit": "975ee256687b2835a4775cb3241c60684429f0b1",
+    "version": "1.1.20",
+    "sourceCommit": "e19f1ab5be38795a9d58aa2137e90e1601abad9b",
     "repository": "https://github.com/wjgoarxiv/litcodex",
     "name": "LitCodex"
   },
   "opencode": {
-    "version": "1.1.17",
-    "sourceCommit": "e9bd7fee8eafeea4a0c629e849219457c8f237a4",
+    "version": "1.1.21",
+    "sourceCommit": "d6d435ebdf597224d86e5d317f4ea830ecd28c29",
     "repository": "https://github.com/wjgoarxiv/litopencode",
     "name": "LitOpenCode"
   },
   "grok": {
-    "version": "1.1.14",
-    "sourceCommit": "96117af5260273ed2e6ea822a02b304c1092476a",
+    "version": "1.1.18",
+    "sourceCommit": "8d2e5fdb1d3b4e84e6036af629e2ee557fc3c77f",
     "repository": "https://github.com/wjgoarxiv/litgrok",
     "name": "LitGrok"
   },
   "muse": {
-    "version": "1.1.15",
-    "sourceCommit": "4865e253f3c2736356880202612d54e4ba59a905",
+    "version": "1.1.19",
+    "sourceCommit": "5ec14c19d5336dc33b06ba5b2e4afbf53fe2ae6e",
     "repository": "https://github.com/wjgoarxiv/litmuse",
     "name": "LitMuse"
   },
   "gravity": {
-    "version": "1.1.15",
-    "sourceCommit": "43cd0414f0bf5a7d93fcd0aefe2636f7757c85a0",
+    "version": "1.1.19",
+    "sourceCommit": "fb33484204a93869da1ee77afe63868fbfac336a",
     "repository": "https://github.com/wjgoarxiv/litgravity",
     "name": "LitGravity"
   }
@@ -165,7 +165,7 @@ test('the reference showcase shows every product drawing its own screen, then on
     assert.deepEqual([...tail.matchAll(/assets\/showcase\/([a-z-]+)\.webp/gu)].map((match) => match[1]), extension, `${name} keeps one row of four extension pictures`);
     assert.ok(text.includes('assets/showcase/codex-activation.webp'), `${name} shows the local activation shot`);
     const readme = await readFile(new URL(`../${name.replace('docs/reference', 'README')}`, import.meta.url), 'utf8');
-    assert.doesNotMatch(text + readme, /raw\.githubusercontent\.com|lit recap|1\.0\.43/u, `${name} and its README carry no pinned remote screenshot or era label`);
+    assert.doesNotMatch(text + readme, /raw\.githubusercontent\.com|lit (?:adhd )?recap|showcase\/recap-|1\.0\.43/u, `${name} and its README carry no pinned remote screenshot, removed recap map or era label`);
   }
 });
 
@@ -243,9 +243,9 @@ test('new member installation and native registration remain host-specific', asy
   }
 });
 
-test('the catalog pins the 2026-12-23 releases and the brand gallery installs the 2026-12-23 releases', async () => {
-  const catalogued = { claude: '1.1.13', hermes: '1.1.16', codex: '1.1.16', opencode: '1.1.17', grok: '1.1.14', muse: '1.1.15', gravity: '1.1.15' };
-  const current = { claude: '1.1.13', hermes: '1.1.16', codex: '1.1.16', opencode: '1.1.17', grok: '1.1.14', muse: '1.1.15', gravity: '1.1.15' };
+test('the catalog pins the 2026-12-27 releases and the brand gallery installs the 2026-12-27 releases', async () => {
+  const catalogued = { claude: '1.1.17', hermes: '1.1.20', codex: '1.1.20', opencode: '1.1.21', grok: '1.1.18', muse: '1.1.19', gravity: '1.1.19' };
+  const current = { claude: '1.1.17', hermes: '1.1.20', codex: '1.1.20', opencode: '1.1.21', grok: '1.1.18', muse: '1.1.19', gravity: '1.1.19' };
   const inventory = JSON.parse(await readFile(new URL('../docs/skill-inventory.json', import.meta.url), 'utf8'));
   assert.equal(inventory.state, 'released');
   for (const product of inventory.products) {

@@ -77,7 +77,7 @@ lit src/dates.js의 날짜 파싱 버그를 테스트와 함께 고쳐줘
 | 일을 끝내고 확인까지 | `lit <할 일>` | 바뀐 코드, 돌린 검사, 남은 일 |
 | 만들기 전에 계획부터 | `lit plan <할 일>` | 글로 쓴 계획. 승인하기 전에는 코드를 고치지 않습니다 |
 | 오늘은 여기까지 | `handoff` | 결정한 것과 다음 할 일을 적은 파일 |
-| 돌아와서 이어 가기 | `lit adhd` | 지금 할 일 하나. `lit adhd recap`은 전체 지도를 그립니다 |
+| 돌아와서 이어 가기 | `lit now` | 어디까지 왔고 지금 무엇을 하면 되는지. `lit now detail`은 최근 세션 전체를 보여 줍니다 |
 
 세 제품은 한 단어만 다르게 씁니다. LitHermes에서는 `/lit-handoff`, LitMuse와 LitGravity에서는 `lit handoff`라고 입력하세요. [제품별 입력 방법과 큰 작업을 위한 전체 흐름](docs/reference_ko-KR.md#제품별-입력-방법)
 
@@ -93,9 +93,9 @@ lit src/dates.js의 날짜 파싱 버그를 테스트와 함께 고쳐줘
 
 <p align="center"><img src="assets/showcase/end-report.webp" width="860" alt="LitClaude의 작업 끝 보고서. start-work가 스스로 끝났고 답을 기다리는 것이 없다. 두 줄 중 한 줄을 끝냈고, 두 번째 작업은 release token이 필요해 막혔으며, git push origin main을 건너뛰었고, 되돌리는 명령 litclaude-ai start-work restore work-pics가 있다." /></p>
 
-**돌아왔을 때는** `lit adhd recap`이 지나온 길을 그려 줍니다. 끝낸 계획, 지금 돌아가는 것, 나를 기다리는 것, 그리고 다음 한 걸음입니다.
+**돌아왔을 때는** 새 세션에서 `lit now`를 치면 짧은 카드가 나옵니다. 그동안 바뀐 것, 지금 할 일 하나, 입력할 말입니다. LitClaude의 화면입니다. (그림 속 `lit adhd`는 같은 명령입니다.)
 
-<p align="center"><img src="assets/showcase/recap-ko.webp" width="860" alt="지어낸 csv-tools 프로젝트의 LitClaude lit adhd recap 화면. 한 줄 요약, 끝난 계획 세 개와 다음 계획이 북극성까지 이어지는 길, 돌아가는 것 없음, 나를 기다리는 질문 하나, 게이지 두 개(기준 3개 중 2개, 로드맵 7줄 중 4줄), 그리고 go로 1.0 준비를 시작하는 다음 한 걸음이 있다." /></p>
+<p align="center"><img src="assets/showcase/adhd-verdict-ko.webp" width="860" alt="LitClaude의 lit adhd 카드. 09:10 이후 1개 끝남, 1개가 기다림. 지금 할 일은 payments-api에서 release-v2의 멈춘 단계를 승인하거나 취소하는 것이고, 입력은 lit approve, 이유와 안 했을 때의 결과, 읽음 2/2 세션이 이어진다." /></p>
 
 [모든 제품의 화면](docs/reference_ko-KR.md#화면) · [에이전트마다 긴 작업이 도는 방식](docs/reference_ko-KR.md#긴-작업)
 

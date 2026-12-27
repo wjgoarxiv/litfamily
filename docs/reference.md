@@ -56,13 +56,13 @@ Put `lit` at the start of the request; that works in all seven. Every product ex
 
 | Product | Start a task | Plan, then run the plan | Stop for now | Come back |
 | --- | --- | --- | --- | --- |
-| LitClaude | `lit <task>` | `lit plan <task>`, then `yes` | `handoff` | `lit adhd`, `lit adhd recap` |
-| LitCodex | `lit <task>` | `lit plan <task>`, then `yes` | `handoff` | `lit adhd`, `lit adhd recap` |
-| LitOpenCode | `lit <task>` | `lit plan <task>`, then `/start-work` | `handoff` | `lit adhd`, `lit adhd recap` |
-| LitHermes | `lit <task>` or `/lit <task>` | `lit plan <task>`, then `yes` | `/lit-handoff` | `lit adhd`, `lit adhd recap` |
-| LitGrok | `lit <task>` or `/litwork <task>` | `lit plan <task>`, then `yes` | `handoff` or `/lit-handoff` | `lit adhd`, `lit adhd recap` |
-| LitMuse | `lit <task>` | `lit plan <task>`, then `yes` | `lit handoff` | `lit adhd`, `lit adhd recap` |
-| LitGravity | `lit <task>` | `lit plan <task>`, then `yes` or `lit start plans/<slug>.md` | `lit handoff` | `lit adhd`, `lit adhd recap` |
+| LitClaude | `lit <task>` | `lit plan <task>`, then `yes` | `handoff` | `lit now`, `lit now detail` |
+| LitCodex | `lit <task>` | `lit plan <task>`, then `yes` | `handoff` | `lit now`, `lit now detail` |
+| LitOpenCode | `lit <task>` | `lit plan <task>`, then `/start-work` | `handoff` | `lit now`, `lit now detail` |
+| LitHermes | `lit <task>` or `/lit <task>` | `lit plan <task>`, then `yes` | `/lit-handoff` | `lit now`, `lit now detail` |
+| LitGrok | `lit <task>` or `/litwork <task>` | `lit plan <task>`, then `yes` | `handoff` or `/lit-handoff` | `lit now`, `lit now detail` |
+| LitMuse | `lit <task>` | `lit plan <task>`, then `yes` | `lit handoff` | `lit now`, `lit now detail` |
+| LitGravity | `lit <task>` | `lit plan <task>`, then `yes` or `lit start plans/<slug>.md` | `lit handoff` | `lit now`, `lit now detail` |
 
 In the next session, point the agent to the saved handoff and ask it to read it before it continues. Where the file goes depends on the product. A closed session does not keep running, and a new one does not know everything by itself; the file is what carries the work over.
 
@@ -109,7 +109,7 @@ Open the result yourself and try adding, completing and deleting an item. Ask th
 
 Approve a plan, go to lunch, and the run should not sit at row two waiting to ask about a push. In all seven products a plan you approve runs to the end without asking you anything. Before the first step the product saves a copy of your project files. The agent then does the local steps itself and leaves alone a short list of things that cannot be undone or leave your machine, such as a push, a publish, a tag or a version bump. One report at the end lists the rows done, the rows blocked and why, the skipped steps, and how to put the files back.
 
-Secret files are left out of the copy, and so are very large files. A project without Git, or one over 500 MB or 50,000 files, cannot be copied and gets the asking run instead.
+Secret files are left out of the copy, and so are very large files. In a project over 500 MB or 50,000 files the largest folders are left out too; the run names them at the start and in the report, because changes in there cannot be undone. A project without Git cannot be copied and gets the asking run instead.
 
 If you would rather decide, switch to the asking run with the product's `config autonomy ask` (`litopencode autonomy ask` in LitOpenCode, `hermes lithermes config autonomy ask` in LitHermes). Those steps are then parked in a list: `lit approve` runs the local ones, `lit approve x` the ones that leave your machine, and `lit deny` drops them. Each product page lists the other answers.
 
@@ -122,7 +122,7 @@ The guards read commands as text. They are a careful helper and not a sandbox.
 
 ## Hints, install guides and the sunset card
 
-**A prompt without `lit` can still get a hint.** It starts no workflow. When a request clearly asks for something a skill does, such as plotting a CSV, the model is told which skill may fit, next to "none", and decides for itself. Nothing loads on its own. Grok Build cannot add text to a prompt from a hook, so LitGrok leaves the choice to its project rule.
+**A prompt without `lit` can still get a hint.** It starts no workflow. When a request clearly asks for something a skill does, such as plotting a CSV, the model is told which skill may fit, next to "none", and decides for itself. Nothing loads on its own. One question is answered without `lit`: when the whole message only asks where things stand, such as "What should I do now?", you get the `lit now` answer. Grok Build cannot add text to a prompt from a hook, so LitGrok leaves the choice to its project rule.
 
 **An agent can read the install steps itself.** Every installer takes `install --agent`, which prints the install guide written for coding agents and changes nothing. The README's [install prompt](../README.md#pick-yours) points an agent to the same steps.
 
@@ -151,11 +151,11 @@ This is LitCodex in a Codex CLI session. A request that begins with `lit` is ans
 
 ### Keep track of it
 
-When two workflows and three helpers run at once, the LIT card draws them as threads. After a scattered day, type `lit adhd`: it reads your recent sessions and names the one thing to do now, what to type and why. `lit adhd recap` draws the whole journey, and `go` picks up the next step.
+When two workflows and three helpers run at once, the LIT card draws them as threads. After a scattered day, type `lit now` in a new session: it reads your recent sessions and names the one thing to do now, what to type and why. `lit now detail` opens the board of all of them, and `go` picks up the next step. In a session that already has work, `lit now` tells you where that work stands. `lit adhd` is the same command.
 
 <table>
 <tr><td colspan="2" valign="top"><img src="../assets/showcase/card-threads.webp" width="820" alt="The LIT card with thread rows: lit-loop running, start-work under it at GREEN 2/5 and marked blocked, and a fork into three running lanes, executor 3/6, librarian-researcher 1/4 and lit-verifier 1/3. Below are the skills start-work and lit-loop, context 23%, 5h 31%, 1w 58% and branch main, with a pixel sunset on the right." /><br /><b>LIT card</b> · thread rows<br /><sub>LitClaude. start-work sits under lit-loop, and three lanes work in parallel.</sub></td></tr>
-<tr><td width="50%" valign="top"><img src="../assets/showcase/adhd-verdict-en.webp" width="400" alt="lit adhd in LitClaude: since 09:10, 1 finished and 1 waiting on you; do now, approve or cancel the parked step of release-v2 in payments-api; type lit approve; why, and what happens if not; read 2/2 sessions." /><br /><b>lit-adhd</b> · the one thing to do now<br /><code>lit adhd</code></td><td width="50%" valign="top"><img src="../assets/showcase/recap-en.webp" width="400" alt="lit adhd recap in LitClaude: the road so far with three finished plans, nothing running, one question waiting, two gauges and one next step." /><br /><b>lit-adhd</b> · the journey map<br /><code>lit adhd recap</code></td></tr>
+<tr><td colspan="2" valign="top"><img src="../assets/showcase/adhd-verdict-en.webp" width="820" alt="lit adhd in LitClaude: since 09:10, 1 finished and 1 waiting on you; do now, approve or cancel the parked step of release-v2 in payments-api; type lit approve; why, and what happens if not; read 2/2 sessions." /><br /><b>lit-adhd</b> · the one thing to do now<br /><code>lit now</code>, the same as <code>lit adhd</code></td></tr>
 </table>
 
 ### Learn from others
