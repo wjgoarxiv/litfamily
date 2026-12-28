@@ -23,54 +23,54 @@ test('the standalone Grok export pins the LitGrok humanizer final public release
   const inventory = JSON.parse(await readFile(new URL('../docs/skill-inventory.json', import.meta.url), 'utf8'));
   const entry = inventory.exports.find((item) => item.id === 'lit-humanizer');
   assert.equal(entry.product, 'grok');
-  assert.equal(entry.sourceVersion, '1.1.19');
-  assert.equal(entry.sourceCommit, '0cb7ba62633e516edf44264fa93acf4003d7228d');
+  assert.equal(entry.sourceVersion, '1.1.20');
+  assert.equal(entry.sourceCommit, 'b035d928b2e82a6427b7e9e5e4e1479ce0ab9336');
   assert.equal(entry.sourcePath, '.grok/skills/lit-humanizer');
   assert.equal(entry.destinationPath, 'skills/grok/lit-humanizer');
   assert.equal(entry.files.length, 74);
 });
 
-test('the hub binds the 2026-12-27 public release commits', async () => {
+test('the hub binds the 2026-12-28 public release commits', async () => {
   const release = {
   "claude": {
-    "version": "1.1.18",
-    "sourceCommit": "e8cc68a23bf326211c4fb987bb5c2acad9ac835c",
+    "version": "1.1.19",
+    "sourceCommit": "2379e1f6a6abb35a898c2bf59184fd3cae5d8363",
     "repository": "https://github.com/wjgoarxiv/litclaude",
     "name": "LitClaude"
   },
   "hermes": {
-    "version": "1.1.21",
-    "sourceCommit": "3b5fb71c97a7d1998c4365a7ae52ac97af54d3bc",
+    "version": "1.1.22",
+    "sourceCommit": "10c97dc642059119fab49ac675e4bbbc51c94397",
     "repository": "https://github.com/wjgoarxiv/lithermes",
     "name": "LitHermes"
   },
   "codex": {
-    "version": "1.1.21",
-    "sourceCommit": "daf11eaa3c57cbc7081d1c535dd79c4dad176d16",
+    "version": "1.1.22",
+    "sourceCommit": "1f2471a0762c6a0b4ec01a3bb1e8ca3f6bd693ff",
     "repository": "https://github.com/wjgoarxiv/litcodex",
     "name": "LitCodex"
   },
   "opencode": {
-    "version": "1.1.22",
-    "sourceCommit": "492ef24d844701bc7e8e64be602e0dab0a100bd2",
+    "version": "1.1.23",
+    "sourceCommit": "d515e587193e02c0f7121f19f0dcb246ffe4ef6b",
     "repository": "https://github.com/wjgoarxiv/litopencode",
     "name": "LitOpenCode"
   },
   "grok": {
-    "version": "1.1.19",
-    "sourceCommit": "0cb7ba62633e516edf44264fa93acf4003d7228d",
+    "version": "1.1.20",
+    "sourceCommit": "b035d928b2e82a6427b7e9e5e4e1479ce0ab9336",
     "repository": "https://github.com/wjgoarxiv/litgrok",
     "name": "LitGrok"
   },
   "muse": {
-    "version": "1.1.20",
-    "sourceCommit": "a6e7be1da7d2aed340da56e11a373be4d0c4c9ad",
+    "version": "1.1.21",
+    "sourceCommit": "1753d017beb8952e1db565022396712dc998d00b",
     "repository": "https://github.com/wjgoarxiv/litmuse",
     "name": "LitMuse"
   },
   "gravity": {
-    "version": "1.1.20",
-    "sourceCommit": "e42c7f922f4c7f5a8df6ad1d7c9951d30bd2efc8",
+    "version": "1.1.21",
+    "sourceCommit": "68e7390cb31137fdc91a1a4673ba16f3a4488917",
     "repository": "https://github.com/wjgoarxiv/litgravity",
     "name": "LitGravity"
   }
@@ -243,9 +243,9 @@ test('new member installation and native registration remain host-specific', asy
   }
 });
 
-test('the catalog pins the 2026-12-27 releases and the brand gallery installs the 2026-12-27 releases', async () => {
-  const catalogued = { claude: '1.1.18', hermes: '1.1.21', codex: '1.1.21', opencode: '1.1.22', grok: '1.1.19', muse: '1.1.20', gravity: '1.1.20' };
-  const current = { claude: '1.1.18', hermes: '1.1.21', codex: '1.1.21', opencode: '1.1.22', grok: '1.1.19', muse: '1.1.20', gravity: '1.1.20' };
+test('the catalog pins the 2026-12-28 releases and the brand gallery installs the 2026-12-28 releases', async () => {
+  const catalogued = { claude: '1.1.19', hermes: '1.1.22', codex: '1.1.22', opencode: '1.1.23', grok: '1.1.20', muse: '1.1.21', gravity: '1.1.21' };
+  const current = { claude: '1.1.19', hermes: '1.1.22', codex: '1.1.22', opencode: '1.1.23', grok: '1.1.20', muse: '1.1.21', gravity: '1.1.21' };
   const inventory = JSON.parse(await readFile(new URL('../docs/skill-inventory.json', import.meta.url), 'utf8'));
   assert.equal(inventory.state, 'released');
   for (const product of inventory.products) {
