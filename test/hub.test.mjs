@@ -75,8 +75,8 @@ test('the hub binds the 2026-12-28 and 2026-12-29 public release commits', async
     "name": "LitGravity"
   },
   "pi": {
-    "version": "0.1.4",
-    "sourceCommit": "5203ddcfee73c850c25cd7f914ac35d7872641ba",
+    "version": "0.1.5",
+    "sourceCommit": "0ceb37c2ed7b7a2ed51efc8e9e43cb95eaae9d26",
     "repository": "https://github.com/wjgoarxiv/litpi",
     "name": "LitPi"
   }
@@ -260,8 +260,8 @@ test('new member installation and native registration remain host-specific', asy
 });
 
 test('the catalog pins the 2026-12-28 and 2026-12-29 releases and the brand gallery installs the same ones', async () => {
-  const catalogued = { claude: '1.1.20', hermes: '1.1.23', codex: '1.1.23', opencode: '1.1.24', grok: '1.1.21', muse: '1.1.22', gravity: '1.1.22', pi: '0.1.4' };
-  const current = { claude: '1.1.20', hermes: '1.1.23', codex: '1.1.23', opencode: '1.1.24', grok: '1.1.21', muse: '1.1.22', gravity: '1.1.22', pi: '0.1.4' };
+  const catalogued = { claude: '1.1.20', hermes: '1.1.23', codex: '1.1.23', opencode: '1.1.24', grok: '1.1.21', muse: '1.1.22', gravity: '1.1.22', pi: '0.1.5' };
+  const current = { claude: '1.1.20', hermes: '1.1.23', codex: '1.1.23', opencode: '1.1.24', grok: '1.1.21', muse: '1.1.22', gravity: '1.1.22', pi: '0.1.5' };
   const inventory = JSON.parse(await readFile(new URL('../docs/skill-inventory.json', import.meta.url), 'utf8'));
   assert.equal(inventory.state, 'released');
   for (const product of inventory.products) {

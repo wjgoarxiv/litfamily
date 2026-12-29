@@ -90,14 +90,14 @@
     {
       "id": "pi",
       "host": "pi, oh-my-pi",
-      "version": "0.1.4",
+      "version": "0.1.5",
       "repository": "https://github.com/wjgoarxiv/litpi",
-      "sourceCommit": "5203ddcfee73c850c25cd7f914ac35d7872641ba",
+      "sourceCommit": "0ceb37c2ed7b7a2ed51efc8e9e43cb95eaae9d26",
       "licensePath": "licenses/pi-MIT.txt",
       "licenseSha256": "cdfe3d21d1194b7c2fc0a2ec5d11ece5d7a652c6d6676e4ec73d8520a1df9dc8",
       "licenseBytes": 1075,
       "sourceHistory": "curated-public",
-      "sourceUrl": "https://github.com/wjgoarxiv/litpi/tree/5203ddcfee73c850c25cd7f914ac35d7872641ba"
+      "sourceUrl": "https://github.com/wjgoarxiv/litpi/tree/0ceb37c2ed7b7a2ed51efc8e9e43cb95eaae9d26"
     }
   ],
   "entries": [
@@ -11246,7 +11246,7 @@
     {
       "product": "pi",
       "host": "pi, oh-my-pi",
-      "version": "0.1.4",
+      "version": "0.1.5",
       "id": "litpi-autoconference",
       "path": "skills/litpi-autoconference/SKILL.md",
       "role": "native-entry",
@@ -11256,12 +11256,12 @@
       "reason": "The native contract requires LitPi's extension in pi or oh-my-pi; use this product's native installation.",
       "localMarkdownReferences": [],
       "hostEvidence": [],
-      "sourceUrl": "https://github.com/wjgoarxiv/litpi/blob/5203ddcfee73c850c25cd7f914ac35d7872641ba/skills/litpi-autoconference/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litpi/blob/0ceb37c2ed7b7a2ed51efc8e9e43cb95eaae9d26/skills/litpi-autoconference/SKILL.md"
     },
     {
       "product": "pi",
       "host": "pi, oh-my-pi",
-      "version": "0.1.4",
+      "version": "0.1.5",
       "id": "litpi-autoresearch",
       "path": "skills/litpi-autoresearch/SKILL.md",
       "role": "native-entry",
@@ -11284,12 +11284,12 @@
           "text": "   clean` or `git checkout .`; they take other work with them, and a running LitPi plan holds them anyway."
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litpi/blob/5203ddcfee73c850c25cd7f914ac35d7872641ba/skills/litpi-autoresearch/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litpi/blob/0ceb37c2ed7b7a2ed51efc8e9e43cb95eaae9d26/skills/litpi-autoresearch/SKILL.md"
     },
     {
       "product": "pi",
       "host": "pi, oh-my-pi",
-      "version": "0.1.4",
+      "version": "0.1.5",
       "id": "litpi-brainstorm",
       "path": "skills/litpi-brainstorm/SKILL.md",
       "role": "native-entry",
@@ -11304,12 +11304,12 @@
           "text": "`- [ ]` rows, because LitPi reads those as a plan."
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litpi/blob/5203ddcfee73c850c25cd7f914ac35d7872641ba/skills/litpi-brainstorm/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litpi/blob/0ceb37c2ed7b7a2ed51efc8e9e43cb95eaae9d26/skills/litpi-brainstorm/SKILL.md"
     },
     {
       "product": "pi",
       "host": "pi, oh-my-pi",
-      "version": "0.1.4",
+      "version": "0.1.5",
       "id": "litpi-browser",
       "path": "skills/litpi-browser/SKILL.md",
       "role": "native-entry",
@@ -11324,12 +11324,12 @@
           "text": "   held for the user's yes while a LitPi plan is running. Do not stand in `curl` for the browser and call it a check."
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litpi/blob/5203ddcfee73c850c25cd7f914ac35d7872641ba/skills/litpi-browser/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litpi/blob/0ceb37c2ed7b7a2ed51efc8e9e43cb95eaae9d26/skills/litpi-browser/SKILL.md"
     },
     {
       "product": "pi",
       "host": "pi, oh-my-pi",
-      "version": "0.1.4",
+      "version": "0.1.5",
       "id": "litpi-burnoff",
       "path": "skills/litpi-burnoff/SKILL.md",
       "role": "native-entry",
@@ -11339,12 +11339,12 @@
       "reason": "The native contract requires LitPi's extension in pi or oh-my-pi; use this product's native installation.",
       "localMarkdownReferences": [],
       "hostEvidence": [],
-      "sourceUrl": "https://github.com/wjgoarxiv/litpi/blob/5203ddcfee73c850c25cd7f914ac35d7872641ba/skills/litpi-burnoff/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litpi/blob/0ceb37c2ed7b7a2ed51efc8e9e43cb95eaae9d26/skills/litpi-burnoff/SKILL.md"
     },
     {
       "product": "pi",
       "host": "pi, oh-my-pi",
-      "version": "0.1.4",
+      "version": "0.1.5",
       "id": "litpi-code",
       "path": "skills/litpi-code/SKILL.md",
       "role": "native-entry",
@@ -11354,12 +11354,12 @@
       "reason": "The native contract requires LitPi's extension in pi or oh-my-pi; use this product's native installation.",
       "localMarkdownReferences": [],
       "hostEvidence": [],
-      "sourceUrl": "https://github.com/wjgoarxiv/litpi/blob/5203ddcfee73c850c25cd7f914ac35d7872641ba/skills/litpi-code/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litpi/blob/0ceb37c2ed7b7a2ed51efc8e9e43cb95eaae9d26/skills/litpi-code/SKILL.md"
     },
     {
       "product": "pi",
       "host": "pi, oh-my-pi",
-      "version": "0.1.4",
+      "version": "0.1.5",
       "id": "litpi-comments",
       "path": "skills/litpi-comments/SKILL.md",
       "role": "native-entry",
@@ -11369,12 +11369,12 @@
       "reason": "The native contract requires LitPi's extension in pi or oh-my-pi; use this product's native installation.",
       "localMarkdownReferences": [],
       "hostEvidence": [],
-      "sourceUrl": "https://github.com/wjgoarxiv/litpi/blob/5203ddcfee73c850c25cd7f914ac35d7872641ba/skills/litpi-comments/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litpi/blob/0ceb37c2ed7b7a2ed51efc8e9e43cb95eaae9d26/skills/litpi-comments/SKILL.md"
     },
     {
       "product": "pi",
       "host": "pi, oh-my-pi",
-      "version": "0.1.4",
+      "version": "0.1.5",
       "id": "litpi-commit",
       "path": "skills/litpi-commit/SKILL.md",
       "role": "native-entry",
@@ -11389,12 +11389,12 @@
           "text": "changed history. If a running plan parks a commit (\"LitPi parked this as step N\"), the commit did not happen: report it"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litpi/blob/5203ddcfee73c850c25cd7f914ac35d7872641ba/skills/litpi-commit/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litpi/blob/0ceb37c2ed7b7a2ed51efc8e9e43cb95eaae9d26/skills/litpi-commit/SKILL.md"
     },
     {
       "product": "pi",
       "host": "pi, oh-my-pi",
-      "version": "0.1.4",
+      "version": "0.1.5",
       "id": "litpi-comprehend",
       "path": "skills/litpi-comprehend/SKILL.md",
       "role": "native-entry",
@@ -11404,12 +11404,12 @@
       "reason": "The native contract requires LitPi's extension in pi or oh-my-pi; use this product's native installation.",
       "localMarkdownReferences": [],
       "hostEvidence": [],
-      "sourceUrl": "https://github.com/wjgoarxiv/litpi/blob/5203ddcfee73c850c25cd7f914ac35d7872641ba/skills/litpi-comprehend/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litpi/blob/0ceb37c2ed7b7a2ed51efc8e9e43cb95eaae9d26/skills/litpi-comprehend/SKILL.md"
     },
     {
       "product": "pi",
       "host": "pi, oh-my-pi",
-      "version": "0.1.4",
+      "version": "0.1.5",
       "id": "litpi-crucible",
       "path": "skills/litpi-crucible/SKILL.md",
       "role": "native-entry",
@@ -11428,12 +11428,12 @@
           "text": "     and a charter on `main` lands commits on the user's main branch. LitPi reads the charter when the plan starts."
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litpi/blob/5203ddcfee73c850c25cd7f914ac35d7872641ba/skills/litpi-crucible/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litpi/blob/0ceb37c2ed7b7a2ed51efc8e9e43cb95eaae9d26/skills/litpi-crucible/SKILL.md"
     },
     {
       "product": "pi",
       "host": "pi, oh-my-pi",
-      "version": "0.1.4",
+      "version": "0.1.5",
       "id": "litpi-debug",
       "path": "skills/litpi-debug/SKILL.md",
       "role": "native-entry",
@@ -11443,12 +11443,12 @@
       "reason": "The native contract requires LitPi's extension in pi or oh-my-pi; use this product's native installation.",
       "localMarkdownReferences": [],
       "hostEvidence": [],
-      "sourceUrl": "https://github.com/wjgoarxiv/litpi/blob/5203ddcfee73c850c25cd7f914ac35d7872641ba/skills/litpi-debug/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litpi/blob/0ceb37c2ed7b7a2ed51efc8e9e43cb95eaae9d26/skills/litpi-debug/SKILL.md"
     },
     {
       "product": "pi",
       "host": "pi, oh-my-pi",
-      "version": "0.1.4",
+      "version": "0.1.5",
       "id": "litpi-extras",
       "path": "skills/litpi-extras/SKILL.md",
       "role": "native-entry",
@@ -11475,12 +11475,12 @@
           "text": "   > 발표자료(.pptx)를 만들려면 LitPi에 들어 있지 않은 `lit-pptx` 스킬이 필요합니다. github.com/wjgoarxiv/wjgoarxiv-skills 에서"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litpi/blob/5203ddcfee73c850c25cd7f914ac35d7872641ba/skills/litpi-extras/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litpi/blob/0ceb37c2ed7b7a2ed51efc8e9e43cb95eaae9d26/skills/litpi-extras/SKILL.md"
     },
     {
       "product": "pi",
       "host": "pi, oh-my-pi",
-      "version": "0.1.4",
+      "version": "0.1.5",
       "id": "litpi-fetch",
       "path": "skills/litpi-fetch/SKILL.md",
       "role": "native-entry",
@@ -11490,12 +11490,12 @@
       "reason": "The native contract requires LitPi's extension in pi or oh-my-pi; use this product's native installation.",
       "localMarkdownReferences": [],
       "hostEvidence": [],
-      "sourceUrl": "https://github.com/wjgoarxiv/litpi/blob/5203ddcfee73c850c25cd7f914ac35d7872641ba/skills/litpi-fetch/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litpi/blob/0ceb37c2ed7b7a2ed51efc8e9e43cb95eaae9d26/skills/litpi-fetch/SKILL.md"
     },
     {
       "product": "pi",
       "host": "pi, oh-my-pi",
-      "version": "0.1.4",
+      "version": "0.1.5",
       "id": "litpi-goal",
       "path": "skills/litpi-goal/SKILL.md",
       "role": "native-entry",
@@ -11510,12 +11510,12 @@
           "text": "what to do. LitPi has no goal ledger: the file is the record, and you are the one who checks it. Nothing sends you"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litpi/blob/5203ddcfee73c850c25cd7f914ac35d7872641ba/skills/litpi-goal/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litpi/blob/0ceb37c2ed7b7a2ed51efc8e9e43cb95eaae9d26/skills/litpi-goal/SKILL.md"
     },
     {
       "product": "pi",
       "host": "pi, oh-my-pi",
-      "version": "0.1.4",
+      "version": "0.1.5",
       "id": "litpi-handoff",
       "path": "skills/litpi-handoff/SKILL.md",
       "role": "native-entry",
@@ -11538,12 +11538,12 @@
           "text": "- LitPi uses the file only when it is an ordinary file (a link is ignored), 256 KB or smaller, and UTF-8."
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litpi/blob/5203ddcfee73c850c25cd7f914ac35d7872641ba/skills/litpi-handoff/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litpi/blob/0ceb37c2ed7b7a2ed51efc8e9e43cb95eaae9d26/skills/litpi-handoff/SKILL.md"
     },
     {
       "product": "pi",
       "host": "pi, oh-my-pi",
-      "version": "0.1.4",
+      "version": "0.1.5",
       "id": "litpi-hijack",
       "path": "skills/litpi-hijack/SKILL.md",
       "role": "native-entry",
@@ -11562,12 +11562,12 @@
           "text": "  and a one-line `description`. Both programs read `~/.agents/skills/<name>/` (that is where LitPi's own extras go)."
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litpi/blob/5203ddcfee73c850c25cd7f914ac35d7872641ba/skills/litpi-hijack/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litpi/blob/0ceb37c2ed7b7a2ed51efc8e9e43cb95eaae9d26/skills/litpi-hijack/SKILL.md"
     },
     {
       "product": "pi",
       "host": "pi, oh-my-pi",
-      "version": "0.1.4",
+      "version": "0.1.5",
       "id": "litpi-humanizer",
       "path": "skills/litpi-humanizer/SKILL.md",
       "role": "native-entry",
@@ -11577,12 +11577,12 @@
       "reason": "The native contract requires LitPi's extension in pi or oh-my-pi; use this product's native installation.",
       "localMarkdownReferences": [],
       "hostEvidence": [],
-      "sourceUrl": "https://github.com/wjgoarxiv/litpi/blob/5203ddcfee73c850c25cd7f914ac35d7872641ba/skills/litpi-humanizer/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litpi/blob/0ceb37c2ed7b7a2ed51efc8e9e43cb95eaae9d26/skills/litpi-humanizer/SKILL.md"
     },
     {
       "product": "pi",
       "host": "pi, oh-my-pi",
-      "version": "0.1.4",
+      "version": "0.1.5",
       "id": "litpi-init",
       "path": "skills/litpi-init/SKILL.md",
       "role": "native-entry",
@@ -11597,12 +11597,12 @@
           "text": "Write the few facts an agent needs in this project and cannot see quickly. pi and oh-my-pi read `AGENTS.md` and"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litpi/blob/5203ddcfee73c850c25cd7f914ac35d7872641ba/skills/litpi-init/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litpi/blob/0ceb37c2ed7b7a2ed51efc8e9e43cb95eaae9d26/skills/litpi-init/SKILL.md"
     },
     {
       "product": "pi",
       "host": "pi, oh-my-pi",
-      "version": "0.1.4",
+      "version": "0.1.5",
       "id": "litpi-interview",
       "path": "skills/litpi-interview/SKILL.md",
       "role": "native-entry",
@@ -11617,12 +11617,12 @@
           "text": "   Keep it under a page. Write no `- [ ]` rows in it; LitPi reads those as a plan. Save it as"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litpi/blob/5203ddcfee73c850c25cd7f914ac35d7872641ba/skills/litpi-interview/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litpi/blob/0ceb37c2ed7b7a2ed51efc8e9e43cb95eaae9d26/skills/litpi-interview/SKILL.md"
     },
     {
       "product": "pi",
       "host": "pi, oh-my-pi",
-      "version": "0.1.4",
+      "version": "0.1.5",
       "id": "litpi-loop",
       "path": "skills/litpi-loop/SKILL.md",
       "role": "native-entry",
@@ -11632,12 +11632,12 @@
       "reason": "The native contract requires LitPi's extension in pi or oh-my-pi; use this product's native installation.",
       "localMarkdownReferences": [],
       "hostEvidence": [],
-      "sourceUrl": "https://github.com/wjgoarxiv/litpi/blob/5203ddcfee73c850c25cd7f914ac35d7872641ba/skills/litpi-loop/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litpi/blob/0ceb37c2ed7b7a2ed51efc8e9e43cb95eaae9d26/skills/litpi-loop/SKILL.md"
     },
     {
       "product": "pi",
       "host": "pi, oh-my-pi",
-      "version": "0.1.4",
+      "version": "0.1.5",
       "id": "litpi-lsp",
       "path": "skills/litpi-lsp/SKILL.md",
       "role": "native-entry",
@@ -11664,12 +11664,12 @@
           "text": "   does not know where oh-my-pi lists its servers, so do not guess a settings file. Read what the tool says about its"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litpi/blob/5203ddcfee73c850c25cd7f914ac35d7872641ba/skills/litpi-lsp/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litpi/blob/0ceb37c2ed7b7a2ed51efc8e9e43cb95eaae9d26/skills/litpi-lsp/SKILL.md"
     },
     {
       "product": "pi",
       "host": "pi, oh-my-pi",
-      "version": "0.1.4",
+      "version": "0.1.5",
       "id": "litpi-now",
       "path": "skills/litpi-now/SKILL.md",
       "role": "native-entry",
@@ -11688,12 +11688,12 @@
           "text": "What you may use: this conversation, the lines LitPi put beside the question, the rows of the running plan, and helpers"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litpi/blob/5203ddcfee73c850c25cd7f914ac35d7872641ba/skills/litpi-now/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litpi/blob/0ceb37c2ed7b7a2ed51efc8e9e43cb95eaae9d26/skills/litpi-now/SKILL.md"
     },
     {
       "product": "pi",
       "host": "pi, oh-my-pi",
-      "version": "0.1.4",
+      "version": "0.1.5",
       "id": "litpi-plan",
       "path": "skills/litpi-plan/SKILL.md",
       "role": "native-entry",
@@ -11720,12 +11720,12 @@
           "text": "- The lines under a row are indented. LitPi reads only an indented `BLOCKED:` or `IMPOSSIBLE:` line there. `Output:`,"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litpi/blob/5203ddcfee73c850c25cd7f914ac35d7872641ba/skills/litpi-plan/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litpi/blob/0ceb37c2ed7b7a2ed51efc8e9e43cb95eaae9d26/skills/litpi-plan/SKILL.md"
     },
     {
       "product": "pi",
       "host": "pi, oh-my-pi",
-      "version": "0.1.4",
+      "version": "0.1.5",
       "id": "litpi-refactor",
       "path": "skills/litpi-refactor/SKILL.md",
       "role": "native-entry",
@@ -11735,12 +11735,12 @@
       "reason": "The native contract requires LitPi's extension in pi or oh-my-pi; use this product's native installation.",
       "localMarkdownReferences": [],
       "hostEvidence": [],
-      "sourceUrl": "https://github.com/wjgoarxiv/litpi/blob/5203ddcfee73c850c25cd7f914ac35d7872641ba/skills/litpi-refactor/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litpi/blob/0ceb37c2ed7b7a2ed51efc8e9e43cb95eaae9d26/skills/litpi-refactor/SKILL.md"
     },
     {
       "product": "pi",
       "host": "pi, oh-my-pi",
-      "version": "0.1.4",
+      "version": "0.1.5",
       "id": "litpi-research",
       "path": "skills/litpi-research/SKILL.md",
       "role": "native-entry",
@@ -11755,12 +11755,12 @@
           "text": "because LitPi reads such rows as a plan. Tell the user where it is."
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litpi/blob/5203ddcfee73c850c25cd7f914ac35d7872641ba/skills/litpi-research/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litpi/blob/0ceb37c2ed7b7a2ed51efc8e9e43cb95eaae9d26/skills/litpi-research/SKILL.md"
     },
     {
       "product": "pi",
       "host": "pi, oh-my-pi",
-      "version": "0.1.4",
+      "version": "0.1.5",
       "id": "litpi-review",
       "path": "skills/litpi-review/SKILL.md",
       "role": "native-entry",
@@ -11775,12 +11775,12 @@
           "text": "for the form of a row, the commit line, what LitPi refuses so that a row can never finish, and what makes a check"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litpi/blob/5203ddcfee73c850c25cd7f914ac35d7872641ba/skills/litpi-review/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litpi/blob/0ceb37c2ed7b7a2ed51efc8e9e43cb95eaae9d26/skills/litpi-review/SKILL.md"
     },
     {
       "product": "pi",
       "host": "pi, oh-my-pi",
-      "version": "0.1.4",
+      "version": "0.1.5",
       "id": "litpi-rules",
       "path": "skills/litpi-rules/SKILL.md",
       "role": "native-entry",
@@ -11803,12 +11803,12 @@
           "text": "- `references/formats.md`: which files hold rules, what pi and oh-my-pi load by themselves, and the front matter of the"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litpi/blob/5203ddcfee73c850c25cd7f914ac35d7872641ba/skills/litpi-rules/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litpi/blob/0ceb37c2ed7b7a2ed51efc8e9e43cb95eaae9d26/skills/litpi-rules/SKILL.md"
     },
     {
       "product": "pi",
       "host": "pi, oh-my-pi",
-      "version": "0.1.4",
+      "version": "0.1.5",
       "id": "litpi-start-work",
       "path": "skills/litpi-start-work/SKILL.md",
       "role": "native-entry",
@@ -11835,12 +11835,12 @@
           "text": "## Steps LitPi holds"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litpi/blob/5203ddcfee73c850c25cd7f914ac35d7872641ba/skills/litpi-start-work/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litpi/blob/0ceb37c2ed7b7a2ed51efc8e9e43cb95eaae9d26/skills/litpi-start-work/SKILL.md"
     },
     {
       "product": "pi",
       "host": "pi, oh-my-pi",
-      "version": "0.1.4",
+      "version": "0.1.5",
       "id": "litpi-structural-search",
       "path": "skills/litpi-structural-search/SKILL.md",
       "role": "native-entry",
@@ -11850,12 +11850,12 @@
       "reason": "The native contract requires LitPi's extension in pi or oh-my-pi; use this product's native installation.",
       "localMarkdownReferences": [],
       "hostEvidence": [],
-      "sourceUrl": "https://github.com/wjgoarxiv/litpi/blob/5203ddcfee73c850c25cd7f914ac35d7872641ba/skills/litpi-structural-search/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litpi/blob/0ceb37c2ed7b7a2ed51efc8e9e43cb95eaae9d26/skills/litpi-structural-search/SKILL.md"
     },
     {
       "product": "pi",
       "host": "pi, oh-my-pi",
-      "version": "0.1.4",
+      "version": "0.1.5",
       "id": "litpi-team",
       "path": "skills/litpi-team/SKILL.md",
       "role": "native-entry",
@@ -11878,12 +11878,12 @@
           "text": "it. Start a helper without `isolated`; LitPi refuses a helper in its own copy of the project, because it cannot see"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litpi/blob/5203ddcfee73c850c25cd7f914ac35d7872641ba/skills/litpi-team/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litpi/blob/0ceb37c2ed7b7a2ed51efc8e9e43cb95eaae9d26/skills/litpi-team/SKILL.md"
     },
     {
       "product": "pi",
       "host": "pi, oh-my-pi",
-      "version": "0.1.4",
+      "version": "0.1.5",
       "id": "litpi-wiki",
       "path": "skills/litpi-wiki/SKILL.md",
       "role": "native-entry",
@@ -11893,7 +11893,7 @@
       "reason": "The native contract requires LitPi's extension in pi or oh-my-pi; use this product's native installation.",
       "localMarkdownReferences": [],
       "hostEvidence": [],
-      "sourceUrl": "https://github.com/wjgoarxiv/litpi/blob/5203ddcfee73c850c25cd7f914ac35d7872641ba/skills/litpi-wiki/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litpi/blob/0ceb37c2ed7b7a2ed51efc8e9e43cb95eaae9d26/skills/litpi-wiki/SKILL.md"
     }
   ],
   "exports": [
