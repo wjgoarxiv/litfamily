@@ -1,6 +1,6 @@
 # Release status
 
-All eight independent products are released. Each source commit below is the tagged public `main` commit of its version. For each of them, that version was the npm `latest` of its `@litfamily` package on 2026-12-28 (LitPi: 2026-12-29), the commit is the one its tarball was packed from (the `gitHead` npm records for it), and every catalogued SKILL.md that the published tarball ships matches that commit byte for byte. LitPi was published on 2026-12-29 and the other seven products on 2026-12-28, all with npm provenance, so each tarball carries a signed attestation that links it to the source commit and workflow that built it: LitClaude as 1.1.20, LitHermes as 1.1.23, LitCodex as 1.1.23, LitOpenCode as 1.1.24, LitGrok as 1.1.21, LitMuse and LitGravity as 1.1.22, and LitPi as 0.1.1.
+All eight independent products are released. Each source commit below is the tagged public `main` commit of its version. For each of them, that version was the npm `latest` of its `@litfamily` package on 2026-12-28 (LitPi: 2026-12-29), the commit is the one its tarball was packed from (the `gitHead` npm records for it), and every catalogued SKILL.md that the published tarball ships matches that commit byte for byte. LitPi was published on 2026-12-29 and the other seven products on 2026-12-28, all with npm provenance, so each tarball carries a signed attestation that links it to the source commit and workflow that built it: LitClaude as 1.1.20, LitHermes as 1.1.23, LitCodex as 1.1.23, LitOpenCode as 1.1.24, LitGrok as 1.1.21, LitMuse and LitGravity as 1.1.22, and LitPi as 0.1.4.
 
 | Product | Released version | npm package | Host | Published (UTC) |
 |---|---|---|---|---|
@@ -11,7 +11,7 @@ All eight independent products are released. Each source commit below is the tag
 | LitGrok | 1.1.21 | [`@litfamily/litgrok`](https://www.npmjs.com/package/@litfamily/litgrok) | Grok Build | 2026-12-28 |
 | LitMuse | 1.1.22 | [`@litfamily/litmuse`](https://www.npmjs.com/package/@litfamily/litmuse) | Muse Code | 2026-12-28 |
 | LitGravity | 1.1.22 | [`@litfamily/litgravity`](https://www.npmjs.com/package/@litfamily/litgravity) | Antigravity CLI (agy) | 2026-12-28 |
-| LitPi | 0.1.1 | [`@litfamily/litpi`](https://www.npmjs.com/package/@litfamily/litpi) | pi, oh-my-pi | 2026-12-29 |
+| LitPi | 0.1.4 | [`@litfamily/litpi`](https://www.npmjs.com/package/@litfamily/litpi) | pi, oh-my-pi | 2026-12-29 |
 
 ## Final public source commits
 
@@ -26,7 +26,7 @@ The catalog, Claude marketplace and Grok skill export pin the final public relea
 | LitGrok | 1.1.21 | published | `40fdf659a727b99b9e6f071199ad99a62dea3d29` |
 | LitMuse | 1.1.22 | published | `a1339ce15cb2878ce5d7fe88542c119e40fa6160` |
 | LitGravity | 1.1.22 | published | `96facd1dd9a62f23284d53556254336ff5710c66` |
-| LitPi | 0.1.1 | published | `f8f246282be82f2dc870a75ced804e1c05e7c19d` |
+| LitPi | 0.1.4 | published | `5203ddcfee73c850c25cd7f914ac35d7872641ba` |
 
 LitMuse is an independent community project, not affiliated with Meta. LitGravity targets Antigravity CLI (`agy`) at [wjgoarxiv/litgravity](https://github.com/wjgoarxiv/litgravity). LitPi is an add-on for pi and oh-my-pi and is not made or endorsed by their makers.
 
