@@ -6,8 +6,8 @@
   },
   {
     "path": "exports/claude-cover.webp",
-    "bytes": 54824,
-    "sha256": "4d2c685e8b85aa2af1331d8f8dcc0f81338d61b6bbf834a0cc6b20c41befbc22"
+    "bytes": 67190,
+    "sha256": "ee9ac76c186f436a4311ff31e8af574875e7982987376d8fb439baed12aec121"
   },
   {
     "path": "exports/claude-icon-512.png",
@@ -26,8 +26,8 @@
   },
   {
     "path": "exports/claude-social.png",
-    "bytes": 361182,
-    "sha256": "7d91690afa92cb1731bfa1017d447f50f3817eb7899e9df617e2c21455ef735f"
+    "bytes": 187056,
+    "sha256": "8c5735b33f526294327aa930aaa7141e248b0806e1cdc200ab3799194d657899"
   },
   {
     "path": "exports/codex-cover.svg",
@@ -36,8 +36,8 @@
   },
   {
     "path": "exports/codex-cover.webp",
-    "bytes": 53588,
-    "sha256": "e64c82448126ed097bab8e7a33b5fbfb0473e4462feabe47821379f6d80172a4"
+    "bytes": 65618,
+    "sha256": "c4631f03d65abc3e4db10b5c2983d37993d00ed36662d79f25a77c7924a7944c"
   },
   {
     "path": "exports/codex-icon-512.png",
@@ -56,13 +56,13 @@
   },
   {
     "path": "exports/codex-social.png",
-    "bytes": 361730,
-    "sha256": "437c4ac9e33c20fc04d44867aaa09df0adf0b858cf1fdfe5c827732ec5ced5ad"
+    "bytes": 187599,
+    "sha256": "716e23ce92406a441cba7b96bf8983a97c5e569b999c52bd2ab68a094c4ca8fa"
   },
   {
     "path": "exports/family-cover.webp",
-    "bytes": 60950,
-    "sha256": "8dcc6a91f85a2d0747adb2d8aa2e4953ec31fd7f83623d839b34ebd1446d434e"
+    "bytes": 113144,
+    "sha256": "9cbf0203610a1f0be1bdf1d11079dd1f14c02914db46c75601b3766644f6c7a4"
   },
   {
     "path": "exports/family-icon-512.png",
@@ -81,8 +81,8 @@
   },
   {
     "path": "exports/family-social.png",
-    "bytes": 376676,
-    "sha256": "271f675b6373710cd633b9f1199bcc884fe1c59fbd72315559ca0828a2a2d104"
+    "bytes": 152202,
+    "sha256": "f86d8277dc22d5c191238252ee5d262f41f9c933da854ae19fb636de546e89e6"
   },
   {
     "path": "exports/gravity-cover.svg",
@@ -91,8 +91,8 @@
   },
   {
     "path": "exports/gravity-cover.webp",
-    "bytes": 51660,
-    "sha256": "81de33ae0477377fd22f50eb65d95be05b6096870a35135001dccc144d35d4a9"
+    "bytes": 63362,
+    "sha256": "8b44164bbbac42e357e3cf8d2443ca8ac563c9150c8f418ea29be714ede3d245"
   },
   {
     "path": "exports/gravity-icon-512.png",
@@ -111,8 +111,8 @@
   },
   {
     "path": "exports/gravity-social.png",
-    "bytes": 349631,
-    "sha256": "d8af03bcdc68ea93b6a9c5725ffc184c15f8691e129db01c9474ca70afa4a8ad"
+    "bytes": 180885,
+    "sha256": "8832d66245b0eb41c452d59e1acf09c8a1b551936cd882cc5da7a10b284238f0"
   },
   {
     "path": "exports/grok-cover.svg",
@@ -121,8 +121,8 @@
   },
   {
     "path": "exports/grok-cover.webp",
-    "bytes": 49628,
-    "sha256": "945576d2e0ad3174a9c4b83e967d5698bd2f3705d10637e24badae168ea81c55"
+    "bytes": 60186,
+    "sha256": "6aeb07ed030a0266817cd92b9e8f7b3db7781c126526d0d5a91d35b61fff8434"
   },
   {
     "path": "exports/grok-icon-512.png",
@@ -141,8 +141,8 @@
   },
   {
     "path": "exports/grok-social.png",
-    "bytes": 353911,
-    "sha256": "bfb32f715e62508773aabdb7a3728b8cea91d13b3c694b058bb646e72c0d825c"
+    "bytes": 183304,
+    "sha256": "2757ab9991ceb81e9c016d5c65a44d4cf1ca914a8f6540d272f894fba37b797c"
   },
   {
     "path": "exports/hermes-cover.svg",
@@ -151,8 +151,8 @@
   },
   {
     "path": "exports/hermes-cover.webp",
-    "bytes": 52314,
-    "sha256": "914518887a88082528cfcc037ec98daf8679f7f07e69e1bd425c379ff2d143e6"
+    "bytes": 63534,
+    "sha256": "78cefba2faa25d190a02b0c356ac0a80ef6ab9f20b5f2b8a188e930b5efc4989"
   },
   {
     "path": "exports/hermes-icon-512.png",
@@ -171,8 +171,8 @@
   },
   {
     "path": "exports/hermes-social.png",
-    "bytes": 357477,
-    "sha256": "85d13991b96ef91c25179112678e7299c6d7903945f971f25b649b5fe6530e40"
+    "bytes": 184018,
+    "sha256": "98d0789df3af7bdc8b644e7bade6f78a390f88769c5b8d2a612cecad46370c74"
   },
   {
     "path": "exports/lit-palette.svg",
@@ -186,13 +186,13 @@
   },
   {
     "path": "exports/litfamily-cover-motion-still.webp",
-    "bytes": 60950,
-    "sha256": "8dcc6a91f85a2d0747adb2d8aa2e4953ec31fd7f83623d839b34ebd1446d434e"
+    "bytes": 113144,
+    "sha256": "9cbf0203610a1f0be1bdf1d11079dd1f14c02914db46c75601b3766644f6c7a4"
   },
   {
     "path": "exports/litfamily-cover-motion.webp",
-    "bytes": 869212,
-    "sha256": "96aab82b87ed188387c2451ce11a05494f09940543feb072efb3a38ba84f6f8a"
+    "bytes": 1661328,
+    "sha256": "941f117439b72e2454554921fc50517d360734c9634117cd036c5604ddd83567"
   },
   {
     "path": "exports/muse-cover.svg",
@@ -201,8 +201,8 @@
   },
   {
     "path": "exports/muse-cover.webp",
-    "bytes": 53450,
-    "sha256": "22139cdceb5bbcb70faed327c014d7a66e326f1668f86e4f33cdd6df403d7488"
+    "bytes": 64752,
+    "sha256": "853a128f5906cef2cd5c8d77f55dfd2da7323d07ce5db31f2051871b5f3b96d4"
   },
   {
     "path": "exports/muse-icon-512.png",
@@ -221,8 +221,8 @@
   },
   {
     "path": "exports/muse-social.png",
-    "bytes": 358474,
-    "sha256": "1daafc6d9ee1861e8aa08ed369de5a8036daeb326922d1b6d56152f06accf40a"
+    "bytes": 187543,
+    "sha256": "449217a7b29b99f9b81e3e780c53cfe67498a31d64d277151233b6de42258245"
   },
   {
     "path": "exports/opencode-cover.svg",
@@ -231,8 +231,8 @@
   },
   {
     "path": "exports/opencode-cover.webp",
-    "bytes": 53064,
-    "sha256": "9d7f730df4c9d75d71c8cf57be4b92ea3b0ad32dda1347603e519cb4b275e12c"
+    "bytes": 64818,
+    "sha256": "25ceb979392bc0ade45a2e77d67e5c5ef59a2cfd71f6eb7c5d8bcbf550e00f98"
   },
   {
     "path": "exports/opencode-icon-512.png",
@@ -251,8 +251,38 @@
   },
   {
     "path": "exports/opencode-social.png",
-    "bytes": 353769,
-    "sha256": "fc2ec29d8c170ba077848cd7844b23d4dbf8e43d3d284335ee5fbcc1ee2c2d9c"
+    "bytes": 183129,
+    "sha256": "9b986f2774ed155d93428c9b61f469ccc5133202a2d1609d4bf07eaea7b4e5d2"
+  },
+  {
+    "path": "exports/pi-cover.svg",
+    "bytes": 87582,
+    "sha256": "c5aba379d3a7ffc269f83da1e7debe2e821a02f9f15036f2f93a626ada1c6d25"
+  },
+  {
+    "path": "exports/pi-cover.webp",
+    "bytes": 102740,
+    "sha256": "324f1ff19f2e0ee37cfc2af6442eccc454a129b13de5cd783402118723089b8c"
+  },
+  {
+    "path": "exports/pi-icon-512.png",
+    "bytes": 10717,
+    "sha256": "0f4746ce4261276ae137928fdd24efd4c2f18118628b4f43b5560e2685129045"
+  },
+  {
+    "path": "exports/pi-icon-64.png",
+    "bytes": 1703,
+    "sha256": "0c0a41ded49c77d033fc7f3a1b9c04a26f41cb4c22fc7ac5dc8ad263af1cdf81"
+  },
+  {
+    "path": "exports/pi-icon.svg",
+    "bytes": 2159,
+    "sha256": "9d2223bd714c8522c58e3f55c5aae2889eb44ab1ff6b4ad3e6d54d2d42eed806"
+  },
+  {
+    "path": "exports/pi-social.png",
+    "bytes": 129647,
+    "sha256": "ca08df166ab47db1d7682e346c7b0d9fea9d707598897ac2d6ac5d1acb4d6987"
   },
   {
     "path": "readme/Lucide-LICENSE.txt",
@@ -267,7 +297,7 @@
   {
     "path": "readme/badge-family.svg",
     "bytes": 617,
-    "sha256": "3b6df65ec28784d5fedca444507f1fb99785d2d8407b92c4142324df9374feeb"
+    "sha256": "09be406a4732f8806c15eccba6bc1a905c365dee6a4df790e844b954714f2eea"
   },
   {
     "path": "readme/badge-license.svg",

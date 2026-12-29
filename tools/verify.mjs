@@ -117,9 +117,9 @@ export async function verify(base = root) {
   const json = async (name) => JSON.parse(await readFile(path.join(base, name), 'utf8'));
   const inventory = await json('docs/skill-inventory.json');
   assert.equal(inventory.schema, 'litfamily.skill-inventory/v1');
-  assert.equal(inventory.products.length, 7);
+  assert.equal(inventory.products.length, 8);
   const products = new Set(inventory.products.map((product) => product.id));
-  assert.deepEqual([...products].sort(), ['claude', 'codex', 'gravity', 'grok', 'hermes', 'muse', 'opencode']);
+  assert.deepEqual([...products].sort(), ['claude', 'codex', 'gravity', 'grok', 'hermes', 'muse', 'opencode', 'pi']);
   validateMarketplace(await json('.claude-plugin/marketplace.json'), inventory.products.find((product) => product.id === 'claude').sourceCommit);
   for (const product of inventory.products) {
     validateProductProvenance(product);

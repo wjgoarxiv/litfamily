@@ -8,15 +8,15 @@ import { documentReferences, localTarget, validateMarketplace, validateHashes, v
 
 test('the distributed hub closes links, source identity and asset hashes', async () => {
   const result = await verify();
-  assert.equal(result.inventory, 361);
-  assert.equal(result.nativeEntries, 313);
+  assert.equal(result.inventory, 392);
+  assert.equal(result.nativeEntries, 344);
   assert.equal(result.exports, 1);
   assert.equal(result.exportFiles, 74);
 });
 
-test('the catalog attributes all seven products to their own hosts', async () => {
+test('the catalog attributes all eight products to their own hosts', async () => {
   const inventory = JSON.parse(await readFile(new URL('../docs/skill-inventory.json', import.meta.url), 'utf8'));
-  assert.deepEqual(inventory.products.map(product => product.id).sort(), ['claude', 'codex', 'gravity', 'grok', 'hermes', 'muse', 'opencode']);
+  assert.deepEqual(inventory.products.map(product => product.id).sort(), ['claude', 'codex', 'gravity', 'grok', 'hermes', 'muse', 'opencode', 'pi']);
 });
 
 test('the standalone Grok export pins the LitGrok humanizer final public release commit', async () => {
@@ -30,7 +30,7 @@ test('the standalone Grok export pins the LitGrok humanizer final public release
   assert.equal(entry.files.length, 74);
 });
 
-test('the hub binds the 2026-12-28 public release commits', async () => {
+test('the hub binds the 2026-12-28 and 2026-12-29 public release commits', async () => {
   const release = {
   "claude": {
     "version": "1.1.20",
@@ -73,6 +73,12 @@ test('the hub binds the 2026-12-28 public release commits', async () => {
     "sourceCommit": "96facd1dd9a62f23284d53556254336ff5710c66",
     "repository": "https://github.com/wjgoarxiv/litgravity",
     "name": "LitGravity"
+  },
+  "pi": {
+    "version": "0.1.1",
+    "sourceCommit": "f8f246282be82f2dc870a75ced804e1c05e7c19d",
+    "repository": "https://github.com/wjgoarxiv/litpi",
+    "name": "LitPi"
   }
 };
   const inventory = JSON.parse(await readFile(new URL('../docs/skill-inventory.json', import.meta.url), 'utf8'));
@@ -103,7 +109,15 @@ test('the catalog lists the new skills at canonical vendor paths without the ret
     }
     assert.ok(!native.includes('lit-korean'), `${product} still lists lit-korean as a native entry`);
   }
+  // LitPi names its skills after itself, and one of them, litpi-extras, stands for all ten extensions.
+  const pi = inventory.entries.filter((entry) => entry.product === 'pi');
+  assert.equal(pi.length, 31);
+  assert.ok(pi.every((entry) => entry.id.startsWith('litpi-') && entry.path === `skills/${entry.id}/SKILL.md` && entry.role === 'native-entry' && entry.classification === 'host-dependent'), 'pi entry records');
+  for (const id of ['litpi-humanizer', 'litpi-extras', 'litpi-now', 'litpi-hijack', 'litpi-brainstorm', 'litpi-team', 'litpi-plan', 'litpi-start-work', 'litpi-review', 'litpi-handoff']) {
+    assert.ok(pi.some((entry) => entry.id === id), `pi lacks ${id}`);
+  }
   const skills = await readFile(new URL('../docs/skills.md', import.meta.url), 'utf8');
+  for (const entry of pi) assert.ok(skills.includes('| `' + entry.id + '` | Native product | [' + entry.path + '](' + entry.sourceUrl + ') |'), `skills.md does not list ${entry.id}`);
   for (const id of ['lit-adhd', 'lit-rewind', 'lit-hijack', 'lit-schematic']) assert.ok(skills.includes('`' + id + '`'), `skills.md does not name ${id}`);
   assert.match(skills, /Grok `lit-scientific-visualization` is now a pointer stub/u);
   for (const product of ['claude', 'hermes', 'codex', 'opencode', 'grok', 'muse', 'gravity']) {
@@ -115,17 +129,18 @@ test('the catalog lists the new skills at canonical vendor paths without the ret
   assert.ok(inventory.entries.every((entry) => !/(?:^|\/)skills\/lit-recap\/SKILL\.md$/u.test(entry.path)), 'lit-recap is folded into lit-adhd');
 });
 
-test('both hub READMEs lead with the sunset motion cover and their reference pages show the seven product covers', async () => {
+test('both hub READMEs lead with the sunset motion cover and their reference pages show the eight product covers', async () => {
   const expected = {
-  "litfamily-cover-motion": "96aab82b87ed188387c2451ce11a05494f09940543feb072efb3a38ba84f6f8a",
-  "litfamily-cover-motion-still": "8dcc6a91f85a2d0747adb2d8aa2e4953ec31fd7f83623d839b34ebd1446d434e",
-  "claude-cover": "4d2c685e8b85aa2af1331d8f8dcc0f81338d61b6bbf834a0cc6b20c41befbc22",
-  "hermes-cover": "914518887a88082528cfcc037ec98daf8679f7f07e69e1bd425c379ff2d143e6",
-  "codex-cover": "e64c82448126ed097bab8e7a33b5fbfb0473e4462feabe47821379f6d80172a4",
-  "opencode-cover": "9d7f730df4c9d75d71c8cf57be4b92ea3b0ad32dda1347603e519cb4b275e12c",
-  "grok-cover": "945576d2e0ad3174a9c4b83e967d5698bd2f3705d10637e24badae168ea81c55",
-  "muse-cover": "22139cdceb5bbcb70faed327c014d7a66e326f1668f86e4f33cdd6df403d7488",
-  "gravity-cover": "81de33ae0477377fd22f50eb65d95be05b6096870a35135001dccc144d35d4a9"
+  "litfamily-cover-motion": "941f117439b72e2454554921fc50517d360734c9634117cd036c5604ddd83567",
+  "litfamily-cover-motion-still": "9cbf0203610a1f0be1bdf1d11079dd1f14c02914db46c75601b3766644f6c7a4",
+  "claude-cover": "ee9ac76c186f436a4311ff31e8af574875e7982987376d8fb439baed12aec121",
+  "hermes-cover": "78cefba2faa25d190a02b0c356ac0a80ef6ab9f20b5f2b8a188e930b5efc4989",
+  "codex-cover": "c4631f03d65abc3e4db10b5c2983d37993d00ed36662d79f25a77c7924a7944c",
+  "opencode-cover": "25ceb979392bc0ade45a2e77d67e5c5ef59a2cfd71f6eb7c5d8bcbf550e00f98",
+  "grok-cover": "6aeb07ed030a0266817cd92b9e8f7b3db7781c126526d0d5a91d35b61fff8434",
+  "muse-cover": "853a128f5906cef2cd5c8d77f55dfd2da7323d07ce5db31f2051871b5f3b96d4",
+  "gravity-cover": "8b44164bbbac42e357e3cf8d2443ca8ac563c9150c8f418ea29be714ede3d245",
+  "pi-cover": "324f1ff19f2e0ee37cfc2af6442eccc454a129b13de5cd783402118723089b8c"
 };
   const manifest = JSON.parse(await readFile(new URL('../assets/brand/artifact-manifest.json', import.meta.url), 'utf8'));
   for (const [slug, hash] of Object.entries(expected)) {
@@ -145,7 +160,7 @@ test('both hub READMEs lead with the sunset motion cover and their reference pag
     assert.ok(header.includes('href="assets/brand/exports/litfamily-cover-motion-still.webp"'), `${name} links the still frame`);
     assert.doesNotMatch(header, /robot|로봇/u, `${name} cover text describes the sunset cover`);
     assert.doesNotMatch(text + reference, retired, `${name} and ${page} show no robot or Ignition film art`);
-    for (const slug of ['claude', 'hermes', 'codex', 'opencode', 'grok', 'muse', 'gravity']) {
+    for (const slug of ['claude', 'hermes', 'codex', 'opencode', 'grok', 'muse', 'gravity', 'pi']) {
       assert.ok(reference.includes(`../assets/brand/exports/${slug}-cover.webp`), `${page} shows the ${slug} cover`);
       assert.ok(text.includes(`https://github.com/wjgoarxiv/lit${slug}`), `${name} links lit${slug} canonical`);
     }
@@ -153,7 +168,7 @@ test('both hub READMEs lead with the sunset motion cover and their reference pag
 });
 
 test('the reference showcase shows every product drawing its own screen, then one labelled extension row', async () => {
-  const own = ['claude-inbox', 'codex-hud', 'hermes-goal-card', 'opencode-card-lanes', 'grok-status-line', 'muse-install'];
+  const own = ['claude-inbox', 'codex-hud', 'hermes-goal-card', 'opencode-card-lanes', 'grok-status-line', 'muse-install', 'pi-card'];
   const extension = ['pid-column', 'deck-newsroom', 'docx-report', 'ui-dashboard'];
   for (const [name, gravity, heading] of [['docs/reference.md', 'gravity-adhd', '\n## Made with the extension pack'], ['docs/reference_ko-KR.md', 'gravity-adhd-ko', '\n## 확장 묶음으로 만든 파일']]) {
     const text = await readFile(new URL(`../${name}`, import.meta.url), 'utf8');
@@ -228,24 +243,25 @@ test('new member installation and native registration remain host-specific', asy
   for (const name of ['README.md', 'README_ko-KR.md']) {
     const text = await readFile(new URL('../' + name, import.meta.url), 'utf8');
     const reference = await readFile(new URL('../docs/' + name.replace('README', 'reference'), import.meta.url), 'utf8');
-    for (const id of ['muse', 'gravity']) {
+    for (const id of ['muse', 'gravity', 'pi']) {
       assert(text.includes('npx @litfamily/lit' + id + ' install'));
       assert(reference.includes('https://www.npmjs.com/package/@litfamily/lit' + id));
     }
     assert(text.includes('Muse Code'));
     assert(text.includes('Antigravity CLI'));
+    assert(text.includes('oh-my-pi'));
     assert(reference.includes('lit start plans/<slug>.md'));
     assert(text.includes('Meta'));
   }
   const gallery = await readFile(new URL('../assets/brand/gallery.html', import.meta.url), 'utf8');
-  for (const id of ['muse', 'gravity']) {
+  for (const id of ['muse', 'gravity', 'pi']) {
     for (const suffix of ['-cover.svg', '-cover.webp', '-icon.svg', '-social.png']) assert(gallery.includes(id + suffix));
   }
 });
 
-test('the catalog pins the 2026-12-28 releases and the brand gallery installs the 2026-12-28 releases', async () => {
-  const catalogued = { claude: '1.1.20', hermes: '1.1.23', codex: '1.1.23', opencode: '1.1.24', grok: '1.1.21', muse: '1.1.22', gravity: '1.1.22' };
-  const current = { claude: '1.1.20', hermes: '1.1.23', codex: '1.1.23', opencode: '1.1.24', grok: '1.1.21', muse: '1.1.22', gravity: '1.1.22' };
+test('the catalog pins the 2026-12-28 and 2026-12-29 releases and the brand gallery installs the same ones', async () => {
+  const catalogued = { claude: '1.1.20', hermes: '1.1.23', codex: '1.1.23', opencode: '1.1.24', grok: '1.1.21', muse: '1.1.22', gravity: '1.1.22', pi: '0.1.1' };
+  const current = { claude: '1.1.20', hermes: '1.1.23', codex: '1.1.23', opencode: '1.1.24', grok: '1.1.21', muse: '1.1.22', gravity: '1.1.22', pi: '0.1.1' };
   const inventory = JSON.parse(await readFile(new URL('../docs/skill-inventory.json', import.meta.url), 'utf8'));
   assert.equal(inventory.state, 'released');
   for (const product of inventory.products) {
@@ -261,10 +277,21 @@ test('the catalog pins the 2026-12-28 releases and the brand gallery installs th
 test('both READMEs install every product without a version pin', async () => {
   for (const name of ['README.md', 'README_ko-KR.md']) {
     const text = await readFile(new URL('../' + name, import.meta.url), 'utf8');
-    for (const id of ['claude', 'hermes', 'codex', 'opencode', 'grok', 'muse', 'gravity']) {
+    for (const id of ['claude', 'hermes', 'codex', 'opencode', 'grok', 'muse', 'gravity', 'pi']) {
       assert(text.includes('@litfamily/lit' + id + ' '), name + ': ' + id + ' install line');
       assert(!new RegExp('@litfamily/lit' + id + '@\\d', 'u').test(text), name + ': ' + id + ' is pinned');
     }
     assert(!text.includes('@latest'));
+  }
+});
+
+test('no page still counts the family as seven', async () => {
+  const pages = ['README.md', 'README_ko-KR.md', 'docs/reference.md', 'docs/reference_ko-KR.md', 'docs/skills.md', 'docs/release-status.md', 'docs/marketplaces.md', 'assets/brand/README.md', 'assets/brand/gallery.html', 'TRADEMARK.md', 'PRIVACY.md', 'CONTRIBUTING.md'];
+  for (const name of pages) {
+    // The published report keeps its title, and "the other seven" counts the family without one product.
+    const text = (await readFile(new URL('../' + name, import.meta.url), 'utf8'))
+      .replaceAll('One workflow ported to seven coding-agent harnesses', '').replaceAll(/other seven (?:products|sources)/gu, '');
+    assert.doesNotMatch(text, /\bseven\b|일곱/iu, name);
+    assert.match(text, /LitPi|eight/u, name);
   }
 });

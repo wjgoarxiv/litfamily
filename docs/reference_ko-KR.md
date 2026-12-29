@@ -30,6 +30,7 @@
 | LitGrok | 18 이상 | 프로젝트의 Git 루트에서 Grok Build를 열고 `/hooks-trust`에서 훅을 신뢰하도록 설정합니다. 파일은 프로젝트의 `.grok/` 폴더에 들어가고, `--user`를 쓰면 모든 프로젝트에 설치됩니다 |
 | LitMuse | 20 이상 | 설치할 때 승인하지 않았다면 훅과 에이전트를 승인하고 `doctor`로 확인합니다 |
 | LitGravity | 20 이상 | `doctor`로 확인한 뒤 프로젝트에서 `lit`으로 요청합니다 |
+| LitPi | 22.19 이상. git과 bash도 필요합니다 | pi나 oh-my-pi를 종료했다가 다시 시작하고, `lit doctor`로 확인한 뒤 `lit`으로 요청합니다 |
 
 아래 명령은 모든 제품에서 똑같이 쓸 수 있습니다. 제품 이름만 바꾸세요.
 
@@ -52,7 +53,7 @@ LitClaude는 두 경로 가운데 하나만 골라 계속 쓰세요. 그래야 �
 
 ## 제품별 입력 방법
 
-`lit`을 요청 맨 앞에 붙이면 일곱 제품에서 모두 통합니다. LitGrok을 뺀 나머지는 맨 끝에 붙여도 됩니다.
+`lit`을 요청 맨 앞에 붙이면 여덟 제품에서 모두 통합니다. LitGrok과 LitPi를 뺀 나머지는 맨 끝에 붙여도 됩니다.
 
 | 제품 | 작업 시작 | 계획하고 실행하기 | 오늘은 여기까지 | 돌아와서 이어 가기 |
 | --- | --- | --- | --- | --- |
@@ -63,6 +64,7 @@ LitClaude는 두 경로 가운데 하나만 골라 계속 쓰세요. 그래야 �
 | LitGrok | `lit <할 일>` 또는 `/litwork <할 일>` | `lit plan <할 일>` 다음 `yes` | `handoff` 또는 `/lit-handoff` | `lit now`, `lit now detail` |
 | LitMuse | `lit <할 일>` | `lit plan <할 일>` 다음 `yes` | `lit handoff` | `lit now`, `lit now detail` |
 | LitGravity | `lit <할 일>` | `lit plan <할 일>` 다음 `yes` 또는 `lit start plans/<slug>.md` | `lit handoff` | `lit now`, `lit now detail` |
+| LitPi | `lit <할 일>` | `lit plan <할 일>` 다음 `yes` 또는 `lit start work` | `lit handoff` | `lit now`, `lit now detail` |
 
 다음 세션에서는 저장한 인수인계 기록의 경로를 알려 주고, 읽은 뒤 이어서 해 달라고 부탁하세요. 파일 위치는 제품마다 다릅니다. 세션을 닫으면 작업도 멈추고, 새 세션이 앞일을 저절로 아는 것도 아닙니다. 그 사이를 잇는 것이 이 파일입니다.
 
@@ -92,7 +94,7 @@ LitClaude에서는 단계마다 아래처럼 입력합니다. 다른 제품의 �
 | 5. 검토 | `/litclaude:review-work` | 다섯 갈래로 검토하고 발견한 문제부터 알려 줍니다 |
 | 6. 넘겨주기 | `handoff` | 결정과 다음 할 일을 파일로 남깁니다 |
 
-출처가 필요한 질문에는 `litresearch`를 쓰세요. 일곱 제품에 모두 들어 있습니다.
+출처가 필요한 질문에는 `litresearch`를 쓰세요. 여덟 제품에서 모두 쓸 수 있습니다.
 
 ## 처음 맡겨 볼 작업
 
@@ -107,16 +109,17 @@ lit 외부 의존성 없이 HTML 파일 하나로 할 일 목록을 만들어줘
 
 ## 긴 작업
 
-계획을 승인하고 점심을 먹으러 갔는데, 작업이 두 번째 줄에서 푸시를 물어보려고 멈춰 있으면 곤란합니다. 일곱 제품 모두 승인한 계획을 아무것도 묻지 않고 끝까지 진행합니다. 첫 단계에 들어가기 전에 프로젝트 파일의 사본을 저장하고, 내 컴퓨터 안에서 끝나는 단계는 에이전트가 직접 처리합니다. 푸시, 배포, 태그, 버전 올리기처럼 되돌릴 수 없거나 컴퓨터 밖으로 나가는 일은 하지 않습니다. 끝나면 보고서 하나에 끝낸 줄, 막힌 줄과 그 이유, 건너뛴 단계, 파일을 되돌리는 방법을 적습니다.
+계획을 승인하고 점심을 먹으러 갔는데, 작업이 두 번째 줄에서 푸시를 물어보려고 멈춰 있으면 곤란합니다. 여덟 제품 모두 승인한 계획을 아무것도 묻지 않고 끝까지 진행합니다. 첫 단계에 들어가기 전에 프로젝트 파일의 사본을 저장하고, 내 컴퓨터 안에서 끝나는 단계는 에이전트가 직접 처리합니다. 푸시, 배포, 태그, 버전 올리기처럼 되돌릴 수 없거나 컴퓨터 밖으로 나가는 일은 하지 않습니다. 끝나면 보고서 하나에 끝낸 줄, 막힌 줄과 그 이유, 건너뛴 단계, 파일을 되돌리는 방법을 적습니다.
 
 비밀 정보가 든 파일과 아주 큰 파일은 사본에서 빠집니다. 500MB 또는 파일 5만 개를 넘는 프로젝트에서는 가장 큰 폴더들도 빠집니다. 그 안에서 바뀐 것은 되돌릴 수 없으므로, 시작할 때와 보고서에서 그 폴더의 이름을 알려 줍니다. Git이 없는 프로젝트에서는 사본을 만들 수 없어서, 물어보며 하는 실행으로 바뀝니다.
 
 직접 정하고 싶다면 제품의 `config autonomy ask`로 물어보는 실행을 켜세요(LitOpenCode는 `litopencode autonomy ask`, LitHermes는 `hermes lithermes config autonomy ask`). 그러면 그런 단계를 목록에 모아 둡니다. `lit approve`는 컴퓨터 안의 단계를, `lit approve x`는 밖으로 나가는 단계를 실행하고, `lit deny`는 모두 버립니다. 다른 답은 각 제품 페이지에 있습니다.
 
-두 호스트는 조금 다릅니다.
+세 곳은 조금 다릅니다.
 
 - **Antigravity CLI**는 훅이 셸 명령을 막을 방법을 주지 않습니다. LitGravity는 하지 말아야 할 단계를 모델에게 알려 줄 뿐, 강제하지는 못합니다.
 - **Hermes Agent**는 코드를 고친 뒤에만 턴을 이어 갈 수 있습니다. 턴이 끝났는데 작업이 남아 있으면 다음 메시지를 보낼 때 이어집니다.
+- **LitPi**는 언제나 대기 목록을 두고 일하므로 `config autonomy` 설정이 없습니다. 푸시, 배포, 태그, 새 버전 번호, 계획에 적지 않은 커밋은 목록에 올려 두고 나머지 줄을 계속 진행합니다. `lit approve x`를 치면 기다리던 것을 실행하고, `lit deny`를 치면 버립니다. Git이 없는 프로젝트도 복사해 두며 [복사하지 않는 파일의 기준](https://github.com/wjgoarxiv/litpi/blob/main/docs/reference_ko-KR.md#결과가-마음에-들지-않을-때)은 따로 있습니다. 파일은 `lit undo`로 되돌립니다.
 
 보호 장치는 명령을 글로 읽고 판단하므로 샌드박스처럼 완전히 막아 주지는 못합니다.
 
@@ -134,13 +137,13 @@ lit 외부 의존성 없이 HTML 파일 하나로 할 일 목록을 만들어줘
 
 ### 제품마다 직접 그리는 화면
 
-호스트마다 제품이 그릴 수 있는 자리가 다릅니다. 프롬프트 아래에 카드를 두는 제품도 있고, 상태 표시줄이나 별도 창을 쓰는 제품도 있습니다. 호스트가 훅 문구를 화면에 띄우지 않으면 제품이 목록을 모델에게 넘기고, 모델이 그 목록을 다시 알려 줍니다.
+호스트마다 제품이 그릴 수 있는 자리가 다릅니다. 프롬프트 위나 아래에 카드를 두는 제품도 있고, 상태 표시줄이나 별도 창을 쓰는 제품도 있습니다. 호스트가 훅 문구를 화면에 띄우지 않으면 제품이 목록을 모델에게 넘기고, 모델이 그 목록을 다시 알려 줍니다.
 
 <table>
 <tr><td width="50%" valign="top"><img src="../assets/showcase/claude-inbox.webp" width="400" alt="Claude Code의 작업 끝 목록. start-work가 사용자 답을 기다리고, 대기 중인 4번 행(0.3.1로 올리고 태그 달고 배포), 보류된 단계 네 개 npm version patch, git tag v0.3.1, npm publish --access public, git push origin main --tags, 그리고 답 lit approve x, lit deny, lit skip-row, lit pause가 보인다." /><br /><b>LitClaude</b> · 물어보는 실행의 목록<br /><sub><code>config autonomy ask</code>를 켜면 버전 올리기, 태그, 배포, 푸시를 보류해 두었다가 정리할 답과 함께 목록 하나로 건넵니다. 묻지 않는 실행은 <a href="../README_ko-KR.md#이런-화면을-봅니다">README에 있는 보고서</a>로 끝납니다.</sub></td><td width="50%" valign="top"><img src="../assets/showcase/codex-hud.webp" width="400" alt="litcodex hud라는 제목의 터미널 창에 뜬 LitCodex 카드. interview와 plan에 체크, work 2/5 진행 중, 다음 작업 Handle escaped quotes inside a quoted field, 도우미 레인 두 개 실행 중, Bash 단계, context 23%, 5h 31%, 1w 58%, main 브랜치, 픽셀 석양이 있다." /><br /><b>LitCodex</b> · 별도 창의 카드<br /><sub><code>litcodex hud</code>가 계획 단계, 다음 작업, 도우미 레인 두 개, 컨텍스트와 사용량 게이지를 그립니다.</sub></td></tr>
 <tr><td width="50%" valign="top"><img src="../assets/showcase/hermes-goal-card.webp" width="400" alt="/lit-loop 뒤의 LitHermes 목표 카드. PLAN, RUNS, REVIEW에 체크, GATE 진행 중, proof 2/3과 아직 pending인 다음 기준 C003, 목표 Keep commas inside quoted CSV fields, 체크된 실행 R001, gate CLOSED가 보인다." /><br /><b>LitHermes</b> · 목표와 관문<br /><sub>기준마다 서명된 테스트 실행이 붙어야 완료가 됩니다. 여기서는 셋 중 둘만 증명되어 관문이 아직 닫혀 있습니다.</sub></td><td width="50%" valign="top"><img src="../assets/showcase/opencode-card-lanes.webp" width="400" alt="작업 중인 LitOpenCode LIT 카드. work 단계의 단계 표시, 세 작업 중 첫 번째와 다음 작업 이름, 레인 세 개(둘은 실행 중, 하나는 완료), context 23%, 5h 31%, 1w 58% 사용량, 석양이 있다." /><br /><b>LitOpenCode</b> · 프롬프트 아래 카드<br /><sub>단계 표시, 지금 작업과 다음 작업, 레인 세 개와 각 상태, 컨텍스트와 사용량 게이지를 보여 줍니다.</sub></td></tr>
 <tr><td width="50%" valign="top"><img src="../assets/showcase/grok-status-line.webp" width="400" alt="Grok Build 세션의 LitGrok 상태 카드. 위 테두리에 LIT 표시와 litwork, plan에 체크하고 work 3/7이 켜진 단계 지도, 다음 작업 이름, litwork 스킬과 통과한 테스트, 에이전트 두 개, 아래 테두리의 컨텍스트·모델·브랜치, 별과 함께 반쯤 잠긴 해가 있다." /><br /><b>LitGrok</b> · 상태 표시줄<br /><sub>프롬프트 아래 테두리 카드에 작업 게이지와 다음 작업, 통과한 테스트, 에이전트 두 개, 지금 도는 도구가 나옵니다.</sub></td><td width="50%" valign="top"><img src="../assets/showcase/muse-install.webp" width="400" alt="LitMuse 설치 질문. LIT 1/2 표시 아래 Approvals [y/N]. Muse는 승인한 플러그인 훅과 에이전트만 실행하며, Yes는 21개(훅 10개, 에이전트 11개)를 지금 승인하고 No는 나중에 쓸 명령을 출력한다. Yes와 No 버튼이 있고 No가 기본값이다." /><br /><b>LitMuse</b> · 설치하고 한 번 승인<br /><sub>Muse는 승인한 플러그인 훅과 에이전트만 실행하므로, 설치 프로그램이 한 번만 묻고 기본값은 No입니다.</sub></td></tr>
-<tr><td width="50%" valign="top"><img src="../assets/showcase/gravity-adhd-ko.webp" width="400" alt="agy 창에서 lit adhd를 한국어로 실행한 화면. 처음 봄, 지금 할 일, 입력, 이유, 읽음 2/2 세션 줄이 보인다." /><br /><b>LitGravity</b> · 쉬었다 돌아왔을 때<br /><code>lit adhd</code><br /><sub>지금 할 일 하나와 무엇을 입력할지, 그 이유를 알려 줍니다. 쓰는 언어로 답합니다.</sub></td><td width="50%" valign="top"></td></tr>
+<tr><td width="50%" valign="top"><img src="../assets/showcase/gravity-adhd-ko.webp" width="400" alt="agy 창에서 lit adhd를 한국어로 실행한 화면. 처음 봄, 지금 할 일, 입력, 이유, 읽음 2/2 세션 줄이 보인다." /><br /><b>LitGravity</b> · 쉬었다 돌아왔을 때<br /><code>lit adhd</code><br /><sub>지금 할 일 하나와 무엇을 입력할지, 그 이유를 알려 줍니다. 쓰는 언어로 답합니다.</sub></td><td width="50%" valign="top"><img src="../assets/showcase/pi-card.webp" width="400" alt="같은 계획의 LitPi 카드 세 장. WORK는 작업 1/3, 다음은 2번 줄이고 에이전트가 생각하는 중이다. YOUR TURN은 한 단계가 lit approve x나 lit deny를 기다린다. DONE은 세 줄이 모두 끝났고 lit review로 검토할 수 있다." /><br /><b>LitPi</b> · 입력 칸 위의 카드<br /><sub>같은 계획이 일하는 중일 때, 답을 기다릴 때, 끝났을 때입니다. 기다리는 것이 있으면 테두리가 호박색으로 바뀝니다.</sub></td></tr>
 </table>
 
 ### 시작하는 순간
@@ -151,7 +154,7 @@ Codex CLI 세션에서 LitCodex가 동작하는 모습입니다. `lit`으로 시
 
 ### 흐름 놓치지 않기
 
-워크플로 두 개와 도우미 세 개가 함께 돌면 LIT 카드가 그 흐름을 줄로 그립니다. 정신없던 하루 끝에 새 세션에서 `lit now`를 치면 최근 세션을 읽고 지금 할 일 하나와 무엇을 입력할지, 그 이유를 알려 줍니다. `lit now detail`은 최근 세션 전체를 보여 주고, `go`를 치면 다음 단계를 이어서 시작합니다. 이미 일하던 세션에서는 `lit now`가 그 일이 어디까지 왔는지 알려 줍니다. `lit adhd`도 같은 명령입니다.
+워크플로 두 개와 도우미 세 개가 함께 돌면 LIT 카드가 그 흐름을 줄로 그립니다. 정신없던 하루 끝에 새 세션에서 `lit now`를 치면 최근 세션을 읽고 지금 할 일 하나와 무엇을 입력할지, 그 이유를 알려 줍니다. `lit now detail`은 최근 세션 전체를 보여 주고, `go`를 치면 다음 단계를 이어서 시작합니다. 이미 일하던 세션에서는 `lit now`가 그 일이 어디까지 왔는지 알려 줍니다. `lit adhd`도 같은 명령입니다. LitPi는 지금 연 폴더만 봅니다. 거기 있는 열린 계획과 기다리는 단계, 인수인계 기록을 읽습니다.
 
 <table>
 <tr><td colspan="2" valign="top"><img src="../assets/showcase/card-threads.webp" width="820" alt="스레드 줄이 보이는 LIT 카드. 실행 중인 lit-loop, 그 아래 GREEN 2/5에서 막힘으로 표시된 start-work, 실행 중인 세 레인 executor 3/6, librarian-researcher 1/4, lit-verifier 1/3으로 갈라지는 줄이 있다. 아래에 start-work와 lit-loop 스킬, 컨텍스트 23%, 5h 31%, 1w 58%, main 브랜치가 있고 오른쪽에 픽셀 노을이 있다." /><br /><b>LIT card</b> · 스레드 줄<br /><sub>LitClaude 화면입니다. lit-loop 아래에 start-work가 있고 레인 세 개가 나란히 움직입니다.</sub></td></tr>
@@ -170,7 +173,7 @@ Codex CLI 세션에서 LitCodex가 동작하는 모습입니다. `lit`으로 시
 
 아래 그림은 파일이고, 제품이 직접 만들지는 않습니다. 따로 떨어진 저장소 [wjgoarxiv-skills](https://github.com/wjgoarxiv/wjgoarxiv-skills)에 있는 LitFamily 확장이 만듭니다. 2026-11-10에 제품을 가볍게 두려고 스킬을 그쪽으로 옮겼고, 쓰는 것만 더하면 됩니다.
 
-제품마다 원래 스킬 이름으로 짧은 안내를 남겨 두었습니다. 발표자료를 부탁하면 에이전트가 확장이 무엇을 더하는지 말하고 설치할지 y/N으로 한 번 묻습니다. 좋다고 답하면 확장을 설치하고 발표자료를 만들며, 아니라고 하면 아무것도 설치하지 않습니다. 터미널에서는 `<제품> extensions install <이름>`이 계획을 보여 주고 같은 질문을 합니다. Claude Code에서는 확장 묶음이 플러그인이고, 다른 에이전트에는 그 에이전트에 맞춘 사본이 들어갑니다. 확장은 LitFamily 제품 없이도 돌아갑니다. [직접 설치하는 방법](https://github.com/wjgoarxiv/wjgoarxiv-skills/blob/main/README_ko-KR.md#빠른-시작)도 있습니다.
+제품마다 원래 스킬 이름으로 짧은 안내를 남겨 두었습니다. LitPi는 안내 하나로 모두 맡습니다. 발표자료를 부탁하면 에이전트가 확장이 무엇을 더하는지 말하고 설치할지 y/N으로 한 번 묻습니다. 좋다고 답하면 확장을 설치하고 발표자료를 만들며, 아니라고 하면 아무것도 설치하지 않습니다. 터미널에서는 `<제품> extensions install <이름>`이 계획을 보여 주고 같은 질문을 합니다. Claude Code에서는 확장 묶음이 플러그인이고, 다른 에이전트에는 그 에이전트에 맞춘 사본이 들어갑니다. 확장은 LitFamily 제품 없이도 돌아갑니다. [직접 설치하는 방법](https://github.com/wjgoarxiv/wjgoarxiv-skills/blob/main/README_ko-KR.md#빠른-시작)도 있습니다.
 
 | 확장 묶음 | 만드는 것 | 스킬 |
 | --- | --- | --- |
@@ -199,6 +202,7 @@ flowchart TB
     User --> G["Grok Build + LitGrok"]
     User --> M["Muse Code + LitMuse"]
     User --> A["Antigravity CLI (agy) + LitGravity"]
+    User --> P["pi 또는 oh-my-pi + LitPi"]
     C --> CP["해당 프로젝트: 계획 · 작업 · 확인 · 인계"]
     H --> HP["해당 프로젝트: 계획 · 작업 · 확인 · 인계"]
     X --> XP["해당 프로젝트: 계획 · 작업 · 확인 · 인계"]
@@ -206,15 +210,16 @@ flowchart TB
     G --> GP["해당 프로젝트: 계획 · 작업 · 확인 · 인계"]
     M --> MP["해당 프로젝트: 계획 · 작업 · 확인 · 인계"]
     A --> AP["해당 프로젝트: 계획 · 작업 · 확인 · 인계"]
+    P --> PP["해당 프로젝트: 계획 · 작업 · 확인 · 인계"]
 ```
 
-일곱 제품 가운데 쓰는 도구에 맞는 하나를 고르세요. 공통 실행 환경이나 제품 사이의 의존성은 없습니다. 그림은 작업 흐름을 요약한 것이며, 실제 명령·권한·기록 형식은 각 호스트의 방식을 따릅니다.
+여덟 제품 가운데 쓰는 도구에 맞는 하나를 고르세요. 공통 실행 환경이나 제품 사이의 의존성은 없습니다. 그림은 작업 흐름을 요약한 것이며, 실제 명령·권한·기록 형식은 각 호스트의 방식을 따릅니다.
 
 ## 스킬과 마켓플레이스
 
 스킬 이름보다 하려는 작업을 먼저 고르세요. [스킬 목록](skills.md)에는 모든 기본 스킬과 보조 문서가 필요한 호스트와 함께 정리되어 있습니다.
 
-제품마다 작업 자체를 돌리는 작은 핵심만 들어 있습니다. `lit` 활성화, `lit-loop`, `lit-plan`, `start-work`, `review-work`, `litgoal`, `lit-handoff`, 영어와 한국어 문장을 다듬는 `lit-humanizer` 같은 것들입니다. `lit-adhd`(또는 `lit-rewind`)와 `lit-hijack`도 이 핵심에 들어갑니다. 파일을 만드는 스킬은 [확장 묶음](#확장-묶음으로-만든-파일)에 있습니다.
+제품마다 작업 자체를 돌리는 작은 핵심만 들어 있습니다. `lit` 활성화, `lit-loop`, `lit-plan`, `start-work`, `review-work`, `litgoal`, `lit-handoff`, 영어와 한국어 문장을 다듬는 `lit-humanizer` 같은 것들입니다. `lit-adhd`(또는 `lit-rewind`)와 `lit-hijack`도 이 핵심에 들어갑니다. LitPi에서는 `litpi-plan`, `litpi-review`처럼 이름이 `litpi-`로 시작합니다. 파일을 만드는 스킬은 [확장 묶음](#확장-묶음으로-만든-파일)에 있습니다.
 
 이름이 같은 스킬이라도 다른 호스트에서 그대로 쓸 수 있는 것은 아니므로, 쓰는 에이전트에 맞는 제품을 설치하세요. 루트 `skills/`에는 독립 배포를 검토한 스킬을 제공하며, 현재 Grok Build용 `lit-humanizer` 전체 폴더의 파일 해시와 참조 경로를 확인했습니다. 다른 호스트용 변형은 목록의 제품명, 원본 경로와 커밋으로 추적할 수 있습니다.
 
@@ -228,12 +233,12 @@ flowchart TB
 <tr><td width="50%" valign="top"><a href="https://github.com/wjgoarxiv/litclaude"><img src="../assets/brand/exports/claude-cover.webp" width="400" alt="LitClaude 표지: 석양 모양의 LIT 상태 카드에 작업 3/7의 start-work, 레인 하나는 돌고 둘은 대기, 지는 해 위의 LITFAMILY 글자, 맨 아래 제품 이름 줄에서 켜진 CLAUDE." /></a><br /><strong>LitClaude</strong> · Claude Code<br /><sub>작업 3/7의 start-work, 레인 하나는 돌고 둘은 대기</sub></td><td width="50%" valign="top"><a href="https://github.com/wjgoarxiv/litcodex"><img src="../assets/brand/exports/codex-cover.webp" width="400" alt="LitCodex 표지: 석양 모양의 LIT 상태 카드에 litcodex hud 안에서 work 2/5의 start-work와 레인 세 개, 지는 해 위의 LITFAMILY 글자, 맨 아래 제품 이름 줄에서 켜진 CODEX." /></a><br /><strong>LitCodex</strong> · Codex CLI<br /><sub><code>litcodex hud</code> 안에서 work 2/5의 start-work와 레인 세 개</sub></td></tr>
 <tr><td width="50%" valign="top"><a href="https://github.com/wjgoarxiv/lithermes"><img src="../assets/brand/exports/hermes-cover.webp" width="400" alt="LitHermes 표지: 석양 모양의 LIT 상태 카드에 proof 2/3에서 관문이 닫힌 lit-loop 목표, 지는 해 위의 LITFAMILY 글자, 맨 아래 제품 이름 줄에서 켜진 HERMES." /></a><br /><strong>LitHermes</strong> · Hermes Agent<br /><sub>proof 2/3에서 관문이 닫힌 lit-loop 목표</sub></td><td width="50%" valign="top"><a href="https://github.com/wjgoarxiv/litopencode"><img src="../assets/brand/exports/opencode-cover.webp" width="400" alt="LitOpenCode 표지: 석양 모양의 LIT 상태 카드에 기준 다섯 개를 늘어놓은 criterion 2/5의 lit-loop, 지는 해 위의 LITFAMILY 글자, 맨 아래 제품 이름 줄에서 켜진 OPENCODE." /></a><br /><strong>LitOpenCode</strong> · OpenCode<br /><sub>기준 다섯 개를 늘어놓은 criterion 2/5의 lit-loop</sub></td></tr>
 <tr><td width="50%" valign="top"><a href="https://github.com/wjgoarxiv/litgrok"><img src="../assets/brand/exports/grok-cover.webp" width="400" alt="LitGrok 표지: 석양 모양의 LIT 상태 카드에 에이전트 두 개와 통과한 테스트 12개가 보이는 work 3/7의 litwork, 지는 해 위의 LITFAMILY 글자, 맨 아래 제품 이름 줄에서 켜진 GROK." /></a><br /><strong>LitGrok</strong> · Grok Build<br /><sub>에이전트 두 개와 통과한 테스트 12개가 보이는 work 3/7의 litwork</sub></td><td width="50%" valign="top"><a href="https://github.com/wjgoarxiv/litmuse"><img src="../assets/brand/exports/muse-cover.webp" width="400" alt="LitMuse 표지: 석양 모양의 LIT 상태 카드에 litmuse status --card 안에서 작업 1/3의 start-work와 레인 두 개, 지는 해 위의 LITFAMILY 글자, 맨 아래 제품 이름 줄에서 켜진 MUSE." /></a><br /><strong>LitMuse</strong> · Muse Code<br /><sub><code>litmuse status --card</code> 안에서 작업 1/3의 start-work와 레인 두 개</sub></td></tr>
-<tr><td width="50%" valign="top"><a href="https://github.com/wjgoarxiv/litgravity"><img src="../assets/brand/exports/gravity-cover.webp" width="400" alt="LitGravity 표지: 석양 모양의 LIT 상태 카드에 마지막에 쓴 도구가 보이는 plan 1/3의 start-work, 지는 해 위의 LITFAMILY 글자, 맨 아래 제품 이름 줄에서 켜진 GRAVITY." /></a><br /><strong>LitGravity</strong> · Antigravity CLI<br /><sub>마지막에 쓴 도구가 보이는 plan 1/3의 start-work</sub></td><td width="50%" valign="top"></td></tr>
+<tr><td width="50%" valign="top"><a href="https://github.com/wjgoarxiv/litgravity"><img src="../assets/brand/exports/gravity-cover.webp" width="400" alt="LitGravity 표지: 석양 모양의 LIT 상태 카드에 마지막에 쓴 도구가 보이는 plan 1/3의 start-work, 지는 해 위의 LITFAMILY 글자, 맨 아래 제품 이름 줄에서 켜진 GRAVITY." /></a><br /><strong>LitGravity</strong> · Antigravity CLI<br /><sub>마지막에 쓴 도구가 보이는 plan 1/3의 start-work</sub></td><td width="50%" valign="top"><a href="https://github.com/wjgoarxiv/litpi"><img src="../assets/brand/exports/pi-cover.webp" width="400" alt="LitPi 표지: 석양 모양의 LIT 상태 카드에 2/3까지 온 계획과 답을 기다리는 git push, 지는 해 위의 LITFAMILY 글자, 맨 아래 제품 이름 줄에서 켜진 PI." /></a><br /><strong>LitPi</strong> · pi와 oh-my-pi<br /><sub>2/3까지 온 계획과 답을 기다리는 git push</sub></td></tr>
 </table>
 
 ## 공식 패키지
 
-아래 일곱 개가 LitFamily의 공식 빌드입니다. 모두 각자의 공개 저장소에서 `@litfamily` 범위로 npm에 배포되며, npm 출처 증명(provenance)이 패키지와 그것을 빌드한 GitHub Actions 실행을 이어 줍니다.
+아래 여덟 개가 LitFamily의 공식 빌드입니다. 모두 각자의 공개 저장소에서 `@litfamily` 범위로 npm에 배포되며, npm 출처 증명(provenance)이 패키지와 그것을 빌드한 GitHub Actions 실행을 이어 줍니다.
 
 | 제품 | 호스트 | npm | 소스 |
 | --- | --- | --- | --- |
@@ -244,6 +249,7 @@ flowchart TB
 | LitGrok | Grok Build | [`@litfamily/litgrok`](https://www.npmjs.com/package/@litfamily/litgrok) | [wjgoarxiv/litgrok](https://github.com/wjgoarxiv/litgrok) |
 | LitMuse | Muse Code | [`@litfamily/litmuse`](https://www.npmjs.com/package/@litfamily/litmuse) | [wjgoarxiv/litmuse](https://github.com/wjgoarxiv/litmuse) |
 | LitGravity | Antigravity CLI | [`@litfamily/litgravity`](https://www.npmjs.com/package/@litfamily/litgravity) | [wjgoarxiv/litgravity](https://github.com/wjgoarxiv/litgravity) |
+| LitPi | pi, oh-my-pi | [`@litfamily/litpi`](https://www.npmjs.com/package/@litfamily/litpi) | [wjgoarxiv/litpi](https://github.com/wjgoarxiv/litpi) |
 
 받은 패키지가 공식 빌드인지 확인하려면 npm에 출처 증명을 물어보세요. 공식 패키지는 SLSA 출처 증명 유형을 보여 줍니다.
 
@@ -264,6 +270,6 @@ npm view @litfamily/litclaude dist.attestations.provenance.predicateType
 
 ## 명예의 벽
 
-LitFamily는 사람들이 서로 알려 주면서 자랍니다. 프롬프트에 `lit invite @<깃허브-아이디>`를 입력하면 누가 알려 줬는지 기록되고, 내 컴퓨터의 카드에 특별한 꾸밈이 열립니다. LitGrok에서는 터미널에서 `litgrok invite @<깃허브-아이디>`를 실행하세요. 어디로도 아무것도 보내지 않습니다. 여기에 이름을 올리고 싶다면 이 저장소 Discussions에 고정된 "누가 초대했나요?" 글에 `invited by @<깃허브-아이디>`라고 남겨 주세요. 초대한 사람은 직접 확인해서 올립니다.
+LitFamily는 사람들이 서로 알려 주면서 자랍니다. 프롬프트에 `lit invite @<깃허브-아이디>`를 입력하면 누가 알려 줬는지 기록되고, 내 컴퓨터의 카드에 특별한 꾸밈이 열립니다. LitGrok에서는 터미널에서 `litgrok invite @<깃허브-아이디>`를 실행하세요. LitPi에는 이 명령이 없습니다. 어디로도 아무것도 보내지 않습니다. 여기에 이름을 올리고 싶다면 이 저장소 Discussions에 고정된 "누가 초대했나요?" 글에 `invited by @<깃허브-아이디>`라고 남겨 주세요. 초대한 사람은 직접 확인해서 올립니다.
 
 아직 등록된 사람은 없습니다.

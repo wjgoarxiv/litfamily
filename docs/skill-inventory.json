@@ -1,7 +1,7 @@
 {
   "schema": "litfamily.skill-inventory/v1",
   "state": "released",
-  "scope": "Every tracked SKILL.md at the 2026-12-28 public release sourceCommit named by its product, including native entries, nested modes, vendor references and test fixtures. Each sourceCommit is the public main commit its npm release was packed from. Direct exports retain their complete file closure and documented adaptations. Native entries classified `extension-pointer` are the same-name stubs each product keeps for a skill that moved to the wjgoarxiv-skills extension repository; their `extension` field names the family that now ships the full skill.",
+  "scope": "Every tracked SKILL.md at the public release sourceCommit named by its product (2026-12-29 for LitPi, 2026-12-28 for the others), including native entries, nested modes, vendor references and test fixtures. Each sourceCommit is the public main commit its npm release was packed from. Direct exports retain their complete file closure and documented adaptations. Native entries classified `extension-pointer` are the same-name stubs each product except LitPi keeps for a skill that moved to the wjgoarxiv-skills extension repository; their `extension` field names the family that now ships the full skill.",
   "products": [
     {
       "id": "claude",
@@ -86,6 +86,18 @@
       "licenseBytes": 1111,
       "sourceHistory": "curated-public",
       "sourceUrl": "https://github.com/wjgoarxiv/litgravity/tree/96facd1dd9a62f23284d53556254336ff5710c66"
+    },
+    {
+      "id": "pi",
+      "host": "pi, oh-my-pi",
+      "version": "0.1.1",
+      "repository": "https://github.com/wjgoarxiv/litpi",
+      "sourceCommit": "f8f246282be82f2dc870a75ced804e1c05e7c19d",
+      "licensePath": "licenses/pi-MIT.txt",
+      "licenseSha256": "cdfe3d21d1194b7c2fc0a2ec5d11ece5d7a652c6d6676e4ec73d8520a1df9dc8",
+      "licenseBytes": 1075,
+      "sourceHistory": "curated-public",
+      "sourceUrl": "https://github.com/wjgoarxiv/litpi/tree/f8f246282be82f2dc870a75ced804e1c05e7c19d"
     }
   ],
   "entries": [
@@ -11230,6 +11242,658 @@
         }
       ],
       "sourceUrl": "https://github.com/wjgoarxiv/litgravity/blob/96facd1dd9a62f23284d53556254336ff5710c66/plugin/skills/wikify/SKILL.md"
+    },
+    {
+      "product": "pi",
+      "host": "pi, oh-my-pi",
+      "version": "0.1.1",
+      "id": "litpi-autoconference",
+      "path": "skills/litpi-autoconference/SKILL.md",
+      "role": "native-entry",
+      "sha256": "5880c02bccae49b4d7f1a965bc51ee3f467eab4ce89f39b97ba5ba3168940f24",
+      "bytes": 4970,
+      "classification": "host-dependent",
+      "reason": "The native contract requires LitPi's extension in pi or oh-my-pi; use this product's native installation.",
+      "localMarkdownReferences": [],
+      "hostEvidence": [],
+      "sourceUrl": "https://github.com/wjgoarxiv/litpi/blob/f8f246282be82f2dc870a75ced804e1c05e7c19d/skills/litpi-autoconference/SKILL.md"
+    },
+    {
+      "product": "pi",
+      "host": "pi, oh-my-pi",
+      "version": "0.1.1",
+      "id": "litpi-autoresearch",
+      "path": "skills/litpi-autoresearch/SKILL.md",
+      "role": "native-entry",
+      "sha256": "db38caee27fb22226e3c6035d1b58954673f71251faa2ce53c579c71641f42cb",
+      "bytes": 6085,
+      "classification": "host-dependent",
+      "reason": "The native contract requires LitPi's extension in pi or oh-my-pi; use this product's native installation.",
+      "localMarkdownReferences": [],
+      "hostEvidence": [
+        {
+          "line": 28,
+          "text": "New dependencies are not allowed unless the user says so. Commits are part of this answer. While a LitPi plan runs,"
+        },
+        {
+          "line": 47,
+          "text": "   no `- [ ]` rows in it, because LitPi reads those as a plan. A restarted session continues from this table and `git"
+        },
+        {
+          "line": 67,
+          "text": "   clean` or `git checkout .`; they take other work with them, and a running LitPi plan holds them anyway."
+        }
+      ],
+      "sourceUrl": "https://github.com/wjgoarxiv/litpi/blob/f8f246282be82f2dc870a75ced804e1c05e7c19d/skills/litpi-autoresearch/SKILL.md"
+    },
+    {
+      "product": "pi",
+      "host": "pi, oh-my-pi",
+      "version": "0.1.1",
+      "id": "litpi-brainstorm",
+      "path": "skills/litpi-brainstorm/SKILL.md",
+      "role": "native-entry",
+      "sha256": "465d8893a74834aa07db6450896ba29992fb9fe524316282bfa2ad57d63a6d58",
+      "bytes": 5099,
+      "classification": "host-dependent",
+      "reason": "The native contract requires LitPi's extension in pi or oh-my-pi; use this product's native installation.",
+      "localMarkdownReferences": [],
+      "hostEvidence": [
+        {
+          "line": 69,
+          "text": "`- [ ]` rows, because LitPi reads those as a plan."
+        }
+      ],
+      "sourceUrl": "https://github.com/wjgoarxiv/litpi/blob/f8f246282be82f2dc870a75ced804e1c05e7c19d/skills/litpi-brainstorm/SKILL.md"
+    },
+    {
+      "product": "pi",
+      "host": "pi, oh-my-pi",
+      "version": "0.1.1",
+      "id": "litpi-browser",
+      "path": "skills/litpi-browser/SKILL.md",
+      "role": "native-entry",
+      "sha256": "476d0b18a1642580adf44b1e0c0dd06d5ec80233dc5009a5bac5e18d7e37a3c3",
+      "bytes": 4696,
+      "classification": "host-dependent",
+      "reason": "The native contract requires LitPi's extension in pi or oh-my-pi; use this product's native installation.",
+      "localMarkdownReferences": [],
+      "hostEvidence": [
+        {
+          "line": 26,
+          "text": "   held for the user's yes while a LitPi plan is running. Do not stand in `curl` for the browser and call it a check."
+        }
+      ],
+      "sourceUrl": "https://github.com/wjgoarxiv/litpi/blob/f8f246282be82f2dc870a75ced804e1c05e7c19d/skills/litpi-browser/SKILL.md"
+    },
+    {
+      "product": "pi",
+      "host": "pi, oh-my-pi",
+      "version": "0.1.1",
+      "id": "litpi-burnoff",
+      "path": "skills/litpi-burnoff/SKILL.md",
+      "role": "native-entry",
+      "sha256": "f22aec400403f2cedc1ac3738605d75af90dd1740fc4a4b16d8243d59abd95f4",
+      "bytes": 4190,
+      "classification": "host-dependent",
+      "reason": "The native contract requires LitPi's extension in pi or oh-my-pi; use this product's native installation.",
+      "localMarkdownReferences": [],
+      "hostEvidence": [],
+      "sourceUrl": "https://github.com/wjgoarxiv/litpi/blob/f8f246282be82f2dc870a75ced804e1c05e7c19d/skills/litpi-burnoff/SKILL.md"
+    },
+    {
+      "product": "pi",
+      "host": "pi, oh-my-pi",
+      "version": "0.1.1",
+      "id": "litpi-code",
+      "path": "skills/litpi-code/SKILL.md",
+      "role": "native-entry",
+      "sha256": "5ac035f56a9963700994921fe836fb91f96f59f95fed35e388b63331168c0761",
+      "bytes": 4291,
+      "classification": "host-dependent",
+      "reason": "The native contract requires LitPi's extension in pi or oh-my-pi; use this product's native installation.",
+      "localMarkdownReferences": [],
+      "hostEvidence": [],
+      "sourceUrl": "https://github.com/wjgoarxiv/litpi/blob/f8f246282be82f2dc870a75ced804e1c05e7c19d/skills/litpi-code/SKILL.md"
+    },
+    {
+      "product": "pi",
+      "host": "pi, oh-my-pi",
+      "version": "0.1.1",
+      "id": "litpi-comments",
+      "path": "skills/litpi-comments/SKILL.md",
+      "role": "native-entry",
+      "sha256": "1a2fbd7ec134799a94f161b4bccffb5f465b5b8c0e5cfbe224998f44ba99b97e",
+      "bytes": 3959,
+      "classification": "host-dependent",
+      "reason": "The native contract requires LitPi's extension in pi or oh-my-pi; use this product's native installation.",
+      "localMarkdownReferences": [],
+      "hostEvidence": [],
+      "sourceUrl": "https://github.com/wjgoarxiv/litpi/blob/f8f246282be82f2dc870a75ced804e1c05e7c19d/skills/litpi-comments/SKILL.md"
+    },
+    {
+      "product": "pi",
+      "host": "pi, oh-my-pi",
+      "version": "0.1.1",
+      "id": "litpi-commit",
+      "path": "skills/litpi-commit/SKILL.md",
+      "role": "native-entry",
+      "sha256": "68927b1e2952e418e6af27799f3dc67a60008e402e348a4e69ccc32bd41cdb0a",
+      "bytes": 4582,
+      "classification": "host-dependent",
+      "reason": "The native contract requires LitPi's extension in pi or oh-my-pi; use this product's native installation.",
+      "localMarkdownReferences": [],
+      "hostEvidence": [
+        {
+          "line": 10,
+          "text": "changed history. If a running plan parks a commit (\"LitPi parked this as step N\"), the commit did not happen: report it"
+        }
+      ],
+      "sourceUrl": "https://github.com/wjgoarxiv/litpi/blob/f8f246282be82f2dc870a75ced804e1c05e7c19d/skills/litpi-commit/SKILL.md"
+    },
+    {
+      "product": "pi",
+      "host": "pi, oh-my-pi",
+      "version": "0.1.1",
+      "id": "litpi-comprehend",
+      "path": "skills/litpi-comprehend/SKILL.md",
+      "role": "native-entry",
+      "sha256": "6ce5c3647ace74456ff811ecc528d728c00f4680f12c542a35d0fa56ea6c122a",
+      "bytes": 5337,
+      "classification": "host-dependent",
+      "reason": "The native contract requires LitPi's extension in pi or oh-my-pi; use this product's native installation.",
+      "localMarkdownReferences": [],
+      "hostEvidence": [],
+      "sourceUrl": "https://github.com/wjgoarxiv/litpi/blob/f8f246282be82f2dc870a75ced804e1c05e7c19d/skills/litpi-comprehend/SKILL.md"
+    },
+    {
+      "product": "pi",
+      "host": "pi, oh-my-pi",
+      "version": "0.1.1",
+      "id": "litpi-crucible",
+      "path": "skills/litpi-crucible/SKILL.md",
+      "role": "native-entry",
+      "sha256": "08fdc3a9a48746b6c0d85474651043d414a7a1df20ba43d33e30cfee37a924db",
+      "bytes": 4623,
+      "classification": "host-dependent",
+      "reason": "The native contract requires LitPi's extension in pi or oh-my-pi; use this product's native installation.",
+      "localMarkdownReferences": [],
+      "hostEvidence": [
+        {
+          "line": 35,
+          "text": "3. **Walk the rows as LitPi would run them.** Each place where it must wait for a person is a finding, because a run"
+        },
+        {
+          "line": 42,
+          "text": "     and a charter on `main` lands commits on the user's main branch. LitPi reads the charter when the plan starts."
+        }
+      ],
+      "sourceUrl": "https://github.com/wjgoarxiv/litpi/blob/f8f246282be82f2dc870a75ced804e1c05e7c19d/skills/litpi-crucible/SKILL.md"
+    },
+    {
+      "product": "pi",
+      "host": "pi, oh-my-pi",
+      "version": "0.1.1",
+      "id": "litpi-debug",
+      "path": "skills/litpi-debug/SKILL.md",
+      "role": "native-entry",
+      "sha256": "5eda993bab2db1bbdead8d5cba2286540a34bd80b307e95e51999b1bc370ac0d",
+      "bytes": 4531,
+      "classification": "host-dependent",
+      "reason": "The native contract requires LitPi's extension in pi or oh-my-pi; use this product's native installation.",
+      "localMarkdownReferences": [],
+      "hostEvidence": [],
+      "sourceUrl": "https://github.com/wjgoarxiv/litpi/blob/f8f246282be82f2dc870a75ced804e1c05e7c19d/skills/litpi-debug/SKILL.md"
+    },
+    {
+      "product": "pi",
+      "host": "pi, oh-my-pi",
+      "version": "0.1.1",
+      "id": "litpi-extras",
+      "path": "skills/litpi-extras/SKILL.md",
+      "role": "native-entry",
+      "sha256": "7b23d0db906f9ee037d7d171e81b52ee4eb4defe61e6365ef3a0272eed418dbc",
+      "bytes": 6025,
+      "classification": "host-dependent",
+      "reason": "The native contract requires LitPi's extension in pi or oh-my-pi; use this product's native installation.",
+      "localMarkdownReferences": [],
+      "hostEvidence": [
+        {
+          "line": 9,
+          "text": "LitPi does not make these things itself. A separate collection of skills does, and the user can have one with a single"
+        },
+        {
+          "line": 49,
+          "text": "   cannot load, this copy of the skill was moved out of the LitPi package. Say so and do not write another installer."
+        },
+        {
+          "line": 54,
+          "text": "   > Making a PowerPoint deck needs the `lit-pptx` skill, which LitPi does not include. It would be copied from"
+        },
+        {
+          "line": 58,
+          "text": "   > 발표자료(.pptx)를 만들려면 LitPi에 들어 있지 않은 `lit-pptx` 스킬이 필요합니다. github.com/wjgoarxiv/wjgoarxiv-skills 에서"
+        }
+      ],
+      "sourceUrl": "https://github.com/wjgoarxiv/litpi/blob/f8f246282be82f2dc870a75ced804e1c05e7c19d/skills/litpi-extras/SKILL.md"
+    },
+    {
+      "product": "pi",
+      "host": "pi, oh-my-pi",
+      "version": "0.1.1",
+      "id": "litpi-fetch",
+      "path": "skills/litpi-fetch/SKILL.md",
+      "role": "native-entry",
+      "sha256": "80367cb4248ade50a0362cc5e8364f57d93864045596d792e22e77d796c387eb",
+      "bytes": 5718,
+      "classification": "host-dependent",
+      "reason": "The native contract requires LitPi's extension in pi or oh-my-pi; use this product's native installation.",
+      "localMarkdownReferences": [],
+      "hostEvidence": [],
+      "sourceUrl": "https://github.com/wjgoarxiv/litpi/blob/f8f246282be82f2dc870a75ced804e1c05e7c19d/skills/litpi-fetch/SKILL.md"
+    },
+    {
+      "product": "pi",
+      "host": "pi, oh-my-pi",
+      "version": "0.1.1",
+      "id": "litpi-goal",
+      "path": "skills/litpi-goal/SKILL.md",
+      "role": "native-entry",
+      "sha256": "d00e5388b2de657f77bf7eb05589e8111b53a507d9de4b55bf444bf018a0aeb9",
+      "bytes": 4118,
+      "classification": "host-dependent",
+      "reason": "The native contract requires LitPi's extension in pi or oh-my-pi; use this product's native installation.",
+      "localMarkdownReferences": [],
+      "hostEvidence": [
+        {
+          "line": 10,
+          "text": "what to do. LitPi has no goal ledger: the file is the record, and you are the one who checks it. Nothing sends you"
+        }
+      ],
+      "sourceUrl": "https://github.com/wjgoarxiv/litpi/blob/f8f246282be82f2dc870a75ced804e1c05e7c19d/skills/litpi-goal/SKILL.md"
+    },
+    {
+      "product": "pi",
+      "host": "pi, oh-my-pi",
+      "version": "0.1.1",
+      "id": "litpi-handoff",
+      "path": "skills/litpi-handoff/SKILL.md",
+      "role": "native-entry",
+      "sha256": "44a1a23bd5503e69fbc4468c9a4c739e3d5eb69b2581924a1126c10dd07ec930",
+      "bytes": 4147,
+      "classification": "host-dependent",
+      "reason": "The native contract requires LitPi's extension in pi or oh-my-pi; use this product's native installation.",
+      "localMarkdownReferences": [],
+      "hostEvidence": [
+        {
+          "line": 13,
+          "text": "## What LitPi does with it"
+        },
+        {
+          "line": 15,
+          "text": "- LitPi reads the `## Next` part: the lines after that heading, up to the next line that begins with `## `. Keep the"
+        },
+        {
+          "line": 19,
+          "text": "- LitPi uses the file only when it is an ordinary file (a link is ignored), 256 KB or smaller, and UTF-8."
+        }
+      ],
+      "sourceUrl": "https://github.com/wjgoarxiv/litpi/blob/f8f246282be82f2dc870a75ced804e1c05e7c19d/skills/litpi-handoff/SKILL.md"
+    },
+    {
+      "product": "pi",
+      "host": "pi, oh-my-pi",
+      "version": "0.1.1",
+      "id": "litpi-hijack",
+      "path": "skills/litpi-hijack/SKILL.md",
+      "role": "native-entry",
+      "sha256": "48b2304c2f5d9e8e7f288ac114e97038de4da9bcd310729eb1802036ef74e61b",
+      "bytes": 5743,
+      "classification": "host-dependent",
+      "reason": "The native contract requires LitPi's extension in pi or oh-my-pi; use this product's native installation.",
+      "localMarkdownReferences": [],
+      "hostEvidence": [
+        {
+          "line": 64,
+          "text": "- Skill files for pi and oh-my-pi: a folder named like the skill, with `SKILL.md` that has `name` equal to the folder"
+        },
+        {
+          "line": 65,
+          "text": "  and a one-line `description`. Both programs read `~/.agents/skills/<name>/` (that is where LitPi's own extras go)."
+        }
+      ],
+      "sourceUrl": "https://github.com/wjgoarxiv/litpi/blob/f8f246282be82f2dc870a75ced804e1c05e7c19d/skills/litpi-hijack/SKILL.md"
+    },
+    {
+      "product": "pi",
+      "host": "pi, oh-my-pi",
+      "version": "0.1.1",
+      "id": "litpi-humanizer",
+      "path": "skills/litpi-humanizer/SKILL.md",
+      "role": "native-entry",
+      "sha256": "2e229a6b58d2e415511e76a06fa91898837a10bd28fa50cfa09ae6e655e1395f",
+      "bytes": 4561,
+      "classification": "host-dependent",
+      "reason": "The native contract requires LitPi's extension in pi or oh-my-pi; use this product's native installation.",
+      "localMarkdownReferences": [],
+      "hostEvidence": [],
+      "sourceUrl": "https://github.com/wjgoarxiv/litpi/blob/f8f246282be82f2dc870a75ced804e1c05e7c19d/skills/litpi-humanizer/SKILL.md"
+    },
+    {
+      "product": "pi",
+      "host": "pi, oh-my-pi",
+      "version": "0.1.1",
+      "id": "litpi-init",
+      "path": "skills/litpi-init/SKILL.md",
+      "role": "native-entry",
+      "sha256": "35c0143573d3a9d32eea43448c4ca23934f77ede476064088429d4cbcecc1798",
+      "bytes": 3711,
+      "classification": "host-dependent",
+      "reason": "The native contract requires LitPi's extension in pi or oh-my-pi; use this product's native installation.",
+      "localMarkdownReferences": [],
+      "hostEvidence": [
+        {
+          "line": 9,
+          "text": "Write the few facts an agent needs in this project and cannot see quickly. pi and oh-my-pi read `AGENTS.md` and"
+        }
+      ],
+      "sourceUrl": "https://github.com/wjgoarxiv/litpi/blob/f8f246282be82f2dc870a75ced804e1c05e7c19d/skills/litpi-init/SKILL.md"
+    },
+    {
+      "product": "pi",
+      "host": "pi, oh-my-pi",
+      "version": "0.1.1",
+      "id": "litpi-interview",
+      "path": "skills/litpi-interview/SKILL.md",
+      "role": "native-entry",
+      "sha256": "9d79e4cd4d6ceacde6434972f68c4d287b974d953235f08a12b6980dea0af9d4",
+      "bytes": 4906,
+      "classification": "host-dependent",
+      "reason": "The native contract requires LitPi's extension in pi or oh-my-pi; use this product's native installation.",
+      "localMarkdownReferences": [],
+      "hostEvidence": [
+        {
+          "line": 72,
+          "text": "   Keep it under a page. Write no `- [ ]` rows in it; LitPi reads those as a plan. Save it as"
+        }
+      ],
+      "sourceUrl": "https://github.com/wjgoarxiv/litpi/blob/f8f246282be82f2dc870a75ced804e1c05e7c19d/skills/litpi-interview/SKILL.md"
+    },
+    {
+      "product": "pi",
+      "host": "pi, oh-my-pi",
+      "version": "0.1.1",
+      "id": "litpi-loop",
+      "path": "skills/litpi-loop/SKILL.md",
+      "role": "native-entry",
+      "sha256": "10836985fd8c482c8ba156e16f5882d974fc9ff04fb4f7174604697587b60aee",
+      "bytes": 4710,
+      "classification": "host-dependent",
+      "reason": "The native contract requires LitPi's extension in pi or oh-my-pi; use this product's native installation.",
+      "localMarkdownReferences": [],
+      "hostEvidence": [],
+      "sourceUrl": "https://github.com/wjgoarxiv/litpi/blob/f8f246282be82f2dc870a75ced804e1c05e7c19d/skills/litpi-loop/SKILL.md"
+    },
+    {
+      "product": "pi",
+      "host": "pi, oh-my-pi",
+      "version": "0.1.1",
+      "id": "litpi-lsp",
+      "path": "skills/litpi-lsp/SKILL.md",
+      "role": "native-entry",
+      "sha256": "234c5597f941153b93ada19e190e7511417393353f5903a6f0f759503d89a9b8",
+      "bytes": 5216,
+      "classification": "host-dependent",
+      "reason": "The native contract requires LitPi's extension in pi or oh-my-pi; use this product's native installation.",
+      "localMarkdownReferences": [],
+      "hostEvidence": [
+        {
+          "line": 16,
+          "text": "and rename. pi has no such tool, and LitPi adds no language server. The project's own command gives the same errors for"
+        },
+        {
+          "line": 63,
+          "text": "   a program for the whole computer. While a LitPi plan runs, an install for the whole computer is held for the user's"
+        },
+        {
+          "line": 65,
+          "text": "3. **Make the program use it.** With an `lsp` tool, ask it for the errors of a file and see what it reports. LitPi"
+        },
+        {
+          "line": 66,
+          "text": "   does not know where oh-my-pi lists its servers, so do not guess a settings file. Read what the tool says about its"
+        }
+      ],
+      "sourceUrl": "https://github.com/wjgoarxiv/litpi/blob/f8f246282be82f2dc870a75ced804e1c05e7c19d/skills/litpi-lsp/SKILL.md"
+    },
+    {
+      "product": "pi",
+      "host": "pi, oh-my-pi",
+      "version": "0.1.1",
+      "id": "litpi-now",
+      "path": "skills/litpi-now/SKILL.md",
+      "role": "native-entry",
+      "sha256": "a123590287219522e42300c497026456f9810d042220fb9ad709fa2e599c5905",
+      "bytes": 3389,
+      "classification": "host-dependent",
+      "reason": "The native contract requires LitPi's extension in pi or oh-my-pi; use this product's native installation.",
+      "localMarkdownReferences": [],
+      "hostEvidence": [
+        {
+          "line": 14,
+          "text": "answer, in the same turn. A plan that LitPi calls paused stays paused."
+        },
+        {
+          "line": 16,
+          "text": "What you may use: this conversation, the lines LitPi put beside the question, the rows of the running plan, and helpers"
+        }
+      ],
+      "sourceUrl": "https://github.com/wjgoarxiv/litpi/blob/f8f246282be82f2dc870a75ced804e1c05e7c19d/skills/litpi-now/SKILL.md"
+    },
+    {
+      "product": "pi",
+      "host": "pi, oh-my-pi",
+      "version": "0.1.1",
+      "id": "litpi-plan",
+      "path": "skills/litpi-plan/SKILL.md",
+      "role": "native-entry",
+      "sha256": "d97453cc4aaf5a5f4528f11b48a0c19695a18da02060665792c9c6d8b21ed119",
+      "bytes": 6721,
+      "classification": "host-dependent",
+      "reason": "The native contract requires LitPi's extension in pi or oh-my-pi; use this product's native installation.",
+      "localMarkdownReferences": [],
+      "hostEvidence": [
+        {
+          "line": 10,
+          "text": "by row, and LitPi will hold the steps that reach outside the project for the user. Write for that reader."
+        },
+        {
+          "line": 38,
+          "text": "What LitPi reads, and so what you must get right:"
+        },
+        {
+          "line": 41,
+          "text": "  code block does not exist for LitPi, and the run would see fewer rows than you wrote. Number the rows from 1, each"
+        },
+        {
+          "line": 43,
+          "text": "- The lines under a row are indented. LitPi reads only an indented `BLOCKED:` or `IMPOSSIBLE:` line there. `Output:`,"
+        }
+      ],
+      "sourceUrl": "https://github.com/wjgoarxiv/litpi/blob/f8f246282be82f2dc870a75ced804e1c05e7c19d/skills/litpi-plan/SKILL.md"
+    },
+    {
+      "product": "pi",
+      "host": "pi, oh-my-pi",
+      "version": "0.1.1",
+      "id": "litpi-refactor",
+      "path": "skills/litpi-refactor/SKILL.md",
+      "role": "native-entry",
+      "sha256": "df896a2801a455505530aa8c5d8231fe60f32be7a34fcf5e7ee9628577504ab9",
+      "bytes": 3699,
+      "classification": "host-dependent",
+      "reason": "The native contract requires LitPi's extension in pi or oh-my-pi; use this product's native installation.",
+      "localMarkdownReferences": [],
+      "hostEvidence": [],
+      "sourceUrl": "https://github.com/wjgoarxiv/litpi/blob/f8f246282be82f2dc870a75ced804e1c05e7c19d/skills/litpi-refactor/SKILL.md"
+    },
+    {
+      "product": "pi",
+      "host": "pi, oh-my-pi",
+      "version": "0.1.1",
+      "id": "litpi-research",
+      "path": "skills/litpi-research/SKILL.md",
+      "role": "native-entry",
+      "sha256": "e7a8f1846836257c2d1d269e1364b8798d19ab15ec1f689fada63d1980b222a7",
+      "bytes": 5042,
+      "classification": "host-dependent",
+      "reason": "The native contract requires LitPi's extension in pi or oh-my-pi; use this product's native installation.",
+      "localMarkdownReferences": [],
+      "hostEvidence": [
+        {
+          "line": 56,
+          "text": "because LitPi reads such rows as a plan. Tell the user where it is."
+        }
+      ],
+      "sourceUrl": "https://github.com/wjgoarxiv/litpi/blob/f8f246282be82f2dc870a75ced804e1c05e7c19d/skills/litpi-research/SKILL.md"
+    },
+    {
+      "product": "pi",
+      "host": "pi, oh-my-pi",
+      "version": "0.1.1",
+      "id": "litpi-review",
+      "path": "skills/litpi-review/SKILL.md",
+      "role": "native-entry",
+      "sha256": "2a20ac4beb9c09ac4ed9d2216c5e04aab9a14ef4c3ca9ba5309825892deaab48",
+      "bytes": 6336,
+      "classification": "host-dependent",
+      "reason": "The native contract requires LitPi's extension in pi or oh-my-pi; use this product's native installation.",
+      "localMarkdownReferences": [],
+      "hostEvidence": [
+        {
+          "line": 66,
+          "text": "for the form of a row, the commit line, what LitPi refuses so that a row can never finish, and what makes a check"
+        }
+      ],
+      "sourceUrl": "https://github.com/wjgoarxiv/litpi/blob/f8f246282be82f2dc870a75ced804e1c05e7c19d/skills/litpi-review/SKILL.md"
+    },
+    {
+      "product": "pi",
+      "host": "pi, oh-my-pi",
+      "version": "0.1.1",
+      "id": "litpi-rules",
+      "path": "skills/litpi-rules/SKILL.md",
+      "role": "native-entry",
+      "sha256": "0b43a2951bee6ef1198c389685ea46145665ca7ae88c97026c5a91b628af657f",
+      "bytes": 3930,
+      "classification": "host-dependent",
+      "reason": "The native contract requires LitPi's extension in pi or oh-my-pi; use this product's native installation.",
+      "localMarkdownReferences": [],
+      "hostEvidence": [
+        {
+          "line": 11,
+          "text": "A strong model goes wrong here in three ways. It believes your program loaded every rule file, when pi and oh-my-pi"
+        },
+        {
+          "line": 62,
+          "text": "`references/writing.md`. LitPi refuses edits under `.pi/` and `.omp/` while a plan runs. A rule in `AGENTS.md` is an"
+        },
+        {
+          "line": 67,
+          "text": "- `references/formats.md`: which files hold rules, what pi and oh-my-pi load by themselves, and the front matter of the"
+        }
+      ],
+      "sourceUrl": "https://github.com/wjgoarxiv/litpi/blob/f8f246282be82f2dc870a75ced804e1c05e7c19d/skills/litpi-rules/SKILL.md"
+    },
+    {
+      "product": "pi",
+      "host": "pi, oh-my-pi",
+      "version": "0.1.1",
+      "id": "litpi-start-work",
+      "path": "skills/litpi-start-work/SKILL.md",
+      "role": "native-entry",
+      "sha256": "e135687c065f344ac8eab673749e40c15464d35053cf5f4b822d3392df1a8605",
+      "bytes": 6787,
+      "classification": "host-dependent",
+      "reason": "The native contract requires LitPi's extension in pi or oh-my-pi; use this product's native installation.",
+      "localMarkdownReferences": [],
+      "hostEvidence": [
+        {
+          "line": 9,
+          "text": "The plan file is the record of progress. LitPi reads it each time you stop, and sends you back once for each state"
+        },
+        {
+          "line": 10,
+          "text": "of the file. If you stop again and the file is the same as when it last sent you back, LitPi pauses the run for the"
+        },
+        {
+          "line": 14,
+          "text": "## What LitPi reads in the plan"
+        },
+        {
+          "line": 52,
+          "text": "## Steps LitPi holds"
+        }
+      ],
+      "sourceUrl": "https://github.com/wjgoarxiv/litpi/blob/f8f246282be82f2dc870a75ced804e1c05e7c19d/skills/litpi-start-work/SKILL.md"
+    },
+    {
+      "product": "pi",
+      "host": "pi, oh-my-pi",
+      "version": "0.1.1",
+      "id": "litpi-structural-search",
+      "path": "skills/litpi-structural-search/SKILL.md",
+      "role": "native-entry",
+      "sha256": "a595b624bd38489685bc66a6e16f5082b312c5fa08c86644b7ba3d973755234c",
+      "bytes": 3823,
+      "classification": "host-dependent",
+      "reason": "The native contract requires LitPi's extension in pi or oh-my-pi; use this product's native installation.",
+      "localMarkdownReferences": [],
+      "hostEvidence": [],
+      "sourceUrl": "https://github.com/wjgoarxiv/litpi/blob/f8f246282be82f2dc870a75ced804e1c05e7c19d/skills/litpi-structural-search/SKILL.md"
+    },
+    {
+      "product": "pi",
+      "host": "pi, oh-my-pi",
+      "version": "0.1.1",
+      "id": "litpi-team",
+      "path": "skills/litpi-team/SKILL.md",
+      "role": "native-entry",
+      "sha256": "9e3d2523f4ae01cadaf582a03a1719375dcb8904029fba775a32976381fd06fd",
+      "bytes": 5255,
+      "classification": "host-dependent",
+      "reason": "The native contract requires LitPi's extension in pi or oh-my-pi; use this product's native installation.",
+      "localMarkdownReferences": [],
+      "hostEvidence": [
+        {
+          "line": 14,
+          "text": "through the shell as a helper: while a plan runs LitPi holds that, because it cannot follow what the other program"
+        },
+        {
+          "line": 61,
+          "text": "While a plan runs, the same limits hold for helpers: a step that LitPi parks waits for the user, whoever asked for"
+        },
+        {
+          "line": 62,
+          "text": "it. Start a helper without `isolated`; LitPi refuses a helper in its own copy of the project, because it cannot see"
+        }
+      ],
+      "sourceUrl": "https://github.com/wjgoarxiv/litpi/blob/f8f246282be82f2dc870a75ced804e1c05e7c19d/skills/litpi-team/SKILL.md"
+    },
+    {
+      "product": "pi",
+      "host": "pi, oh-my-pi",
+      "version": "0.1.1",
+      "id": "litpi-wiki",
+      "path": "skills/litpi-wiki/SKILL.md",
+      "role": "native-entry",
+      "sha256": "e9c2e6efce75e74cc47d07d50047dd08043fb14bf849badf61fe8dadd9ce265b",
+      "bytes": 4830,
+      "classification": "host-dependent",
+      "reason": "The native contract requires LitPi's extension in pi or oh-my-pi; use this product's native installation.",
+      "localMarkdownReferences": [],
+      "hostEvidence": [],
+      "sourceUrl": "https://github.com/wjgoarxiv/litpi/blob/f8f246282be82f2dc870a75ced804e1c05e7c19d/skills/litpi-wiki/SKILL.md"
     }
   ],
   "exports": [

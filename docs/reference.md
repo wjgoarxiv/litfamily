@@ -30,6 +30,7 @@ Each product is its own npm package with its own installer. The hub has no unive
 | LitGrok | 18 or later | Open Grok Build from the project's Git root and trust the hooks in `/hooks-trust`. The files are in the project's `.grok/` folder; `--user` installs for every project |
 | LitMuse | 20 or later | Approve its hooks and agents if you said no during the install, then run its `doctor` |
 | LitGravity | 20 or later | Run its `doctor`, then begin with `lit` in your project |
+| LitPi | 22.19 or later, with git and bash | Quit pi or oh-my-pi, start it again, type `lit doctor`, then begin with `lit` |
 
 The same verbs work in every product. Put the product's name in this line:
 
@@ -52,7 +53,7 @@ Choose one of the two routes for LitClaude and stay with it, so the same plugin 
 
 ## The words in each product
 
-Put `lit` at the start of the request; that works in all seven. Every product except LitGrok also takes it at the end.
+Put `lit` at the start of the request; that works in all eight. Every product except LitGrok and LitPi also takes it at the end.
 
 | Product | Start a task | Plan, then run the plan | Stop for now | Come back |
 | --- | --- | --- | --- | --- |
@@ -63,6 +64,7 @@ Put `lit` at the start of the request; that works in all seven. Every product ex
 | LitGrok | `lit <task>` or `/litwork <task>` | `lit plan <task>`, then `yes` | `handoff` or `/lit-handoff` | `lit now`, `lit now detail` |
 | LitMuse | `lit <task>` | `lit plan <task>`, then `yes` | `lit handoff` | `lit now`, `lit now detail` |
 | LitGravity | `lit <task>` | `lit plan <task>`, then `yes` or `lit start plans/<slug>.md` | `lit handoff` | `lit now`, `lit now detail` |
+| LitPi | `lit <task>` | `lit plan <task>`, then `yes` or `lit start work` | `lit handoff` | `lit now`, `lit now detail` |
 
 In the next session, point the agent to the saved handoff and ask it to read it before it continues. Where the file goes depends on the product. A closed session does not keep running, and a new one does not know everything by itself; the file is what carries the work over.
 
@@ -107,16 +109,17 @@ Open the result yourself and try adding, completing and deleting an item. Ask th
 
 ## Long runs
 
-Approve a plan, go to lunch, and the run should not sit at row two waiting to ask about a push. In all seven products a plan you approve runs to the end without asking you anything. Before the first step the product saves a copy of your project files. The agent then does the local steps itself and leaves alone a short list of things that cannot be undone or leave your machine, such as a push, a publish, a tag or a version bump. One report at the end lists the rows done, the rows blocked and why, the skipped steps, and how to put the files back.
+Approve a plan, go to lunch, and the run should not sit at row two waiting to ask about a push. In all eight products a plan you approve runs to the end without asking you anything. Before the first step the product saves a copy of your project files. The agent then does the local steps itself and leaves alone a short list of things that cannot be undone or leave your machine, such as a push, a publish, a tag or a version bump. One report at the end lists the rows done, the rows blocked and why, the skipped steps, and how to put the files back.
 
 Secret files are left out of the copy, and so are very large files. In a project over 500 MB or 50,000 files the largest folders are left out too; the run names them at the start and in the report, because changes in there cannot be undone. A project without Git cannot be copied and gets the asking run instead.
 
 If you would rather decide, switch to the asking run with the product's `config autonomy ask` (`litopencode autonomy ask` in LitOpenCode, `hermes lithermes config autonomy ask` in LitHermes). Those steps are then parked in a list: `lit approve` runs the local ones, `lit approve x` the ones that leave your machine, and `lit deny` drops them. Each product page lists the other answers.
 
-Two hosts differ:
+Three of them differ:
 
 - **Antigravity CLI** gives a hook no way to stop a shell command. LitGravity tells the model which steps to leave alone and cannot force it.
 - **Hermes Agent** can keep a turn going only after a code edit. A run that is still open when a turn ends goes on at your next message.
+- **LitPi** keeps a waiting list in every run, so it has no `config autonomy` setting. A push, a release, a tag, a new version number or a commit the plan did not announce goes on that list, and the other rows go on. `lit approve x` runs what waits and `lit deny` drops it. LitPi also copies projects without Git, with [limits of its own](https://github.com/wjgoarxiv/litpi/blob/main/docs/reference.md#when-a-run-goes-wrong), and `lit undo` puts the files back.
 
 The guards read commands as text. They are a careful helper and not a sandbox.
 
@@ -134,13 +137,13 @@ Every picture up to the extension pack is a product's own output from a throwawa
 
 ### What each product draws itself
 
-Each host gives a product different room to draw in. Some products keep a card under the prompt, some a status line or a second window. Where the host prints no hook text, the product hands its list to the model, which repeats it to you.
+Each host gives a product different room to draw in. Some products keep a card above or under the prompt, some a status line or a second window. Where the host prints no hook text, the product hands its list to the model, which repeats it to you.
 
 <table>
 <tr><td width="50%" valign="top"><img src="../assets/showcase/claude-inbox.webp" width="400" alt="End-of-run list in Claude Code: start-work is waiting on you; waiting row 4, bump to 0.3.1, tag and publish; four parked steps npm version patch, git tag v0.3.1, npm publish --access public and git push origin main --tags; answers lit approve x, lit deny, lit skip-row and lit pause." /><br /><b>LitClaude</b> · the list of the asking run<br /><sub>With <code>config autonomy ask</code>, a planned run parks a bump, a tag, a publish and a push and hands you one list with the answers that settle it. The run that asks nothing ends with the <a href="../README.md#what-you-see">report in the README</a>.</sub></td><td width="50%" valign="top"><img src="../assets/showcase/codex-hud.webp" width="400" alt="The LitCodex card in a terminal window titled litcodex hud: lit-loop with interview and plan ticked and work 2/5 current, task 2/5 with the next task Handle escaped quotes inside a quoted field, two helper lanes running, a Bash step, context 23%, 5h 31%, 1w 58%, branch main, and a pixel sunset." /><br /><b>LitCodex</b> · the card in a second window<br /><sub><code>litcodex hud</code> draws the plan's stage, the next task, two helper lanes and the context and usage gauges.</sub></td></tr>
 <tr><td width="50%" valign="top"><img src="../assets/showcase/hermes-goal-card.webp" width="400" alt="The LitHermes goal card after /lit-loop: PLAN, RUNS and REVIEW ticked, GATE current, proof 2/3 with the next criterion C003 still pending, the goal Keep commas inside quoted CSV fields, run R001 ticked, and gate CLOSED." /><br /><b>LitHermes</b> · a goal and its gate<br /><sub>Done waits until each criterion has a signed test run behind it. Two of three are proven here, so the gate stays closed.</sub></td><td width="50%" valign="top"><img src="../assets/showcase/opencode-card-lanes.webp" width="400" alt="The LitOpenCode LIT card mid-run: stage track at work, task one of three with the next task named, three lanes, two running and one done, context 23%, 5h 31% and 1w 58% usage, and a sunset." /><br /><b>LitOpenCode</b> · the card under the prompt<br /><sub>The stage track, the task and the next one, three lanes with their state, and the context and usage gauges.</sub></td></tr>
 <tr><td width="50%" valign="top"><img src="../assets/showcase/grok-status-line.webp" width="400" alt="The LitGrok status card in a Grok Build session: the LIT pill and litwork on the top edge, the stage map with plan ticked and work 3/7 lit, the next task named, skills litwork and tests passing, two agents, context, model and branch on the bottom edge, and a half-sunk sun with stars." /><br /><b>LitGrok</b> · the status line<br /><sub>A framed card under the prompt: the task gauge with the next task, the tests that pass, two agents and the tool running now.</sub></td><td width="50%" valign="top"><img src="../assets/showcase/muse-install.webp" width="400" alt="The LitMuse install question: Approvals [y/N] under a LIT 1/2 pill. Muse runs plugin hooks and agents only after you approve them; Yes approves these 21 (10 hooks, 11 agents) now, No prints the commands for later. Yes and No buttons, with No as the default." /><br /><b>LitMuse</b> · install, approve once<br /><sub>Muse runs plugin hooks and agents only after you approve them, so the installer asks once, with No as the default.</sub></td></tr>
-<tr><td width="50%" valign="top"><img src="../assets/showcase/gravity-adhd.webp" width="400" alt="lit adhd in an agy window: Since 08:07, 0 finished, 1 waiting on you; Do now: answer the question in greet-cli; Type: nothing, answer in greet-cli; why and what happens if not; Read 2/2 sessions." /><br /><b>LitGravity</b> · back after a break<br /><code>lit adhd</code><br /><sub>The one thing to do now, what to type and why: here, a question that waits in another conversation.</sub></td><td width="50%" valign="top"></td></tr>
+<tr><td width="50%" valign="top"><img src="../assets/showcase/gravity-adhd.webp" width="400" alt="lit adhd in an agy window: Since 08:07, 0 finished, 1 waiting on you; Do now: answer the question in greet-cli; Type: nothing, answer in greet-cli; why and what happens if not; Read 2/2 sessions." /><br /><b>LitGravity</b> · back after a break<br /><code>lit adhd</code><br /><sub>The one thing to do now, what to type and why: here, a question that waits in another conversation.</sub></td><td width="50%" valign="top"><img src="../assets/showcase/pi-card.webp" width="400" alt="Three LitPi cards of the same plan. WORK: task 1/3, row 2 is next and the agent is thinking. YOUR TURN: one step waits, with lit approve x and lit deny. DONE: all 3 rows are done, and lit review looks it over." /><br /><b>LitPi</b> · the card above the input<br /><sub>The same plan at work, waiting for your answer, and done. The frame turns amber when something waits for you.</sub></td></tr>
 </table>
 
 ### The moment it starts
@@ -151,7 +154,7 @@ This is LitCodex in a Codex CLI session. A request that begins with `lit` is ans
 
 ### Keep track of it
 
-When two workflows and three helpers run at once, the LIT card draws them as threads. After a scattered day, type `lit now` in a new session: it reads your recent sessions and names the one thing to do now, what to type and why. `lit now detail` opens the board of all of them, and `go` picks up the next step. In a session that already has work, `lit now` tells you where that work stands. `lit adhd` is the same command.
+When two workflows and three helpers run at once, the LIT card draws them as threads. After a scattered day, type `lit now` in a new session: it reads your recent sessions and names the one thing to do now, what to type and why. `lit now detail` opens the board of all of them, and `go` picks up the next step. In a session that already has work, `lit now` tells you where that work stands. `lit adhd` is the same command. LitPi stays in the folder you opened: it reads the open plans there, the steps that wait and the handoff note.
 
 <table>
 <tr><td colspan="2" valign="top"><img src="../assets/showcase/card-threads.webp" width="820" alt="The LIT card with thread rows: lit-loop running, start-work under it at GREEN 2/5 and marked blocked, and a fork into three running lanes, executor 3/6, librarian-researcher 1/4 and lit-verifier 1/3. Below are the skills start-work and lit-loop, context 23%, 5h 31%, 1w 58% and branch main, with a pixel sunset on the right." /><br /><b>LIT card</b> · thread rows<br /><sub>LitClaude. start-work sits under lit-loop, and three lanes work in parallel.</sub></td></tr>
@@ -170,7 +173,7 @@ Point <code>lit hijack</code> at an article, a post, a PDF or a repository and n
 
 The pictures below are files, and the products do not make them. They come from the LitFamily extensions in their own repository, [wjgoarxiv-skills](https://github.com/wjgoarxiv/wjgoarxiv-skills). The skills moved there on 2026-11-10 so each product could stay small, and you add only what you use.
 
-Each product keeps a short note under the old skill name. Ask for a deck, and the agent says what the extension adds and asks one y/N question. On your yes it installs the extension and makes the deck; on a no it installs nothing. In a terminal, `<product> extensions install <name>` shows its plan and asks the same question. On Claude Code an extension family is a plugin; the other agents get a copy made for them. The extensions also work without any LitFamily product. [How to install them by hand](https://github.com/wjgoarxiv/wjgoarxiv-skills#quick-start).
+Each product keeps a short note under the old skill name; LitPi has one note for all of them. Ask for a deck, and the agent says what the extension adds and asks one y/N question. On your yes it installs the extension and makes the deck; on a no it installs nothing. In a terminal, `<product> extensions install <name>` shows its plan and asks the same question. On Claude Code an extension family is a plugin; the other agents get a copy made for them. The extensions also work without any LitFamily product. [How to install them by hand](https://github.com/wjgoarxiv/wjgoarxiv-skills#quick-start).
 
 | Extension family | What it makes | Skills |
 | --- | --- | --- |
@@ -199,6 +202,7 @@ flowchart TB
     User --> G["Grok Build + LitGrok"]
     User --> M["Muse Code + LitMuse"]
     User --> A["Antigravity CLI (agy) + LitGravity"]
+    User --> P["pi or oh-my-pi + LitPi"]
     C --> CP["Its project: plan, work, checks, handoff"]
     H --> HP["Its project: plan, work, checks, handoff"]
     X --> XP["Its project: plan, work, checks, handoff"]
@@ -206,15 +210,16 @@ flowchart TB
     G --> GP["Its project: plan, work, checks, handoff"]
     M --> MP["Its project: plan, work, checks, handoff"]
     A --> AP["Its project: plan, work, checks, handoff"]
+    P --> PP["Its project: plan, work, checks, handoff"]
 ```
 
-These are seven independent alternatives to install. Products do not share a runtime or depend on one another. The diagram summarizes the workflow; commands, permissions, and record formats remain specific to each host.
+These are eight independent alternatives to install. Products do not share a runtime or depend on one another. The diagram summarizes the workflow; commands, permissions, and record formats remain specific to each host.
 
 ## Skills and marketplaces
 
 Choose a task before choosing a skill. The [skill catalog](skills.md) lists every native entry and supporting skill document, with the host each one needs.
 
-Each product ships a small core that runs the work itself: the `lit` activation, `lit-loop`, `lit-plan`, `start-work`, `review-work`, `litgoal`, `lit-handoff`, `lit-humanizer` for English and Korean prose, and the like. `lit-adhd` (or `lit-rewind`) is part of it, and so is `lit-hijack`. The skills that make files live in the [extension pack](#made-with-the-extension-pack).
+Each product ships a small core that runs the work itself: the `lit` activation, `lit-loop`, `lit-plan`, `start-work`, `review-work`, `litgoal`, `lit-handoff`, `lit-humanizer` for English and Korean prose, and the like. `lit-adhd` (or `lit-rewind`) is part of it, and so is `lit-hijack`. In LitPi the names begin with `litpi-`, such as `litpi-plan` and `litpi-review`. The skills that make files live in the [extension pack](#made-with-the-extension-pack).
 
 A matching skill name does not make a skill portable between hosts, so install the product made for yours. The root `skills/` directory holds independently verified direct exports. It currently contains the complete Grok Build `lit-humanizer` skill tree, checked for file hashes and reference closure. Other host variants can be traced in the catalog by product, source path and commit.
 
@@ -228,12 +233,12 @@ Each product's cover is a status card in the sunset look, caught in the middle o
 <tr><td width="50%" valign="top"><a href="https://github.com/wjgoarxiv/litclaude"><img src="../assets/brand/exports/claude-cover.webp" width="400" alt="LitClaude cover: its LIT status card in the sunset look, a start-work run at task 3/7, one lane running and two waiting, the word LITFAMILY over a setting sun, and CLAUDE lit in the bottom row of product names." /></a><br /><strong>LitClaude</strong> · Claude Code<br /><sub>a start-work run at task 3/7, one lane running and two waiting</sub></td><td width="50%" valign="top"><a href="https://github.com/wjgoarxiv/litcodex"><img src="../assets/brand/exports/codex-cover.webp" width="400" alt="LitCodex cover: its LIT status card in the sunset look, start-work at work 2/5 in litcodex hud, with three lanes, the word LITFAMILY over a setting sun, and CODEX lit in the bottom row of product names." /></a><br /><strong>LitCodex</strong> · Codex CLI<br /><sub>start-work at work 2/5 in <code>litcodex hud</code>, with three lanes</sub></td></tr>
 <tr><td width="50%" valign="top"><a href="https://github.com/wjgoarxiv/lithermes"><img src="../assets/brand/exports/hermes-cover.webp" width="400" alt="LitHermes cover: its LIT status card in the sunset look, a lit-loop goal at proof 2/3, with the gate closed, the word LITFAMILY over a setting sun, and HERMES lit in the bottom row of product names." /></a><br /><strong>LitHermes</strong> · Hermes Agent<br /><sub>a lit-loop goal at proof 2/3, with the gate closed</sub></td><td width="50%" valign="top"><a href="https://github.com/wjgoarxiv/litopencode"><img src="../assets/brand/exports/opencode-cover.webp" width="400" alt="LitOpenCode cover: its LIT status card in the sunset look, lit-loop at criterion 2/5, with the criteria listed, the word LITFAMILY over a setting sun, and OPENCODE lit in the bottom row of product names." /></a><br /><strong>LitOpenCode</strong> · OpenCode<br /><sub>lit-loop at criterion 2/5, with the criteria listed</sub></td></tr>
 <tr><td width="50%" valign="top"><a href="https://github.com/wjgoarxiv/litgrok"><img src="../assets/brand/exports/grok-cover.webp" width="400" alt="LitGrok cover: its LIT status card in the sunset look, litwork at work 3/7, with two agents and 12 tests passing, the word LITFAMILY over a setting sun, and GROK lit in the bottom row of product names." /></a><br /><strong>LitGrok</strong> · Grok Build<br /><sub>litwork at work 3/7, with two agents and 12 tests passing</sub></td><td width="50%" valign="top"><a href="https://github.com/wjgoarxiv/litmuse"><img src="../assets/brand/exports/muse-cover.webp" width="400" alt="LitMuse cover: its LIT status card in the sunset look, start-work at task 1/3 in litmuse status --card, with two lanes, the word LITFAMILY over a setting sun, and MUSE lit in the bottom row of product names." /></a><br /><strong>LitMuse</strong> · Muse Code<br /><sub>start-work at task 1/3 in <code>litmuse status --card</code>, with two lanes</sub></td></tr>
-<tr><td width="50%" valign="top"><a href="https://github.com/wjgoarxiv/litgravity"><img src="../assets/brand/exports/gravity-cover.webp" width="400" alt="LitGravity cover: its LIT status card in the sunset look, start-work at plan 1/3, with the last tools it used, the word LITFAMILY over a setting sun, and GRAVITY lit in the bottom row of product names." /></a><br /><strong>LitGravity</strong> · Antigravity CLI<br /><sub>start-work at plan 1/3, with the last tools it used</sub></td><td width="50%" valign="top"></td></tr>
+<tr><td width="50%" valign="top"><a href="https://github.com/wjgoarxiv/litgravity"><img src="../assets/brand/exports/gravity-cover.webp" width="400" alt="LitGravity cover: its LIT status card in the sunset look, start-work at plan 1/3, with the last tools it used, the word LITFAMILY over a setting sun, and GRAVITY lit in the bottom row of product names." /></a><br /><strong>LitGravity</strong> · Antigravity CLI<br /><sub>start-work at plan 1/3, with the last tools it used</sub></td><td width="50%" valign="top"><a href="https://github.com/wjgoarxiv/litpi"><img src="../assets/brand/exports/pi-cover.webp" width="400" alt="LitPi cover: its LIT status card in the sunset look, a plan at 2/3 with a git push waiting for the user, the word LITFAMILY over a setting sun, and PI lit in the bottom row of product names." /></a><br /><strong>LitPi</strong> · pi and oh-my-pi<br /><sub>a plan at 2/3, with a git push waiting for you</sub></td></tr>
 </table>
 
 ## Official packages
 
-These seven packages are the official LitFamily builds. Each one is published to npm under the `@litfamily` scope from its own public repository, with npm provenance that links the package to the GitHub Actions run that built it.
+These eight packages are the official LitFamily builds. Each one is published to npm under the `@litfamily` scope from its own public repository, with npm provenance that links the package to the GitHub Actions run that built it.
 
 | Product | Host | npm | Source |
 | --- | --- | --- | --- |
@@ -244,6 +249,7 @@ These seven packages are the official LitFamily builds. Each one is published to
 | LitGrok | Grok Build | [`@litfamily/litgrok`](https://www.npmjs.com/package/@litfamily/litgrok) | [wjgoarxiv/litgrok](https://github.com/wjgoarxiv/litgrok) |
 | LitMuse | Muse Code | [`@litfamily/litmuse`](https://www.npmjs.com/package/@litfamily/litmuse) | [wjgoarxiv/litmuse](https://github.com/wjgoarxiv/litmuse) |
 | LitGravity | Antigravity CLI | [`@litfamily/litgravity`](https://www.npmjs.com/package/@litfamily/litgravity) | [wjgoarxiv/litgravity](https://github.com/wjgoarxiv/litgravity) |
+| LitPi | pi, oh-my-pi | [`@litfamily/litpi`](https://www.npmjs.com/package/@litfamily/litpi) | [wjgoarxiv/litpi](https://github.com/wjgoarxiv/litpi) |
 
 To check that a copy is the official build, ask npm for its provenance. An official package prints the SLSA provenance type:
 
@@ -264,6 +270,6 @@ For a problem, follow [Support](../SUPPORT.md): include the product and host ver
 
 ## Wall of fame
 
-LitFamily grows when people pass it on. Type `lit invite @<github-id>` as a prompt, and your product records who told you about it and unlocks a special card look on your machine. In LitGrok, run `litgrok invite @<github-id>` in a terminal. Nothing is sent anywhere. To be listed here, post `invited by @<github-id>` in the pinned "Who invited you?" thread in this repository's Discussions. Inviters are added by hand.
+LitFamily grows when people pass it on. Type `lit invite @<github-id>` as a prompt, and your product records who told you about it and unlocks a special card look on your machine. In LitGrok, run `litgrok invite @<github-id>` in a terminal. LitPi does not have this command. Nothing is sent anywhere. To be listed here, post `invited by @<github-id>` in the pinned "Who invited you?" thread in this repository's Discussions. Inviters are added by hand.
 
 No one is listed yet.

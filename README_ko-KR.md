@@ -1,16 +1,16 @@
-<p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/brand/exports/litfamily-cover-motion-still.webp" /><img src="assets/brand/exports/litfamily-cover-motion.webp" width="100%" alt="LitFamily 모션 커버: 석양 모양의 LIT 상태 카드. 어두운 바다 위로 줄무늬 해가 지는 그림 앞에 큰 픽셀 글자 LITFAMILY가 있고, 위쪽에 interview, plan, work, review, done 단계 표시와 모서리의 KEEP THE WORK LIT. 문구, 해 양옆에 일곱 호스트 Claude Code, Codex CLI, Hermes Agent, OpenCode, Grok Build, Muse Code, Antigravity, 맨 아래 줄에 일곱 제품 이름이 있다." /></picture></p>
+<p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/brand/exports/litfamily-cover-motion-still.webp" /><img src="assets/brand/exports/litfamily-cover-motion.webp" width="100%" alt="LitFamily 모션 커버: 석양 모양의 LIT 상태 카드. 어두운 바다 위로 줄무늬 해가 지는 그림 앞에 큰 픽셀 글자 LITFAMILY가 있고, 위쪽에 interview, plan, work, review, done 단계 표시와 모서리의 KEEP THE WORK LIT. 문구, 해 양옆에 아홉 호스트 Claude Code, Codex CLI, Hermes Agent, OpenCode, Grok Build, Muse Code, Antigravity, pi, oh-my-pi, 맨 아래 줄에 여덟 제품 이름이 있다." /></picture></p>
 <p align="center"><a href="assets/brand/exports/litfamily-cover-motion-still.webp">정지 프레임 보기</a></p>
 
 # LitFamily
 
 **Keep the work lit.**
 
-LitFamily는 AI 코딩 에이전트가 "다 됐어요"라고 말하기 전에 자기 작업을 직접 확인하게 하고, 다음 세션이 이어서 시작할 수 있도록 기록을 남기게 합니다. 에이전트마다 하나씩 모두 일곱 가지가 있고, 쓰는 에이전트용 하나만 설치하면 됩니다.
+LitFamily는 AI 코딩 에이전트가 "다 됐어요"라고 말하기 전에 자기 작업을 직접 확인하게 하고, 다음 세션이 이어서 시작할 수 있도록 기록을 남기게 합니다. 모두 여덟 가지가 있고, 에이전트 아홉 개에서 쓸 수 있습니다. LitPi 하나가 pi와 oh-my-pi 두 곳에서 돌아가기 때문입니다. 쓰는 에이전트용 하나만 설치하면 됩니다.
 
 <p align="center">
 <img src="assets/brand/readme/badge-version.svg" alt="출시: npm" />
 <img src="assets/brand/readme/badge-license.svg" alt="MIT license" />
-<img src="assets/brand/readme/badge-family.svg" alt="Seven independent ports" />
+<img src="assets/brand/readme/badge-family.svg" alt="Eight independent ports" />
 <a href="https://doi.org/10.5281/zenodo.23964271"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.23964271.svg" alt="DOI 10.5281/zenodo.23964271" /></a>
 </p>
 
@@ -33,8 +33,9 @@ LitFamily를 쓰면 같은 요청 앞에 `lit`만 붙이면 됩니다. 에이전
 | Grok Build | `npx @litfamily/litgrok install` | [LitGrok](https://github.com/wjgoarxiv/litgrok) |
 | Muse Code | `npx @litfamily/litmuse install` | [LitMuse](https://github.com/wjgoarxiv/litmuse) |
 | Antigravity CLI (`agy`) | `npx @litfamily/litgravity install` | [LitGravity](https://github.com/wjgoarxiv/litgravity) |
+| pi, oh-my-pi | `npx @litfamily/litpi install` | [LitPi](https://github.com/wjgoarxiv/litpi) |
 
-설치 프로그램은 짧은 질문을 몇 개 하고, 질문마다 기본값을 표시해 둡니다. 먼저 보고 싶다면 `--dry-run`을 붙이세요. 무엇이 바뀌는지만 보여 주고 설치하지는 않습니다. 설치가 끝나면 에이전트를 다시 시작하세요.
+설치 프로그램은 짧은 질문을 몇 개 하고, 질문마다 기본값을 표시해 둡니다. 먼저 보고 싶다면 `--dry-run`을 붙이세요. 무엇이 바뀌는지만 보여 주고 설치하지는 않습니다. pi와 oh-my-pi를 둘 다 쓴다면 LitPi가 양쪽에 모두 넣을지, 한쪽에만 넣을지 묻습니다. 설치가 끝나면 에이전트를 다시 시작하세요.
 
 네 에이전트는 직접 해야 할 일이 하나씩 더 있습니다.
 
@@ -52,7 +53,7 @@ LitFamily를 쓰면 같은 요청 앞에 `lit`만 붙이면 됩니다. 에이전
 
 ```text
 내가 쓰는 코딩 에이전트에 맞는 LitFamily 제품을 설치해 줘.
-1. 어떤 에이전트용인지 모르겠으면 먼저 물어봐. Claude Code, Codex CLI, OpenCode, Hermes Agent, Grok Build, Muse Code, Antigravity CLI(agy) 중 하나야. 각각 맞는 제품은 LitClaude, LitCodex, LitOpenCode, LitHermes, LitGrok, LitMuse, LitGravity야.
+1. 어떤 에이전트용인지 모르겠으면 먼저 물어봐. Claude Code, Codex CLI, OpenCode, Hermes Agent, Grok Build, Muse Code, Antigravity CLI(agy), pi, oh-my-pi 중 하나야. 각각 맞는 제품은 LitClaude, LitCodex, LitOpenCode, LitHermes, LitGrok, LitMuse, LitGravity이고, pi와 oh-my-pi에는 둘 다 LitPi야.
 2. 그 제품의 GitHub README(github.com/wjgoarxiv/<소문자 제품 이름>)를 열고, 코딩 에이전트용 설치 프롬프트를 따라 해. 공식 npm 패키지 @litfamily/<소문자 제품 이름>만 써.
 3. 무엇이든 바꾸기 전에 계획을 먼저 보여 주고 내가 좋다고 할 때까지 기다려.
 4. 설치가 끝나면 그 제품의 점검 명령(doctor 또는 status)을 돌리고, 무엇을 어디에 썼는지와 에이전트를 어떻게 다시 시작해야 불러오는지 알려 줘.
@@ -79,7 +80,7 @@ lit src/dates.js의 날짜 파싱 버그를 테스트와 함께 고쳐줘
 | 오늘은 여기까지 | `handoff` | 결정한 것과 다음 할 일을 적은 파일 |
 | 돌아와서 이어 가기 | `lit now` | 어디까지 왔고 지금 무엇을 하면 되는지. `lit now detail`은 최근 세션 전체를 보여 줍니다 |
 
-세 제품은 한 단어만 다르게 씁니다. LitHermes에서는 `/lit-handoff`, LitMuse와 LitGravity에서는 `lit handoff`라고 입력하세요. [제품별 입력 방법과 큰 작업을 위한 전체 흐름](docs/reference_ko-KR.md#제품별-입력-방법)
+네 제품은 한 단어만 다르게 씁니다. LitHermes에서는 `/lit-handoff`, LitMuse, LitGravity, LitPi에서는 `lit handoff`라고 입력하세요. LitPi의 `lit now detail`은 지금 있는 프로젝트의 열린 계획을 보여 줍니다. [제품별 입력 방법과 큰 작업을 위한 전체 흐름](docs/reference_ko-KR.md#제품별-입력-방법)
 
 ## 이런 화면을 봅니다
 
@@ -114,7 +115,7 @@ lit src/dates.js의 날짜 파싱 버그를 테스트와 함께 고쳐줘
 | [출시 상태](docs/release-status.md) | 현재 버전과 출시 커밋 (영어) |
 | [마켓플레이스](docs/marketplaces.md) | LitClaude를 Claude Code 플러그인으로 설치하기, Codex 경로 (영어) |
 | [브랜드 이미지](assets/brand/README.md) | 표지, 아이콘, 소셜 카드 (영어) |
-| [기술 보고서](https://doi.org/10.5281/zenodo.24052172) | 일곱 제품이 함께 쓰는 방법. 인용할 때는 [CITATION.cff](CITATION.cff)를 쓰세요 (영어) |
+| [기술 보고서](https://doi.org/10.5281/zenodo.24052172) | 제품들이 함께 쓰는 방법. 인용할 때는 [CITATION.cff](CITATION.cff)를 쓰세요 (영어) |
 
 제품마다 안내서, 설정, 제약은 각 제품 페이지에 있습니다.
 

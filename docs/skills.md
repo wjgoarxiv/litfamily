@@ -1,12 +1,12 @@
 # Skill distribution and compatibility
 
-The catalog covers **all 361 tracked SKILL.md documents** in seven immutable product snapshots, including **313 native entries** (70 of them extension pointers), nested modes, vendor references and two test fixtures. It does not count supporting documents as additional independently installed skills. The [machine-readable inventory](skill-inventory.json) includes every source path, content hash, host, role, local Markdown reference and observed host-contract evidence; direct exports are recorded separately with their complete file closure.
+The catalog covers **all 392 tracked SKILL.md documents** in eight immutable product snapshots, including **344 native entries** (70 of them extension pointers), nested modes, vendor references and two test fixtures. It does not count supporting documents as additional independently installed skills. The [machine-readable inventory](skill-inventory.json) includes every source path, content hash, host, role, local Markdown reference and observed host-contract evidence; direct exports are recorded separately with their complete file closure.
 
 Every native contract remains associated with its original harness. A common skill name does not imply interchangeable prompts, callable tools or installation paths. Catalog classification is conservative: `host-dependent` means the native contract cannot be claimed as cross-host from a file copy; it is not a claim that every entry necessarily requires a separate executable.
 
 ## Assessed source identities and licenses
 
-Every catalog entry links to its exact file in an immutable product snapshot. All seven sources are the 2026-12-28 release commits listed in the [release status](release-status.md); all seven are published to npm. The product commit, source path and content hash preserve distinct host variants even when their skill IDs match.
+Every catalog entry links to its exact file in an immutable product snapshot. LitPi's source is its 2026-12-29 release commit and the other seven sources are the 2026-12-28 ones, as listed in the [release status](release-status.md); all eight are published to npm. The product commit, source path and content hash preserve distinct host variants even when their skill IDs match.
 
 | Product | Released version | Public release commit | Source license |
 |---|---|---|---|
@@ -17,6 +17,7 @@ Every catalog entry links to its exact file in an immutable product snapshot. Al
 | Grok Build | 1.1.21 | [40fdf659a727b99b9e6f071199ad99a62dea3d29](https://github.com/wjgoarxiv/litgrok/tree/40fdf659a727b99b9e6f071199ad99a62dea3d29) | [MIT](../licenses/grok-MIT.txt) |
 | Muse Code | 1.1.22 | [a1339ce15cb2878ce5d7fe88542c119e40fa6160](https://github.com/wjgoarxiv/litmuse/tree/a1339ce15cb2878ce5d7fe88542c119e40fa6160) | [MIT](../licenses/muse-MIT.txt) |
 | Antigravity CLI (agy) | 1.1.22 | [96facd1dd9a62f23284d53556254336ff5710c66](https://github.com/wjgoarxiv/litgravity/tree/96facd1dd9a62f23284d53556254336ff5710c66) | [MIT](../licenses/gravity-MIT.txt) |
+| pi, oh-my-pi | 0.1.1 | [f8f246282be82f2dc870a75ced804e1c05e7c19d](https://github.com/wjgoarxiv/litpi/tree/f8f246282be82f2dc870a75ced804e1c05e7c19d) | [MIT](../licenses/pi-MIT.txt) |
 
 The machine-readable product records include `sourceCommit`, `sourceUrl`, `licensePath`, `licenseSha256` and `licenseBytes`; hub verification checks the distributed license bytes and source-link consistency.
 
@@ -46,15 +47,15 @@ Universal standalone adaptation is outside this distribution scope. No runtime f
 
 Concrete examples: LitClaude skill contracts require Claude plugin discovery and command/hook context; copying a skill cannot install those surfaces. LitHermes contracts name Python plugin registration and host-owned tools. LitCodex `comment-checker` documents a product PostToolUse wrapper and an optional checker engine. LitOpenCode `start-work` relies on command routing, config hooks and the code-owned lifecycle; copying its text cannot switch agents. Grok `lit-scientific-visualization` is now a pointer stub: the full skill and its vendored scientific-visualization source moved together to the `figures` extension, so copying the stub copies no figure engine.
 
-LitMuse skill contracts use Muse plugin discovery and capability approvals; LitGravity contracts use agy plugin discovery, PreInvocation routing and host-owned tools. Neither ships an engine runtime any more; the document, figure and film engines left with the extensions, and each extension sets up its own. Neither is a standalone cross-host export.
+LitMuse skill contracts use Muse plugin discovery and capability approvals; LitGravity contracts use agy plugin discovery, PreInvocation routing and host-owned tools. Neither ships an engine runtime any more; the document, figure and film engines left with the extensions, and each extension sets up its own. Neither is a standalone cross-host export. LitPi's skills need its extension in pi or oh-my-pi: it reads the `lit` words, opens the matching skill and guards a running plan.
 
 ## Complete native catalog
 
 `Native product` below means the original product distribution is the supported path. `Standalone Grok` identifies only the verified matching-host export.
 
-On 2026-11-10 the content-production skills moved to the separate [wjgoarxiv-skills](https://github.com/wjgoarxiv/wjgoarxiv-skills) extension repository: `lit-docx` (Word documents) to the `documents` family, `lit-pptx` (PowerPoint decks) to `decks`, `lit-diagram-drawer`, `lit-schematic` and `lit-scientific-visualization` to `figures`, `lit-typographic-motion` and `readme-studio` to `video-covers`, and `frontend-ui-ux` and `visual-qa` to `design`. Every product keeps a same-name pointer stub for each of the nine, so the old routes still answer: the agent offers the extension with one y/N question and installs it on a yes; those rows read `Pointer to the … extension` below. The inventory marks them `extension-pointer` and names the family. `lit-xlsx` (Excel workbooks) lives in the `sheets` family; LitClaude has kept a pointer for it since that move, and since the 2026-12-17 releases every other product keeps one too.
+On 2026-11-10 the content-production skills moved to the separate [wjgoarxiv-skills](https://github.com/wjgoarxiv/wjgoarxiv-skills) extension repository: `lit-docx` (Word documents) to the `documents` family, `lit-pptx` (PowerPoint decks) to `decks`, `lit-diagram-drawer`, `lit-schematic` and `lit-scientific-visualization` to `figures`, `lit-typographic-motion` and `readme-studio` to `video-covers`, and `frontend-ui-ux` and `visual-qa` to `design`. Every product except LitPi keeps a same-name pointer stub for each of the nine, so the old routes still answer: the agent offers the extension with one y/N question and installs it on a yes; those rows read `Pointer to the … extension` below. The inventory marks them `extension-pointer` and names the family. `lit-xlsx` (Excel workbooks) lives in the `sheets` family; LitClaude has kept a pointer for it since that move, and since the 2026-12-17 releases every other product except LitPi keeps one too. LitPi has one skill for all of them, `litpi-extras`, which asks the same y/N question.
 
-The core stays in every product: the `lit` route, planning, execution, review, research, goals, handoffs, `lit-humanizer` for English and Korean prose revision, and the rest of the workflow skills. `lit-adhd` answers where things stand and what to do now: `lit now` and `lit adhd` are the same command, and `lit-rewind` remains an alias. The 2026-12-26 releases removed `lit recap` and the map it drew. Since the 2026-11-09 releases, `ultra-brainstorm`, wide ideation that fans out cheap idea agents and returns a judged short list, has joined all seven products, and `lit-team`, which turns the session into the orchestrator of a parallel team, joins LitHermes and LitOpenCode.
+The core stays in every product (in LitPi its skill names begin with `litpi-`): the `lit` route, planning, execution, review, research, goals, handoffs, `lit-humanizer` for English and Korean prose revision, and the rest of the workflow skills. `lit-adhd` answers where things stand and what to do now: `lit now` and `lit adhd` are the same command, and `lit-rewind` remains an alias. The 2026-12-26 releases removed `lit recap` and the map it drew. Since the 2026-11-09 releases, `ultra-brainstorm`, wide ideation that fans out cheap idea agents and returns a judged short list, has joined the other seven products (LitPi has `litpi-brainstorm`), and `lit-team`, which turns the session into the orchestrator of a parallel team, joins LitHermes and LitOpenCode.
 
 ### Claude Code — 1.1.20
 
@@ -479,3 +480,41 @@ The `lit-humanizer` row is the standalone export described above, copied from th
 | `ultra-brainstorm` | Native product | [plugin/skills/ultra-brainstorm/SKILL.md](https://github.com/wjgoarxiv/litgravity/blob/96facd1dd9a62f23284d53556254336ff5710c66/plugin/skills/ultra-brainstorm/SKILL.md) |
 | `visual-qa` | Pointer to the `design` extension | [plugin/skills/visual-qa/SKILL.md](https://github.com/wjgoarxiv/litgravity/blob/96facd1dd9a62f23284d53556254336ff5710c66/plugin/skills/visual-qa/SKILL.md) |
 | `wikify` | Native product | [plugin/skills/wikify/SKILL.md](https://github.com/wjgoarxiv/litgravity/blob/96facd1dd9a62f23284d53556254336ff5710c66/plugin/skills/wikify/SKILL.md) |
+
+### pi and oh-my-pi — 0.1.1
+
+31 native entries, 0 of them extension pointers; 0 supporting skill documents.
+
+| Skill | Distribution | Source path |
+|---|---|---|
+| `litpi-autoconference` | Native product | [skills/litpi-autoconference/SKILL.md](https://github.com/wjgoarxiv/litpi/blob/f8f246282be82f2dc870a75ced804e1c05e7c19d/skills/litpi-autoconference/SKILL.md) |
+| `litpi-autoresearch` | Native product | [skills/litpi-autoresearch/SKILL.md](https://github.com/wjgoarxiv/litpi/blob/f8f246282be82f2dc870a75ced804e1c05e7c19d/skills/litpi-autoresearch/SKILL.md) |
+| `litpi-brainstorm` | Native product | [skills/litpi-brainstorm/SKILL.md](https://github.com/wjgoarxiv/litpi/blob/f8f246282be82f2dc870a75ced804e1c05e7c19d/skills/litpi-brainstorm/SKILL.md) |
+| `litpi-browser` | Native product | [skills/litpi-browser/SKILL.md](https://github.com/wjgoarxiv/litpi/blob/f8f246282be82f2dc870a75ced804e1c05e7c19d/skills/litpi-browser/SKILL.md) |
+| `litpi-burnoff` | Native product | [skills/litpi-burnoff/SKILL.md](https://github.com/wjgoarxiv/litpi/blob/f8f246282be82f2dc870a75ced804e1c05e7c19d/skills/litpi-burnoff/SKILL.md) |
+| `litpi-code` | Native product | [skills/litpi-code/SKILL.md](https://github.com/wjgoarxiv/litpi/blob/f8f246282be82f2dc870a75ced804e1c05e7c19d/skills/litpi-code/SKILL.md) |
+| `litpi-comments` | Native product | [skills/litpi-comments/SKILL.md](https://github.com/wjgoarxiv/litpi/blob/f8f246282be82f2dc870a75ced804e1c05e7c19d/skills/litpi-comments/SKILL.md) |
+| `litpi-commit` | Native product | [skills/litpi-commit/SKILL.md](https://github.com/wjgoarxiv/litpi/blob/f8f246282be82f2dc870a75ced804e1c05e7c19d/skills/litpi-commit/SKILL.md) |
+| `litpi-comprehend` | Native product | [skills/litpi-comprehend/SKILL.md](https://github.com/wjgoarxiv/litpi/blob/f8f246282be82f2dc870a75ced804e1c05e7c19d/skills/litpi-comprehend/SKILL.md) |
+| `litpi-crucible` | Native product | [skills/litpi-crucible/SKILL.md](https://github.com/wjgoarxiv/litpi/blob/f8f246282be82f2dc870a75ced804e1c05e7c19d/skills/litpi-crucible/SKILL.md) |
+| `litpi-debug` | Native product | [skills/litpi-debug/SKILL.md](https://github.com/wjgoarxiv/litpi/blob/f8f246282be82f2dc870a75ced804e1c05e7c19d/skills/litpi-debug/SKILL.md) |
+| `litpi-extras` | Native product | [skills/litpi-extras/SKILL.md](https://github.com/wjgoarxiv/litpi/blob/f8f246282be82f2dc870a75ced804e1c05e7c19d/skills/litpi-extras/SKILL.md) |
+| `litpi-fetch` | Native product | [skills/litpi-fetch/SKILL.md](https://github.com/wjgoarxiv/litpi/blob/f8f246282be82f2dc870a75ced804e1c05e7c19d/skills/litpi-fetch/SKILL.md) |
+| `litpi-goal` | Native product | [skills/litpi-goal/SKILL.md](https://github.com/wjgoarxiv/litpi/blob/f8f246282be82f2dc870a75ced804e1c05e7c19d/skills/litpi-goal/SKILL.md) |
+| `litpi-handoff` | Native product | [skills/litpi-handoff/SKILL.md](https://github.com/wjgoarxiv/litpi/blob/f8f246282be82f2dc870a75ced804e1c05e7c19d/skills/litpi-handoff/SKILL.md) |
+| `litpi-hijack` | Native product | [skills/litpi-hijack/SKILL.md](https://github.com/wjgoarxiv/litpi/blob/f8f246282be82f2dc870a75ced804e1c05e7c19d/skills/litpi-hijack/SKILL.md) |
+| `litpi-humanizer` | Native product | [skills/litpi-humanizer/SKILL.md](https://github.com/wjgoarxiv/litpi/blob/f8f246282be82f2dc870a75ced804e1c05e7c19d/skills/litpi-humanizer/SKILL.md) |
+| `litpi-init` | Native product | [skills/litpi-init/SKILL.md](https://github.com/wjgoarxiv/litpi/blob/f8f246282be82f2dc870a75ced804e1c05e7c19d/skills/litpi-init/SKILL.md) |
+| `litpi-interview` | Native product | [skills/litpi-interview/SKILL.md](https://github.com/wjgoarxiv/litpi/blob/f8f246282be82f2dc870a75ced804e1c05e7c19d/skills/litpi-interview/SKILL.md) |
+| `litpi-loop` | Native product | [skills/litpi-loop/SKILL.md](https://github.com/wjgoarxiv/litpi/blob/f8f246282be82f2dc870a75ced804e1c05e7c19d/skills/litpi-loop/SKILL.md) |
+| `litpi-lsp` | Native product | [skills/litpi-lsp/SKILL.md](https://github.com/wjgoarxiv/litpi/blob/f8f246282be82f2dc870a75ced804e1c05e7c19d/skills/litpi-lsp/SKILL.md) |
+| `litpi-now` | Native product | [skills/litpi-now/SKILL.md](https://github.com/wjgoarxiv/litpi/blob/f8f246282be82f2dc870a75ced804e1c05e7c19d/skills/litpi-now/SKILL.md) |
+| `litpi-plan` | Native product | [skills/litpi-plan/SKILL.md](https://github.com/wjgoarxiv/litpi/blob/f8f246282be82f2dc870a75ced804e1c05e7c19d/skills/litpi-plan/SKILL.md) |
+| `litpi-refactor` | Native product | [skills/litpi-refactor/SKILL.md](https://github.com/wjgoarxiv/litpi/blob/f8f246282be82f2dc870a75ced804e1c05e7c19d/skills/litpi-refactor/SKILL.md) |
+| `litpi-research` | Native product | [skills/litpi-research/SKILL.md](https://github.com/wjgoarxiv/litpi/blob/f8f246282be82f2dc870a75ced804e1c05e7c19d/skills/litpi-research/SKILL.md) |
+| `litpi-review` | Native product | [skills/litpi-review/SKILL.md](https://github.com/wjgoarxiv/litpi/blob/f8f246282be82f2dc870a75ced804e1c05e7c19d/skills/litpi-review/SKILL.md) |
+| `litpi-rules` | Native product | [skills/litpi-rules/SKILL.md](https://github.com/wjgoarxiv/litpi/blob/f8f246282be82f2dc870a75ced804e1c05e7c19d/skills/litpi-rules/SKILL.md) |
+| `litpi-start-work` | Native product | [skills/litpi-start-work/SKILL.md](https://github.com/wjgoarxiv/litpi/blob/f8f246282be82f2dc870a75ced804e1c05e7c19d/skills/litpi-start-work/SKILL.md) |
+| `litpi-structural-search` | Native product | [skills/litpi-structural-search/SKILL.md](https://github.com/wjgoarxiv/litpi/blob/f8f246282be82f2dc870a75ced804e1c05e7c19d/skills/litpi-structural-search/SKILL.md) |
+| `litpi-team` | Native product | [skills/litpi-team/SKILL.md](https://github.com/wjgoarxiv/litpi/blob/f8f246282be82f2dc870a75ced804e1c05e7c19d/skills/litpi-team/SKILL.md) |
+| `litpi-wiki` | Native product | [skills/litpi-wiki/SKILL.md](https://github.com/wjgoarxiv/litpi/blob/f8f246282be82f2dc870a75ced804e1c05e7c19d/skills/litpi-wiki/SKILL.md) |

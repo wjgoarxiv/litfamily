@@ -1,16 +1,16 @@
-<p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/brand/exports/litfamily-cover-motion-still.webp" /><img src="assets/brand/exports/litfamily-cover-motion.webp" width="100%" alt="LitFamily motion cover: a LIT status card in the sunset look. The word LITFAMILY in large pixel letters over a striped setting sun on a dark sea, the stage path interview, plan, work, review, done at the top, KEEP THE WORK LIT. in the corner, the seven hosts Claude Code, Codex CLI, Hermes Agent, OpenCode, Grok Build, Muse Code and Antigravity listed on either side of the sun, and the seven product names along the bottom row." /></picture></p>
+<p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/brand/exports/litfamily-cover-motion-still.webp" /><img src="assets/brand/exports/litfamily-cover-motion.webp" width="100%" alt="LitFamily motion cover: a LIT status card in the sunset look. The word LITFAMILY in large pixel letters over a striped setting sun on a dark sea, the stage path interview, plan, work, review, done at the top, KEEP THE WORK LIT. in the corner, the nine hosts Claude Code, Codex CLI, Hermes Agent, OpenCode, Grok Build, Muse Code, Antigravity, pi and oh-my-pi listed on either side of the sun, and the eight product names along the bottom row." /></picture></p>
 <p align="center"><a href="assets/brand/exports/litfamily-cover-motion-still.webp">View the still frame</a></p>
 
 # LitFamily
 
 **Keep the work lit.**
 
-LitFamily makes AI coding agents check their own work before they say "done", and leave a note so the next session starts where this one stopped. It comes in seven versions, one for each agent. You install only the one you use.
+LitFamily makes AI coding agents check their own work before they say "done", and leave a note so the next session starts where this one stopped. It comes in eight versions for nine agents, because LitPi works in both pi and oh-my-pi. You install only the one you use.
 
 <p align="center">
 <img src="assets/brand/readme/badge-version.svg" alt="Release: npm" />
 <img src="assets/brand/readme/badge-license.svg" alt="MIT license" />
-<img src="assets/brand/readme/badge-family.svg" alt="Seven independent ports" />
+<img src="assets/brand/readme/badge-family.svg" alt="Eight independent ports" />
 <a href="https://doi.org/10.5281/zenodo.23964271"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.23964271.svg" alt="DOI 10.5281/zenodo.23964271" /></a>
 </p>
 
@@ -33,8 +33,9 @@ Find the agent you already use and run its line in a terminal. You need Node.js 
 | Grok Build | `npx @litfamily/litgrok install` | [LitGrok](https://github.com/wjgoarxiv/litgrok) |
 | Muse Code | `npx @litfamily/litmuse install` | [LitMuse](https://github.com/wjgoarxiv/litmuse) |
 | Antigravity CLI (`agy`) | `npx @litfamily/litgravity install` | [LitGravity](https://github.com/wjgoarxiv/litgravity) |
+| pi, oh-my-pi | `npx @litfamily/litpi install` | [LitPi](https://github.com/wjgoarxiv/litpi) |
 
-The installer asks a few short questions and marks a default for each. To look first, add `--dry-run`: it shows what would change and installs nothing. Restart your agent when it is done.
+The installer asks a few short questions and marks a default for each. To look first, add `--dry-run`: it shows what would change and installs nothing. If you have both pi and oh-my-pi, LitPi asks whether to go into both or only one. Restart your agent when it is done.
 
 Four agents need one more step from you:
 
@@ -52,7 +53,7 @@ Paste this into the agent you already use. It shows you its plan and waits for y
 
 ```text
 Install the LitFamily product that matches the coding agent I use.
-1. Ask me which agent I want it for if you can't tell: Claude Code, Codex CLI, OpenCode, Hermes Agent, Grok Build, Muse Code or Antigravity CLI (agy). The matching products are LitClaude, LitCodex, LitOpenCode, LitHermes, LitGrok, LitMuse and LitGravity.
+1. Ask me which agent I want it for if you can't tell: Claude Code, Codex CLI, OpenCode, Hermes Agent, Grok Build, Muse Code, Antigravity CLI (agy), pi or oh-my-pi. The matching products are LitClaude, LitCodex, LitOpenCode, LitHermes, LitGrok, LitMuse, LitGravity, and LitPi for both pi and oh-my-pi.
 2. Open that product's README on GitHub (github.com/wjgoarxiv/<product name in lower case>) and follow the install prompt it gives for coding agents. Use only the official npm package @litfamily/<product name in lower case>.
 3. Before you change anything, show me your plan and wait for my yes.
 4. When it is installed, run the product's own check (doctor or status), tell me what was written and where, and tell me how to restart my agent so it loads.
@@ -79,7 +80,7 @@ These four are enough for most days, and they mean the same thing in every produ
 | Stop for now | `handoff` | Decisions and the next step, saved to a file |
 | Come back | `lit now` | Where things stand and what you do now. `lit now detail` opens the board of all your recent sessions |
 
-One word is spelled differently in three products: type `/lit-handoff` in LitHermes, and `lit handoff` in LitMuse and LitGravity. [The words in each product, and the full workflow for bigger jobs](docs/reference.md#the-words-in-each-product)
+One word is spelled differently in four products: type `/lit-handoff` in LitHermes, and `lit handoff` in LitMuse, LitGravity and LitPi. In LitPi, `lit now detail` shows the open plans of the project you are in. [The words in each product, and the full workflow for bigger jobs](docs/reference.md#the-words-in-each-product)
 
 ## What you see
 
@@ -114,7 +115,7 @@ Slides, Word reports, Excel workbooks, figures, web pages and short films come f
 | [Release status](docs/release-status.md) | Current versions and release commits |
 | [Marketplaces](docs/marketplaces.md) | Installing LitClaude as a Claude Code plugin, and the Codex route |
 | [Brand artwork](assets/brand/README.md) | Covers, icons and social cards |
-| [Technical report](https://doi.org/10.5281/zenodo.24052172) | The method the seven products share; cite with [CITATION.cff](CITATION.cff) |
+| [Technical report](https://doi.org/10.5281/zenodo.24052172) | The method the products share; cite with [CITATION.cff](CITATION.cff) |
 
 Each product page has its own guide, settings and limits.
 
