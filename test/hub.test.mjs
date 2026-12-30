@@ -23,8 +23,8 @@ test('the standalone Grok export pins the LitGrok humanizer final public release
   const inventory = JSON.parse(await readFile(new URL('../docs/skill-inventory.json', import.meta.url), 'utf8'));
   const entry = inventory.exports.find((item) => item.id === 'lit-humanizer');
   assert.equal(entry.product, 'grok');
-  assert.equal(entry.sourceVersion, '1.1.21');
-  assert.equal(entry.sourceCommit, '40fdf659a727b99b9e6f071199ad99a62dea3d29');
+  assert.equal(entry.sourceVersion, '1.1.22');
+  assert.equal(entry.sourceCommit, 'e56e6211b7562289892bbc0448885af3e3018e6f');
   assert.equal(entry.sourcePath, '.grok/skills/lit-humanizer');
   assert.equal(entry.destinationPath, 'skills/grok/lit-humanizer');
   assert.equal(entry.files.length, 74);
@@ -33,20 +33,20 @@ test('the standalone Grok export pins the LitGrok humanizer final public release
 test('the hub binds the 2026-12-28 and 2026-12-29 public release commits', async () => {
   const release = {
   "claude": {
-    "version": "1.1.21",
-    "sourceCommit": "fc5996dba867adc221812a94ed428ea22638a392",
+    "version": "1.1.22",
+    "sourceCommit": "9fb68534a0677cbdb98e569fa9aca12068bddc25",
     "repository": "https://github.com/wjgoarxiv/litclaude",
     "name": "LitClaude"
   },
   "hermes": {
-    "version": "1.1.24",
-    "sourceCommit": "469e8ed7d805f46b357b2bedf27eba6d61c69824",
+    "version": "1.1.25",
+    "sourceCommit": "5bba1d7ffd83ceff8c6d5122771ecf737602c8c7",
     "repository": "https://github.com/wjgoarxiv/lithermes",
     "name": "LitHermes"
   },
   "codex": {
-    "version": "1.1.23",
-    "sourceCommit": "1525cfe0776700ab256696d083f1c6ee33c15398",
+    "version": "1.1.24",
+    "sourceCommit": "fcca4e70e45c9b38178c686818bb5518b18badc4",
     "repository": "https://github.com/wjgoarxiv/litcodex",
     "name": "LitCodex"
   },
@@ -57,26 +57,26 @@ test('the hub binds the 2026-12-28 and 2026-12-29 public release commits', async
     "name": "LitOpenCode"
   },
   "grok": {
-    "version": "1.1.21",
-    "sourceCommit": "40fdf659a727b99b9e6f071199ad99a62dea3d29",
+    "version": "1.1.22",
+    "sourceCommit": "e56e6211b7562289892bbc0448885af3e3018e6f",
     "repository": "https://github.com/wjgoarxiv/litgrok",
     "name": "LitGrok"
   },
   "muse": {
-    "version": "1.1.22",
-    "sourceCommit": "a1339ce15cb2878ce5d7fe88542c119e40fa6160",
+    "version": "1.1.23",
+    "sourceCommit": "bfdf4b934c4af24129c079bff9863497fc8c7952",
     "repository": "https://github.com/wjgoarxiv/litmuse",
     "name": "LitMuse"
   },
   "gravity": {
-    "version": "1.1.22",
-    "sourceCommit": "96facd1dd9a62f23284d53556254336ff5710c66",
+    "version": "1.1.23",
+    "sourceCommit": "fc547318632f0ca7f937ee78fc7a846590874e1d",
     "repository": "https://github.com/wjgoarxiv/litgravity",
     "name": "LitGravity"
   },
   "pi": {
-    "version": "0.1.5",
-    "sourceCommit": "0ceb37c2ed7b7a2ed51efc8e9e43cb95eaae9d26",
+    "version": "0.1.6",
+    "sourceCommit": "4ea3616f0ee17dc40729ec2b359d45e9621476be",
     "repository": "https://github.com/wjgoarxiv/litpi",
     "name": "LitPi"
   }
@@ -260,8 +260,8 @@ test('new member installation and native registration remain host-specific', asy
 });
 
 test('the catalog pins the 2026-12-28 and 2026-12-29 releases and the brand gallery installs the same ones', async () => {
-  const catalogued = { claude: '1.1.21', hermes: '1.1.24', codex: '1.1.23', opencode: '1.1.24', grok: '1.1.21', muse: '1.1.22', gravity: '1.1.22', pi: '0.1.5' };
-  const current = { claude: '1.1.21', hermes: '1.1.24', codex: '1.1.23', opencode: '1.1.24', grok: '1.1.21', muse: '1.1.22', gravity: '1.1.22', pi: '0.1.5' };
+  const catalogued = { claude: '1.1.22', hermes: '1.1.25', codex: '1.1.24', opencode: '1.1.24', grok: '1.1.22', muse: '1.1.23', gravity: '1.1.23', pi: '0.1.6' };
+  const current = { claude: '1.1.22', hermes: '1.1.25', codex: '1.1.24', opencode: '1.1.24', grok: '1.1.22', muse: '1.1.23', gravity: '1.1.23', pi: '0.1.6' };
   const inventory = JSON.parse(await readFile(new URL('../docs/skill-inventory.json', import.meta.url), 'utf8'));
   assert.equal(inventory.state, 'released');
   for (const product of inventory.products) {
