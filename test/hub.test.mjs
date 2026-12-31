@@ -285,6 +285,118 @@ test('both READMEs install every product without a version pin', async () => {
   }
 });
 
+const products = ['LitClaude', 'LitCodex', 'LitOpenCode', 'LitHermes', 'LitGrok', 'LitMuse', 'LitGravity', 'LitPi'];
+const pageOf = (name) => readFile(new URL(`../${name}`, import.meta.url), 'utf8');
+// The part under a heading, up to the next heading of the same or a higher level.
+const section = (text, heading) => {
+  const level = heading.indexOf(' ');
+  const at = `\n${text}`.indexOf(`\n${heading}\n`);
+  assert.ok(at >= 0, `no heading ${heading}`);
+  const rest = text.slice(at + heading.length);
+  const end = rest.search(new RegExp(`\\n#{1,${level}} `, 'u'));
+  return end < 0 ? rest : rest.slice(0, end);
+};
+const withoutFences = (text) => text.replaceAll(/^```[\s\S]*?^```$/gmu, '');
+const tableRows = (text) => withoutFences(text).split('\n').filter((line) => line.startsWith('| '));
+const cells = (row) => row.slice(1, -1).split(/(?<!\\)\|/u).map((cell) => cell.trim());
+// The anchors GitHub gives the headings of a page.
+const anchors = (text) => new Set([
+  ...[...withoutFences(text).matchAll(/^#{1,6} (.+)$/gmu)].map((match) => match[1].toLowerCase().replaceAll(/[^\p{L}\p{N}\s_-]/gu, '').replaceAll(' ', '-')),
+  ...[...text.matchAll(/<a id="([^"]+)"/gu)].map((match) => match[1]),
+]);
+
+test('a visitor picks an agent in one narrow table and finds the install line and the next step of that agent', async () => {
+  for (const [name, pick, install, then] of [['README.md', '## Pick yours', '## Install', '**Then:**'], ['README_ko-KR.md', '## 내 에이전트 고르기', '## 설치', '**그다음:**']]) {
+    const text = await pageOf(name);
+    assert.equal(withoutFences(text).match(/^## .+$/mu)[0], pick, `${name} starts with the choice`);
+    const rows = tableRows(section(text, pick)).slice(2);
+    assert.equal(rows.length, 8, `${name}: one row per product`);
+    const blocks = section(text, install);
+    rows.forEach((row, index) => {
+      const slug = products[index].toLowerCase();
+      const [agent, product, jump, ...more] = cells(row);
+      assert.deepEqual(more, [], `${name}: at most three columns`);
+      assert.equal(product, `[${products[index]}](https://github.com/wjgoarxiv/${slug})`);
+      const heading = [...blocks.matchAll(/^### .+$/gmu)].map((match) => match[0]).find((line) => line.endsWith(`: ${products[index]}`));
+      assert.ok(heading?.includes(agent.split(',')[0]), `${name}: install block for ${agent}`);
+      const [anchor] = anchors(heading);
+      assert.ok(jump.endsWith(`](#${anchor})`), `${name}: ${products[index]} jumps to its block`);
+      const block = section(text, heading);
+      assert.ok(block.includes(`\`\`\`sh\nnpx @litfamily/${slug} install\n\`\`\``), `${name}: ${products[index]} install line`);
+      assert.ok(block.includes(then), `${name}: ${products[index]} says what to do next`);
+    });
+    // What only the user can do, where leaving it out leaves the product off.
+    for (const [product, word] of [['LitCodex', /hooks|훅/u], ['LitGrok', /`\/hooks-trust`/u], ['LitMuse', /`y`[\s\S]*Enter/u], ['LitGravity', /`y`[\s\S]*Enter/u]]) {
+      const heading = [...blocks.matchAll(/^### .+$/gmu)].map((match) => match[0]).find((line) => line.endsWith(`: ${product}`));
+      assert.match(section(text, heading), word, `${name}: ${product} names the approval`);
+    }
+    for (const word of ['--dry-run', 'uninstall']) assert.ok(blocks.indexOf(word) > 0 && blocks.indexOf(word) < blocks.indexOf('\n### '), `${name}: ${word} stands before the install lines`);
+  }
+});
+
+test('the comparison answers every question for all eight products, each with a source, a version and a date', async () => {
+  const inventory = JSON.parse(await pageOf('docs/skill-inventory.json'));
+  const read = async (name, compare, stop, header) => {
+    const text = await pageOf(name);
+    const questions = [...section(text, compare).split(/^### /mu).slice(1), section(text, stop)];
+    for (const question of questions) assert.ok(question.includes(`\n${header}\n`), `${name}: ${question.slice(0, 60)}`);
+    return questions.map((question) => tableRows(question).slice(2));
+  };
+  const english = await read('docs/reference.md', '## Compare the products', '### What do you type to stop for now?', '| Product | Answer |');
+  const korean = await read('docs/reference_ko-KR.md', '## 제품 비교', '### 멈출 때는 무엇을 입력하나요?', '| 제품 | 답 |');
+  assert.equal(english.length, 9, 'questions in English');
+  const releases = {};
+  const sources = (tables) => tables.map((rows) => {
+    assert.deepEqual(rows.map((row) => cells(row)[0]), products);
+    return rows.map((row) => {
+      const [product, answer, ...more] = cells(row);
+      assert.deepEqual(more, []);
+      const match = answer.match(/^(.+)<br \/><sub>\[(\d+\.\d+\.\d+)\]\(https:\/\/github\.com\/wjgoarxiv\/([a-z]+)\/(?:blob|tree)\/([a-f0-9]{40})\/([^)]+)\) · (\d{4}-\d{2}-\d{2})<\/sub>$/u);
+      assert.ok(match, `no source, version or date: ${row}`);
+      const [, words, version, repository, commit, , date] = match;
+      assert.doesNotMatch(words, /\bpartly\b|\bpartial\b|일부|부분적/iu, `say the condition: ${words}`);
+      assert.equal(repository, product.toLowerCase());
+      releases[product] ??= `${version} ${commit}`;
+      assert.equal(`${version} ${commit}`, releases[product], `${product} is read from one release`);
+      assert.ok(!Number.isNaN(Date.parse(date)));
+      // A newer release in the catalog asks for a new look at every answer.
+      const known = inventory.products.find((entry) => `lit${entry.id}` === repository).version;
+      assert.ok(version.localeCompare(known, 'en', { numeric: true }) >= 0, `${product}: the comparison is older than the catalog (${version}, ${known})`);
+      return `${product} ${answer.slice(answer.indexOf('<sub>'))}`;
+    });
+  });
+  assert.deepEqual(sources(korean), sources(english), 'both languages link the same lines');
+});
+
+test('links between the hub pages reach a heading, and the old anchors stay', async () => {
+  const pages = ['README.md', 'README_ko-KR.md', 'docs/reference.md', 'docs/reference_ko-KR.md', 'docs/skills.md', 'TRADEMARK.md', 'assets/brand/README.md'];
+  for (const name of pages) {
+    for (const reference of documentReferences(await pageOf(name), true)) {
+      if (/^[a-z]+:/iu.test(reference) || !reference.includes('#')) continue;
+      const [file, anchor] = reference.split('#');
+      const target = file ? path.posix.join(path.posix.dirname(name), file) : name;
+      assert.ok(anchors(await pageOf(target)).has(decodeURIComponent(anchor)), `${name} links ${reference}`);
+    }
+  }
+  for (const [name, old] of [
+    ['README.md', ['install', 'pick-yours', 'first-use', 'what-you-see', 'extensions', 'learn-more']],
+    ['README_ko-KR.md', ['내-에이전트-고르기', '처음-써-보기', '이런-화면을-봅니다', '확장', '더-알아보기']],
+    ['docs/reference.md', ['installing', 'the-words-in-each-product', 'long-runs', 'screens', 'made-with-the-extension-pack', 'product-covers', 'official-packages']],
+    ['docs/reference_ko-KR.md', ['설치-자세히', '제품별-입력-방법', '긴-작업', '화면', '확장-묶음으로-만든-파일', '제품-표지', '공식-패키지']],
+  ]) for (const anchor of old) assert.ok(anchors(await pageOf(name)).has(anchor), `${name} keeps #${anchor}`);
+});
+
+test('tables fit a phone: three columns at most, and no long unbroken command in a cell', async () => {
+  for (const name of ['README.md', 'README_ko-KR.md', 'docs/reference.md', 'docs/reference_ko-KR.md']) {
+    for (const row of tableRows(await pageOf(name))) {
+      assert.ok(cells(row).length <= 3, `${name}: ${row.slice(0, 80)}`);
+      for (const [, code] of row.matchAll(/`([^`]+)`/gu)) {
+        assert.ok(code.split(/[\s-]/u).every((word) => word.length <= 20), `${name}: put \`${code}\` in a code block`);
+      }
+    }
+  }
+});
+
 test('no page still counts the family as seven', async () => {
   const pages = ['README.md', 'README_ko-KR.md', 'docs/reference.md', 'docs/reference_ko-KR.md', 'docs/skills.md', 'docs/release-status.md', 'docs/marketplaces.md', 'assets/brand/README.md', 'assets/brand/gallery.html', 'TRADEMARK.md', 'PRIVACY.md', 'CONTRIBUTING.md'];
   for (const name of pages) {

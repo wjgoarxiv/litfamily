@@ -2,6 +2,7 @@
 
 The [README](../README.md) covers choosing a product and the first request. This page holds the rest. For one product's settings and limits, open that product's own page. In Korean: [한국어](reference_ko-KR.md).
 
+- [Compare the products](#compare-the-products)
 - [Installing](#installing)
 - [The words in each product](#the-words-in-each-product)
 - [The full workflow](#the-full-workflow)
@@ -17,20 +18,129 @@ The [README](../README.md) covers choosing a product and the first request. This
 - [Troubleshooting](#troubleshooting)
 - [Wall of fame](#wall-of-fame)
 
+## Compare the products
+
+One table per question. Under each answer stands the version it was read from, with a link to the lines in that version, and the day of the check. A later release may answer differently.
+
+### What does it need?
+
+Every product needs its agent and Node.js with npm. LitClaude states no lowest Node.js version.
+
+| Product | Answer |
+| --- | --- |
+| LitClaude | Node.js and Claude Code<br /><sub>[1.1.26](https://github.com/wjgoarxiv/litclaude/blob/e9bc9e6aed28576c3f92b4a21b950e97aaacb1d1/README.md?plain=1#L31) · 2026-12-31</sub> |
+| LitCodex | Node.js 22 or later<br /><sub>[1.1.29](https://github.com/wjgoarxiv/litcodex/blob/54071a1e61a8ddb51a8addf84b3ce495bf4e80ab/README.md?plain=1#L36) · 2026-12-31</sub> |
+| LitOpenCode | Node.js 18 or later, and OpenCode 1.18.29 or later or OpenCode 2<br /><sub>[1.1.24](https://github.com/wjgoarxiv/litopencode/blob/d3fd153142bd33ffe6a11bc18519b296428502a6/package.json#L29-L30) · 2026-12-31</sub> |
+| LitHermes | Node.js 18 or later and Hermes Agent 0.21.3 or later<br /><sub>[1.1.25](https://github.com/wjgoarxiv/lithermes/blob/5bba1d7ffd83ceff8c6d5122771ecf737602c8c7/README.md?plain=1#L26) · 2026-12-31</sub> |
+| LitGrok | Node.js 18 or later, and a project with a Git root<br /><sub>[1.1.24](https://github.com/wjgoarxiv/litgrok/blob/ebe7b5dbaef6b52948b9373ebd9c6d59ec63e447/package.json#L22) · 2026-12-31</sub> |
+| LitMuse | Node.js 20 or later<br /><sub>[1.1.23](https://github.com/wjgoarxiv/litmuse/blob/bfdf4b934c4af24129c079bff9863497fc8c7952/README.md?plain=1#L31) · 2026-12-31</sub> |
+| LitGravity | Node.js 20 or later<br /><sub>[1.1.27](https://github.com/wjgoarxiv/litgravity/blob/3d14dcca0faf9c5ca0a96ef739d41db4131c8196/README.md?plain=1#L32) · 2026-12-31</sub> |
+| LitPi | Node.js 22.19 or later, git and bash<br /><sub>[0.1.9](https://github.com/wjgoarxiv/litpi/blob/949b65f9b0651773aa930a034b06677c796061ed/README.md?plain=1#L54) · 2026-12-31</sub> |
+
+### What do you do after the install?
+
+| Product | Answer |
+| --- | --- |
+| LitClaude | Quit Claude Code and start it again<br /><sub>[1.1.26](https://github.com/wjgoarxiv/litclaude/blob/e9bc9e6aed28576c3f92b4a21b950e97aaacb1d1/README.md?plain=1#L39-L40) · 2026-12-31</sub> |
+| LitCodex | Restart Codex and approve the hooks. Until then `lit` does nothing<br /><sub>[1.1.29](https://github.com/wjgoarxiv/litcodex/blob/54071a1e61a8ddb51a8addf84b3ce495bf4e80ab/README.md?plain=1#L48) · 2026-12-31</sub> |
+| LitOpenCode | Restart OpenCode. It opens on `lit-loop`<br /><sub>[1.1.24](https://github.com/wjgoarxiv/litopencode/blob/d3fd153142bd33ffe6a11bc18519b296428502a6/src/agents/registry.ts#L405) · 2026-12-31</sub> |
+| LitHermes | Restart the Hermes CLI and any running gateway<br /><sub>[1.1.25](https://github.com/wjgoarxiv/lithermes/blob/5bba1d7ffd83ceff8c6d5122771ecf737602c8c7/README.md?plain=1#L32) · 2026-12-31</sub> |
+| LitGrok | Restart Grok Build from the Git root and trust the hooks in `/hooks-trust`. Until then the skills work and the hooks wait<br /><sub>[1.1.24](https://github.com/wjgoarxiv/litgrok/blob/ebe7b5dbaef6b52948b9373ebd9c6d59ec63e447/README.md?plain=1#L49-L50) · 2026-12-31</sub> |
+| LitMuse | Press `y` at Approvals during the install; Enter means No. Then restart Muse. After an update Muse asks again for the agents<br /><sub>[1.1.23](https://github.com/wjgoarxiv/litmuse/blob/bfdf4b934c4af24129c079bff9863497fc8c7952/README.md?plain=1#L46-L53) · 2026-12-31</sub> |
+| LitGravity | Press `y` when it asks whether to install; Enter means No. Then restart `agy` if it was open<br /><sub>[1.1.27](https://github.com/wjgoarxiv/litgravity/blob/3d14dcca0faf9c5ca0a96ef739d41db4131c8196/lib/install.mjs#L184) · 2026-12-31</sub> |
+| LitPi | Start the program again and type `lit doctor`<br /><sub>[0.1.9](https://github.com/wjgoarxiv/litpi/blob/949b65f9b0651773aa930a034b06677c796061ed/README.md?plain=1#L70) · 2026-12-31</sub> |
+
+### Does an approved plan run without asking you?
+
+This is about a run you start yourself. In every product except LitPi, a run that cannot make its copy first, for example without git, asks you before risky steps.
+
+| Product | Answer |
+| --- | --- |
+| LitClaude | Yes<br /><sub>[1.1.26](https://github.com/wjgoarxiv/litclaude/blob/e9bc9e6aed28576c3f92b4a21b950e97aaacb1d1/plugins/litclaude/lib/start-work-zero-touch.mjs#L24-L31) · 2026-12-31</sub> |
+| LitCodex | Yes, once the hooks are approved<br /><sub>[1.1.29](https://github.com/wjgoarxiv/litcodex/blob/54071a1e61a8ddb51a8addf84b3ce495bf4e80ab/plugins/litcodex/components/start-work-continuation/src/autonomy.ts#L20-L36) · 2026-12-31</sub> |
+| LitOpenCode | Yes<br /><sub>[1.1.24](https://github.com/wjgoarxiv/litopencode/blob/d3fd153142bd33ffe6a11bc18519b296428502a6/src/autopilot-zero-touch.ts#L23-L36) · 2026-12-31</sub> |
+| LitHermes | Yes. If the run stops when a turn ends, your next message carries it on<br /><sub>[1.1.25](https://github.com/wjgoarxiv/lithermes/blob/5bba1d7ffd83ceff8c6d5122771ecf737602c8c7/README.md?plain=1#L90-L92) · 2026-12-31</sub> |
+| LitGrok | Yes, once the hooks are trusted<br /><sub>[1.1.24](https://github.com/wjgoarxiv/litgrok/blob/ebe7b5dbaef6b52948b9373ebd9c6d59ec63e447/.grok/hooks/start-work-zero-touch.mjs#L30-L39) · 2026-12-31</sub> |
+| LitMuse | Yes, once the hooks are approved<br /><sub>[1.1.23](https://github.com/wjgoarxiv/litmuse/blob/bfdf4b934c4af24129c079bff9863497fc8c7952/plugin/hooks/lib/zero-touch.mjs#L57-L59) · 2026-12-31</sub> |
+| LitGravity | Yes<br /><sub>[1.1.27](https://github.com/wjgoarxiv/litgravity/blob/3d14dcca0faf9c5ca0a96ef739d41db4131c8196/plugin/hooks/lib/zero-touch.mjs#L26-L38) · 2026-12-31</sub> |
+| LitPi | Yes. Steps that need you wait on a list and the other rows go on<br /><sub>[0.1.9](https://github.com/wjgoarxiv/litpi/blob/949b65f9b0651773aa930a034b06677c796061ed/lib/workflow.mjs#L401-L420) · 2026-12-31</sub> |
+
+### What happens to a push or a release during that run?
+
+| Product | Answer |
+| --- | --- |
+| LitClaude | It is blocked and listed in the report<br /><sub>[1.1.26](https://github.com/wjgoarxiv/litclaude/blob/e9bc9e6aed28576c3f92b4a21b950e97aaacb1d1/plugins/litclaude/lib/start-work-lifecycle.mjs#L3796) · 2026-12-31</sub> |
+| LitCodex | It is blocked and listed in the report, once the hooks are approved<br /><sub>[1.1.29](https://github.com/wjgoarxiv/litcodex/blob/54071a1e61a8ddb51a8addf84b3ce495bf4e80ab/plugins/litcodex/components/start-work-continuation/src/pre-tool-hook.ts#L289-L298) · 2026-12-31</sub> |
+| LitOpenCode | It is blocked and listed in the report<br /><sub>[1.1.24](https://github.com/wjgoarxiv/litopencode/blob/d3fd153142bd33ffe6a11bc18519b296428502a6/src/autopilot-hooks.ts#L130-L143) · 2026-12-31</sub> |
+| LitHermes | It is blocked and listed in the report<br /><sub>[1.1.25](https://github.com/wjgoarxiv/lithermes/blob/5bba1d7ffd83ceff8c6d5122771ecf737602c8c7/packages/lithermes-installer/assets/lithermes-plugin/autopilot.py#L1636-L1650) · 2026-12-31</sub> |
+| LitGrok | It is blocked and listed in the report, once the hooks are trusted<br /><sub>[1.1.24](https://github.com/wjgoarxiv/litgrok/blob/ebe7b5dbaef6b52948b9373ebd9c6d59ec63e447/.grok/hooks/pre-tool-use.mjs#L40-L67) · 2026-12-31</sub> |
+| LitMuse | It is blocked and listed in the report, once the hooks are approved<br /><sub>[1.1.23](https://github.com/wjgoarxiv/litmuse/blob/bfdf4b934c4af24129c079bff9863497fc8c7952/plugin/hooks/pre-tool-use.mjs#L160-L180) · 2026-12-31</sub> |
+| LitGravity | The model is told to leave it alone. Nothing stops the command if the model runs it anyway<br /><sub>[1.1.27](https://github.com/wjgoarxiv/litgravity/blob/3d14dcca0faf9c5ca0a96ef739d41db4131c8196/plugin/hooks/lib/zero-touch.mjs#L16-L20) · 2026-12-31</sub> |
+| LitPi | It is blocked and waits for `lit approve x`<br /><sub>[0.1.9](https://github.com/wjgoarxiv/litpi/blob/949b65f9b0651773aa930a034b06677c796061ed/README.md?plain=1#L140) · 2026-12-31</sub> |
+
+### How do you put the files back?
+
+Run the line in a terminal, in the project folder. The report prints it with the real run id. If the terminal does not know `litclaude-ai`, `litopencode` or `litgrok`, write `npx @litfamily/litclaude`, `npx @litfamily/litopencode` or `npx @litfamily/litgrok` in its place. In LitPi you type the words to the agent.
+
+| Product | Answer |
+| --- | --- |
+| LitClaude | `litclaude-ai start-work restore <id>`<br /><sub>[1.1.26](https://github.com/wjgoarxiv/litclaude/blob/e9bc9e6aed28576c3f92b4a21b950e97aaacb1d1/docs/reference.md?plain=1#L645) · 2026-12-31</sub> |
+| LitCodex | Paste the `node … restore <id>` line from the report<br /><sub>[1.1.29](https://github.com/wjgoarxiv/litcodex/blob/54071a1e61a8ddb51a8addf84b3ce495bf4e80ab/plugins/litcodex/components/start-work-continuation/src/zero-touch.ts#L435) · 2026-12-31</sub> |
+| LitOpenCode | `litopencode start-work restore <id>`<br /><sub>[1.1.24](https://github.com/wjgoarxiv/litopencode/blob/d3fd153142bd33ffe6a11bc18519b296428502a6/docs/guide.md?plain=1#L356) · 2026-12-31</sub> |
+| LitHermes | `hermes lithermes restore <id>`<br /><sub>[1.1.25](https://github.com/wjgoarxiv/lithermes/blob/5bba1d7ffd83ceff8c6d5122771ecf737602c8c7/docs/reference.md?plain=1#L111) · 2026-12-31</sub> |
+| LitGrok | `litgrok start-work restore <id>`<br /><sub>[1.1.24](https://github.com/wjgoarxiv/litgrok/blob/ebe7b5dbaef6b52948b9373ebd9c6d59ec63e447/docs/guide.md?plain=1#L254) · 2026-12-31</sub> |
+| LitMuse | Paste the `npx … restore <id>` line from the report<br /><sub>[1.1.23](https://github.com/wjgoarxiv/litmuse/blob/bfdf4b934c4af24129c079bff9863497fc8c7952/docs/reference.md?plain=1#L406) · 2026-12-31</sub> |
+| LitGravity | Paste the `node … restore.mjs <id>` line from the report<br /><sub>[1.1.27](https://github.com/wjgoarxiv/litgravity/blob/3d14dcca0faf9c5ca0a96ef739d41db4131c8196/plugin/hooks/lib/autopilot.mjs#L621) · 2026-12-31</sub> |
+| LitPi | `lit undo` shows the list, `lit undo yes` does it. It works for the last plan<br /><sub>[0.1.9](https://github.com/wjgoarxiv/litpi/blob/949b65f9b0651773aa930a034b06677c796061ed/docs/reference.md?plain=1#L94-L111) · 2026-12-31</sub> |
+
+### Is a handoff note written without your asking?
+
+The percentage says how full the space is that the model can read at once (its context).
+
+| Product | Answer |
+| --- | --- |
+| LitClaude | When you choose a percentage. A short save before Claude Code shortens the conversation is always on<br /><sub>[1.1.26](https://github.com/wjgoarxiv/litclaude/blob/e9bc9e6aed28576c3f92b4a21b950e97aaacb1d1/docs/reference.md?plain=1#L565-L570) · 2026-12-31</sub> |
+| LitCodex | Yes, at 40%. You then run `/compact`<br /><sub>[1.1.29](https://github.com/wjgoarxiv/litcodex/blob/54071a1e61a8ddb51a8addf84b3ce495bf4e80ab/docs/auto-handoff.md?plain=1#L9) · 2026-12-31</sub> |
+| LitOpenCode | Yes, at 40%. It also shortens the conversation and loads the note back<br /><sub>[1.1.24](https://github.com/wjgoarxiv/litopencode/blob/d3fd153142bd33ffe6a11bc18519b296428502a6/README.md?plain=1#L126) · 2026-12-31</sub> |
+| LitHermes | When you choose a percentage<br /><sub>[1.1.25](https://github.com/wjgoarxiv/lithermes/blob/5bba1d7ffd83ceff8c6d5122771ecf737602c8c7/docs/automatic-handoff.md?plain=1#L5) · 2026-12-31</sub> |
+| LitGrok | When you choose a percentage and use the status row<br /><sub>[1.1.24](https://github.com/wjgoarxiv/litgrok/blob/ebe7b5dbaef6b52948b9373ebd9c6d59ec63e447/docs/guide.md?plain=1#L658) · 2026-12-31</sub> |
+| LitMuse | When you choose a percentage<br /><sub>[1.1.23](https://github.com/wjgoarxiv/litmuse/blob/bfdf4b934c4af24129c079bff9863497fc8c7952/plugin/hooks/lib/auto-handoff.mjs#L1-L6) · 2026-12-31</sub> |
+| LitGravity | When you choose a percentage. A small note is also saved when a turn ends in a conversation with `lit` work<br /><sub>[1.1.27](https://github.com/wjgoarxiv/litgravity/blob/3d14dcca0faf9c5ca0a96ef739d41db4131c8196/plugin/hooks/lib/auto-handoff.mjs#L10-L12) · 2026-12-31</sub> |
+| LitPi | When you choose a percentage<br /><sub>[0.1.9](https://github.com/wjgoarxiv/litpi/blob/949b65f9b0651773aa930a034b06677c796061ed/lib/setup.mjs#L69-L70) · 2026-12-31</sub> |
+
+### Where is the card?
+
+| Product | Answer |
+| --- | --- |
+| LitClaude | By the prompt, from the start<br /><sub>[1.1.26](https://github.com/wjgoarxiv/litclaude/blob/e9bc9e6aed28576c3f92b4a21b950e97aaacb1d1/README.md?plain=1#L143) · 2026-12-31</sub> |
+| LitCodex | In a second window with `litcodex hud`. A smaller one in Codex's footer with `litcodex sunset on`<br /><sub>[1.1.29](https://github.com/wjgoarxiv/litcodex/blob/54071a1e61a8ddb51a8addf84b3ce495bf4e80ab/README.md?plain=1#L179-L180) · 2026-12-31</sub> |
+| LitOpenCode | Under the prompt, from the start<br /><sub>[1.1.24](https://github.com/wjgoarxiv/litopencode/blob/d3fd153142bd33ffe6a11bc18519b296428502a6/docs/guide.md?plain=1#L274) · 2026-12-31</sub> |
+| LitHermes | Under the prompt in `hermes --tui` while a goal is open. The classic CLI prints it in the reply<br /><sub>[1.1.25](https://github.com/wjgoarxiv/lithermes/blob/5bba1d7ffd83ceff8c6d5122771ecf737602c8c7/README.md?plain=1#L74) · 2026-12-31</sub> |
+| LitGrok | At the bottom of the screen after `install --user --status-line`<br /><sub>[1.1.24](https://github.com/wjgoarxiv/litgrok/blob/ebe7b5dbaef6b52948b9373ebd9c6d59ec63e447/docs/guide.md?plain=1#L440) · 2026-12-31</sub> |
+| LitMuse | In a second window with `status --card --watch`<br /><sub>[1.1.23](https://github.com/wjgoarxiv/litmuse/blob/bfdf4b934c4af24129c079bff9863497fc8c7952/README.md?plain=1#L146) · 2026-12-31</sub> |
+| LitGravity | Under the prompt after `install --status-line`<br /><sub>[1.1.27](https://github.com/wjgoarxiv/litgravity/blob/3d14dcca0faf9c5ca0a96ef739d41db4131c8196/docs/reference.md?plain=1#L344) · 2026-12-31</sub> |
+| LitPi | Above the input, from the start<br /><sub>[0.1.9](https://github.com/wjgoarxiv/litpi/blob/949b65f9b0651773aa930a034b06677c796061ed/README.md?plain=1#L116) · 2026-12-31</sub> |
+
+### Which helpers work beside the agent?
+
+A helper is a second agent that takes one part of the job, such as a review.
+
+| Product | Answer |
+| --- | --- |
+| LitClaude | 11 of its own<br /><sub>[1.1.26](https://github.com/wjgoarxiv/litclaude/tree/e9bc9e6aed28576c3f92b4a21b950e97aaacb1d1/plugins/litclaude/agents) · 2026-12-31</sub> |
+| LitCodex | 13 of its own<br /><sub>[1.1.29](https://github.com/wjgoarxiv/litcodex/tree/54071a1e61a8ddb51a8addf84b3ce495bf4e80ab/plugins/litcodex/components/lit-loop/agents) · 2026-12-31</sub> |
+| LitOpenCode | Its own set, such as Lit Forge and Lit Prover<br /><sub>[1.1.24](https://github.com/wjgoarxiv/litopencode/blob/d3fd153142bd33ffe6a11bc18519b296428502a6/src/agents/specialists.ts#L183-L447) · 2026-12-31</sub> |
+| LitHermes | Hermes' own helpers, which LitHermes sends out<br /><sub>[1.1.25](https://github.com/wjgoarxiv/lithermes/blob/5bba1d7ffd83ceff8c6d5122771ecf737602c8c7/docs/reference.md?plain=1#L207) · 2026-12-31</sub> |
+| LitGrok | 11 of its own<br /><sub>[1.1.24](https://github.com/wjgoarxiv/litgrok/tree/ebe7b5dbaef6b52948b9373ebd9c6d59ec63e447/.grok/agents) · 2026-12-31</sub> |
+| LitMuse | 11 of its own, once you approve them<br /><sub>[1.1.23](https://github.com/wjgoarxiv/litmuse/tree/bfdf4b934c4af24129c079bff9863497fc8c7952/plugin/agents) · 2026-12-31</sub> |
+| LitGravity | 11 of its own<br /><sub>[1.1.27](https://github.com/wjgoarxiv/litgravity/tree/3d14dcca0faf9c5ca0a96ef739d41db4131c8196/plugin/agents) · 2026-12-31</sub> |
+| LitPi | pi has none, so LitPi adds them. oh-my-pi has its own<br /><sub>[0.1.9](https://github.com/wjgoarxiv/litpi/blob/949b65f9b0651773aa930a034b06677c796061ed/lib/helpers.mjs#L117) · 2026-12-31</sub> |
+
 ## Installing
 
-Each product is its own npm package with its own installer. The hub has no universal installer, and no product needs another one. What the installer writes, what it asks and how it signs in differ by product, and each product page explains its own.
+Each product is its own npm package with its own installer. The hub has no universal installer, and no product needs another one. What the installer writes, what it asks and how it signs in differ by product, and each product page explains its own. What each one needs, and what you do after the install, stands in [the comparison above](#what-does-it-need).
 
-| Product | Node.js | After the install |
-| --- | --- | --- |
-| LitClaude | Node.js with npm | Quit Claude Code, start it again, then begin a request with `lit` |
-| LitHermes | 18 or later | Restart the Hermes CLI and any running gateway, then begin with `lit` |
-| LitCodex | 22 or later | Restart Codex and approve the LitCodex hooks when it asks; until then a `lit` prompt does nothing |
-| LitOpenCode | 18 or later, with OpenCode 1.18.29 or later or OpenCode 2 | Restart OpenCode, press **Tab**, pick `lit-loop`, then describe the task |
-| LitGrok | 18 or later | Open Grok Build from the project's Git root and trust the hooks in `/hooks-trust`. The files are in the project's `.grok/` folder; `--user` installs for every project |
-| LitMuse | 20 or later | Approve its hooks and agents if you said no during the install, then run its `doctor` |
-| LitGravity | 20 or later | Run its `doctor`, then begin with `lit` in your project |
-| LitPi | 22.19 or later, with git and bash | Quit pi or oh-my-pi, start it again, type `lit doctor`, then begin with `lit` |
+LitGrok goes into the project's `.grok/` folder. To have it in every project, add `--user` to the install line, and to the uninstall line later. For LitOpenCode, press **Tab** only if OpenCode shows another agent than `lit-loop`.
 
 The same verbs work in every product. Put the product's name in this line:
 
@@ -55,16 +165,30 @@ Choose one of the two routes for LitClaude and stay with it, so the same plugin 
 
 Put `lit` at the start of the request; that works in all eight. Every product except LitGrok and LitPi also takes it at the end.
 
-| Product | Start a task | Plan, then run the plan | Stop for now | Come back |
-| --- | --- | --- | --- | --- |
-| LitClaude | `lit <task>` | `lit plan <task>`, then `yes` | `handoff` | `lit now`, `lit now detail` |
-| LitCodex | `lit <task>` | `lit plan <task>`, then `yes` | `handoff` | `lit now`, `lit now detail` |
-| LitOpenCode | `lit <task>` | `lit plan <task>`, then `/start-work` | `handoff` | `lit now`, `lit now detail` |
-| LitHermes | `lit <task>` or `/lit <task>` | `lit plan <task>`, then `yes` | `/lit-handoff` | `lit now`, `lit now detail` |
-| LitGrok | `lit <task>` or `/litwork <task>` | `lit plan <task>`, then `yes` | `handoff` or `/lit-handoff` | `lit now`, `lit now detail` |
-| LitMuse | `lit <task>` | `lit plan <task>`, then `yes` | `lit handoff` | `lit now`, `lit now detail` |
-| LitGravity | `lit <task>` | `lit plan <task>`, then `yes` or `lit start plans/<slug>.md` | `lit handoff` | `lit now`, `lit now detail` |
-| LitPi | `lit <task>` | `lit plan <task>`, then `yes` or `lit start work` | `lit handoff` | `lit now`, `lit now detail` |
+These words are the same in every product:
+
+| Type | What it does |
+| --- | --- |
+| `lit <task>` | Does the task and checks it |
+| `lit plan <task>` | Writes a plan and asks whether to start it |
+| `yes` | Starts that plan |
+| `lit now` | Says where things stand and what you do now |
+| `lit now detail` | Shows the board of your recent sessions. In LitPi it shows the open plans of the project |
+
+### What do you type to stop for now?
+
+| Product | Answer |
+| --- | --- |
+| LitClaude | `handoff`<br /><sub>[1.1.26](https://github.com/wjgoarxiv/litclaude/blob/e9bc9e6aed28576c3f92b4a21b950e97aaacb1d1/README.md?plain=1#L134) · 2026-12-31</sub> |
+| LitCodex | `handoff`<br /><sub>[1.1.29](https://github.com/wjgoarxiv/litcodex/blob/54071a1e61a8ddb51a8addf84b3ce495bf4e80ab/README.md?plain=1#L164) · 2026-12-31</sub> |
+| LitOpenCode | `handoff` or `/lit-handoff`<br /><sub>[1.1.24](https://github.com/wjgoarxiv/litopencode/blob/d3fd153142bd33ffe6a11bc18519b296428502a6/README.md?plain=1#L97) · 2026-12-31</sub> |
+| LitHermes | `/lit-handoff`<br /><sub>[1.1.25](https://github.com/wjgoarxiv/lithermes/blob/5bba1d7ffd83ceff8c6d5122771ecf737602c8c7/README.md?plain=1#L65) · 2026-12-31</sub> |
+| LitGrok | `handoff`<br /><sub>[1.1.24](https://github.com/wjgoarxiv/litgrok/blob/ebe7b5dbaef6b52948b9373ebd9c6d59ec63e447/README.md?plain=1#L141) · 2026-12-31</sub> |
+| LitMuse | `lit handoff`<br /><sub>[1.1.23](https://github.com/wjgoarxiv/litmuse/blob/bfdf4b934c4af24129c079bff9863497fc8c7952/README.md?plain=1#L130) · 2026-12-31</sub> |
+| LitGravity | `lit handoff`<br /><sub>[1.1.27](https://github.com/wjgoarxiv/litgravity/blob/3d14dcca0faf9c5ca0a96ef739d41db4131c8196/README.md?plain=1#L71) · 2026-12-31</sub> |
+| LitPi | `lit handoff`<br /><sub>[0.1.9](https://github.com/wjgoarxiv/litpi/blob/949b65f9b0651773aa930a034b06677c796061ed/README.md?plain=1#L108) · 2026-12-31</sub> |
+
+Some products have more ways to start. A plan also starts with `/start-work` in LitOpenCode, `/start-work <plan file>` in LitHermes, `lit start plans/<slug>.md` in LitGravity and `lit start work` in LitPi. A task also starts with `/lit <task>` in LitHermes and `/litwork <task>` in LitGrok.
 
 In the next session, point the agent to the saved handoff and ask it to read it before it continues. Where the file goes depends on the product. A closed session does not keep running, and a new one does not know everything by itself; the file is what carries the work over.
 
@@ -85,16 +209,16 @@ Plan → Build → Verify → Hand off
 
 In LitClaude the steps are typed like this. Each product's page shows its own spelling.
 
-| Step | In LitClaude | What happens |
-| --- | --- | --- |
-| 1. Explore | `/litclaude:lit-brainstorm <question>` | Many options, scored, cut to a short list |
-| 2. Clarify | `/litclaude:deep-interview <idea>` | The agent asks questions until the goal is clear |
-| 3. Plan | `lit-crucible <approach>` or `lit plan <task>` | Crucible attacks the approach first, then plans; lit-plan writes the steps and waits for your yes |
-| 4. Build | `yes` to the plan, or `lit loop <task>` | The agent works through it with tests and checks |
-| 5. Review | `/litclaude:review-work` | A review from five angles, problems first |
-| 6. Hand off | `handoff` | Decisions and the next step, saved to a file |
+| Step | What you type in LitClaude, and what happens |
+| --- | --- |
+| 1. Explore | `/litclaude:lit-brainstorm <question>`<br />Many options, scored, cut to a short list |
+| 2. Clarify | `/litclaude:deep-interview <idea>`<br />The agent asks questions until the goal is clear |
+| 3. Plan | `lit-crucible <approach>` or `lit plan <task>`<br />Crucible attacks the approach first, then plans; lit-plan writes the steps and waits for your yes |
+| 4. Build | `yes` to the plan, or `lit loop <task>`<br />The agent works through it with tests and checks |
+| 5. Review | `/litclaude:review-work`<br />A review from five angles, problems first |
+| 6. Hand off | `handoff`<br />Decisions and the next step, saved to a file |
 
-For a question that needs sources, every product ships `litresearch`.
+For a question that needs sources, every product has a research skill. It is called `litresearch`, and `litpi-research` in LitPi.
 
 ## A first task to try
 
@@ -109,9 +233,11 @@ Open the result yourself and try adding, completing and deleting an item. Ask th
 
 ## Long runs
 
-Approve a plan, go to lunch, and the run should not sit at row two waiting to ask about a push. In all eight products a plan you approve runs to the end without asking you anything. Before the first step the product saves a copy of your project files. The agent then does the local steps itself and leaves alone a short list of things that cannot be undone or leave your machine, such as a push, a publish, a tag or a version bump. One report at the end lists the rows done, the rows blocked and why, the skipped steps, and how to put the files back.
+Approve a plan, go to lunch, and the run should not sit at row two waiting to ask about a push. In all eight products a plan you approve runs without asking you anything. Before the first step the product saves a copy of your project files. The agent then does the local steps itself and leaves alone a short list of things that cannot be undone or leave your machine: a push, a publish, a tag, a version bump, and a commit the plan did not announce. To allow commits, put the line `Run charter: commit on <branch> in <repo>` in the plan. One report at the end lists the rows done, the rows blocked and why, the skipped steps, and how to put the files back.
 
-Secret files are left out of the copy, and so are very large files. In a project over 500 MB or 50,000 files the largest folders are left out too; the run names them at the start and in the report, because changes in there cannot be undone. A project without Git cannot be copied and gets the asking run instead.
+How firmly the short list is held depends on the agent. [What happens to a push or a release](#what-happens-to-a-push-or-a-release-during-that-run) answers it for each product.
+
+Secret files are left out of the copy, and so are very large files. In a project over 500 MB or 50,000 files the largest folders are left out too; the run names them at the start and in the report, because changes in there cannot be undone. Without Git, every product except LitPi cannot make the copy and does the asking run instead.
 
 If you would rather decide, switch to the asking run with the product's `config autonomy ask` (`litopencode autonomy ask` in LitOpenCode, `hermes lithermes config autonomy ask` in LitHermes). Those steps are then parked in a list: `lit approve` runs the local ones, `lit approve x` the ones that leave your machine, and `lit deny` drops them. Each product page lists the other answers.
 
@@ -119,17 +245,17 @@ Three of them differ:
 
 - **Antigravity CLI** gives a hook no way to stop a shell command. LitGravity tells the model which steps to leave alone and cannot force it.
 - **Hermes Agent** can keep a turn going only after a code edit. A run that is still open when a turn ends goes on at your next message.
-- **LitPi** keeps a waiting list in every run, so it has no `config autonomy` setting. A push, a release, a tag, a new version number or a commit the plan did not announce goes on that list, and the other rows go on. `lit approve x` runs what waits and `lit deny` drops it. LitPi also copies projects without Git, with [limits of its own](https://github.com/wjgoarxiv/litpi/blob/main/docs/reference.md#when-a-run-goes-wrong), and `lit undo` puts the files back.
+- **LitPi** keeps a waiting list in every run, so it has no `config autonomy` setting. A push, a release, a tag, a new version number or a commit the plan did not announce goes on that list, and the other rows go on. `lit approve x` runs what waits and `lit deny` drops it. LitPi also copies projects without Git, with [limits of its own](https://github.com/wjgoarxiv/litpi/blob/main/docs/reference.md#when-a-run-goes-wrong), and `lit undo` puts the files back. When it can make no copy, the plan starts anyway, and LitPi says that undo will not work.
 
-The guards read commands as text. They are a careful helper and not a sandbox.
+The guards read commands as text, so they cannot hold as firmly as a sandbox does.
 
 ## Hints, install guides and the sunset card
 
-**A prompt without `lit` can still get a hint.** It starts no workflow. When a request clearly asks for something a skill does, such as plotting a CSV, the model is told which skill may fit, next to "none", and decides for itself. Nothing loads on its own. One question is answered without `lit`: when the whole message only asks where things stand, such as "What should I do now?", you get the `lit now` answer. Grok Build cannot add text to a prompt from a hook, so LitGrok leaves the choice to its project rule.
+**A prompt without `lit` can still get a hint.** It starts no workflow. When a request clearly asks for something a skill does, the model is told which skill may fit, next to "none", and decides for itself. Nothing loads on its own. LitClaude, LitHermes and LitPi hint at their own skills too. LitCodex, LitOpenCode, LitMuse and LitGravity hint only at extensions you installed. In LitGrok the hint reaches the model with its first tool call. One question is answered without `lit`: when the whole message only asks where things stand, such as "What should I do now?", you get the `lit now` answer.
 
-**An agent can read the install steps itself.** Every installer takes `install --agent`, which prints the install guide written for coding agents and changes nothing. The README's [install prompt](../README.md#pick-yours) points an agent to the same steps.
+**An agent can read the install steps itself.** Every installer takes `install --agent`, which prints the install guide written for coding agents and changes nothing. The README's [install prompt](../README.md#install) points an agent to the same steps.
 
-**The card can wear a sunset.** On a dark terminal with enough colours, a low sun sits in the space the words leave free. Anywhere else the card stays plain. How much it moves depends on the host. Antigravity CLI repaints only on events, so its sunset holds still between them, LitHermes draws a still one, and in Codex CLI the footer sunset stays off until you turn it on.
+**The card can wear a sunset.** On a dark terminal with enough colours, a low sun sits in the space the words leave free. Anywhere else the card stays plain. How much it moves depends on the host. Antigravity CLI repaints only on events, so its sunset holds still between them, LitHermes draws a still one in the classic CLI and a moving one in `hermes --tui`, and in Codex CLI the footer sunset stays off until you turn it on.
 
 ## Screens
 
@@ -175,14 +301,24 @@ The pictures below are files, and the products do not make them. They come from 
 
 Each product keeps a short note under the old skill name; LitPi has one note for all of them. Ask for a deck, and the agent says what the extension adds and asks one y/N question. On your yes it installs the extension and makes the deck; on a no it installs nothing. In a terminal, `<product> extensions install <name>` shows its plan and asks the same question. On Claude Code an extension family is a plugin; the other agents get a copy made for them. The extensions also work without any LitFamily product. [How to install them by hand](https://github.com/wjgoarxiv/wjgoarxiv-skills#quick-start).
 
-| Extension family | What it makes | Skills |
-| --- | --- | --- |
-| `decks` | PowerPoint decks | `lit-pptx` |
-| `documents` | Word documents | `lit-docx` |
-| `sheets` | Excel workbooks | `lit-xlsx` |
-| `figures` | Diagrams, P&IDs, apparatus figures and cutaways, data plots | `lit-diagram-drawer`, `lit-schematic`, `lit-scientific-visualization` |
-| `design` | Web pages, and a visual check of the built page | `frontend-ui-ux`, `visual-qa` |
-| `video-covers` | Short films and README covers | `lit-typographic-motion`, `readme-studio` |
+| Extension family | What it makes, and its skills |
+| --- | --- |
+| `decks` | PowerPoint decks<br />`lit-pptx` |
+| `documents` | Word documents<br />`lit-docx` |
+| `sheets` | Excel workbooks<br />`lit-xlsx` |
+| `figures` | Diagrams, P&IDs, apparatus figures and cutaways, data plots<br />`lit-diagram-drawer`, `lit-schematic`, `lit-scientific-visualization` |
+| `design` | Web pages, and a visual check of the built page<br />`frontend-ui-ux`, `visual-qa` |
+| `video-covers` | Short films and README covers<br />`lit-typographic-motion`, `readme-studio` |
+| `3dscenes` | 3D scenes and models; rendering needs Blender, which is not installed for you<br />`3d-director`, `3d-build`, `3d-lookdev`, `3d-assets`, `3d-web`, `3d-review`, `3d-plant` |
+
+Only LitPi offers the 3D skills when you ask for something in 3D. In the other products, answer yes to the extension question at the end of the install, or add them by hand. The last word of the line depends on the product:
+
+```sh
+npx @litfamily/litclaude extensions install 3dscenes
+npx @litfamily/litgravity extensions install --family 3dscenes
+```
+
+LitClaude takes the first form. LitCodex, LitOpenCode, LitHermes, LitGrok, LitMuse and LitGravity take the second, each with its own name.
 
 <table>
 <tr><td width="25%" valign="top"><img src="../assets/showcase/pid-column.webp" width="200" alt="P&amp;ID of a distillation column overhead section: column, shell-and-tube condenser, reflux drum, two reflux pumps, ISA instrument bubbles, a legend column on the right and a title block at the bottom." /><br /><b>lit-schematic</b> · P&amp;ID</td><td width="25%" valign="top"><img src="../assets/showcase/deck-newsroom.webp" width="200" alt="Contact sheet of a ten-slide newsroom-style deck: black masthead bands, an orange data series, bar and line charts and big figures." /><br /><b>lit-pptx</b> · newsroom deck</td><td width="25%" valign="top"><img src="../assets/showcase/docx-report.webp" width="200" alt="Three pages of a Korean operations report: a title page with three key figures and an approval box, then pages with ruled tables and numbered sections." /><br /><b>lit-docx</b> · Korean report</td><td width="25%" valign="top"><img src="../assets/showcase/ui-dashboard.webp" width="200" alt="Coldline operations dashboard: four figure cards, a planned-versus-delivered bar chart with a now marker and an excursion list." /><br /><b>frontend-ui-ux</b> · dashboard</td></tr>
@@ -240,16 +376,16 @@ Each product's cover is a status card in the sunset look, caught in the middle o
 
 These eight packages are the official LitFamily builds. Each one is published to npm under the `@litfamily` scope from its own public repository, with npm provenance that links the package to the GitHub Actions run that built it.
 
-| Product | Host | npm | Source |
-| --- | --- | --- | --- |
-| LitClaude | Claude Code | [`@litfamily/litclaude`](https://www.npmjs.com/package/@litfamily/litclaude) | [wjgoarxiv/litclaude](https://github.com/wjgoarxiv/litclaude) |
-| LitCodex | Codex CLI | [`@litfamily/litcodex`](https://www.npmjs.com/package/@litfamily/litcodex) | [wjgoarxiv/litcodex](https://github.com/wjgoarxiv/litcodex) |
-| LitOpenCode | OpenCode | [`@litfamily/litopencode`](https://www.npmjs.com/package/@litfamily/litopencode) | [wjgoarxiv/litopencode](https://github.com/wjgoarxiv/litopencode) |
-| LitHermes | Hermes Agent | [`@litfamily/lithermes`](https://www.npmjs.com/package/@litfamily/lithermes) | [wjgoarxiv/lithermes](https://github.com/wjgoarxiv/lithermes) |
-| LitGrok | Grok Build | [`@litfamily/litgrok`](https://www.npmjs.com/package/@litfamily/litgrok) | [wjgoarxiv/litgrok](https://github.com/wjgoarxiv/litgrok) |
-| LitMuse | Muse Code | [`@litfamily/litmuse`](https://www.npmjs.com/package/@litfamily/litmuse) | [wjgoarxiv/litmuse](https://github.com/wjgoarxiv/litmuse) |
-| LitGravity | Antigravity CLI | [`@litfamily/litgravity`](https://www.npmjs.com/package/@litfamily/litgravity) | [wjgoarxiv/litgravity](https://github.com/wjgoarxiv/litgravity) |
-| LitPi | pi, oh-my-pi | [`@litfamily/litpi`](https://www.npmjs.com/package/@litfamily/litpi) | [wjgoarxiv/litpi](https://github.com/wjgoarxiv/litpi) |
+| Product | Package and source |
+| --- | --- |
+| LitClaude<br />Claude Code | [@litfamily/litclaude](https://www.npmjs.com/package/@litfamily/litclaude)<br />[source](https://github.com/wjgoarxiv/litclaude) |
+| LitCodex<br />Codex CLI | [@litfamily/litcodex](https://www.npmjs.com/package/@litfamily/litcodex)<br />[source](https://github.com/wjgoarxiv/litcodex) |
+| LitOpenCode<br />OpenCode | [@litfamily/litopencode](https://www.npmjs.com/package/@litfamily/litopencode)<br />[source](https://github.com/wjgoarxiv/litopencode) |
+| LitHermes<br />Hermes Agent | [@litfamily/lithermes](https://www.npmjs.com/package/@litfamily/lithermes)<br />[source](https://github.com/wjgoarxiv/lithermes) |
+| LitGrok<br />Grok Build | [@litfamily/litgrok](https://www.npmjs.com/package/@litfamily/litgrok)<br />[source](https://github.com/wjgoarxiv/litgrok) |
+| LitMuse<br />Muse Code | [@litfamily/litmuse](https://www.npmjs.com/package/@litfamily/litmuse)<br />[source](https://github.com/wjgoarxiv/litmuse) |
+| LitGravity<br />Antigravity CLI | [@litfamily/litgravity](https://www.npmjs.com/package/@litfamily/litgravity)<br />[source](https://github.com/wjgoarxiv/litgravity) |
+| LitPi<br />pi, oh-my-pi | [@litfamily/litpi](https://www.npmjs.com/package/@litfamily/litpi)<br />[source](https://github.com/wjgoarxiv/litpi) |
 
 To check that a copy is the official build, ask npm for its provenance. An official package prints the SLSA provenance type:
 
