@@ -10,20 +10,20 @@ Every catalog entry links to its exact file in an immutable product snapshot. Li
 
 | Product | Released version | Public release commit | Source license |
 |---|---|---|---|
-| Claude Code | 1.1.23 | [37ec82f0477adc415a1dc83b09761df02e0d2ee9](https://github.com/wjgoarxiv/litclaude/tree/37ec82f0477adc415a1dc83b09761df02e0d2ee9) | [MIT](../licenses/claude-MIT.txt) |
+| Claude Code | 1.1.24 | [781c3438646f45e6de6539ce6d0ed3202c256c72](https://github.com/wjgoarxiv/litclaude/tree/781c3438646f45e6de6539ce6d0ed3202c256c72) | [MIT](../licenses/claude-MIT.txt) |
 | Hermes Agent | 1.1.25 | [5bba1d7ffd83ceff8c6d5122771ecf737602c8c7](https://github.com/wjgoarxiv/lithermes/tree/5bba1d7ffd83ceff8c6d5122771ecf737602c8c7) | [MIT](../licenses/hermes-MIT.txt) |
-| Codex CLI | 1.1.25 | [415014ab29ce9266b26303b0011afd4c0f47750d](https://github.com/wjgoarxiv/litcodex/tree/415014ab29ce9266b26303b0011afd4c0f47750d) | [MIT](../licenses/codex-MIT.txt) |
+| Codex CLI | 1.1.27 | [d4fe328c8674b0cbe11656bec0ac5aba52bf70f4](https://github.com/wjgoarxiv/litcodex/tree/d4fe328c8674b0cbe11656bec0ac5aba52bf70f4) | [MIT](../licenses/codex-MIT.txt) |
 | OpenCode | 1.1.24 | [d3fd153142bd33ffe6a11bc18519b296428502a6](https://github.com/wjgoarxiv/litopencode/tree/d3fd153142bd33ffe6a11bc18519b296428502a6) | [MIT](../licenses/opencode-MIT.txt) |
-| Grok Build | 1.1.23 | [400baf35c0c695e116fd52ce2299dce74ebe52a3](https://github.com/wjgoarxiv/litgrok/tree/400baf35c0c695e116fd52ce2299dce74ebe52a3) | [MIT](../licenses/grok-MIT.txt) |
+| Grok Build | 1.1.24 | [ebe7b5dbaef6b52948b9373ebd9c6d59ec63e447](https://github.com/wjgoarxiv/litgrok/tree/ebe7b5dbaef6b52948b9373ebd9c6d59ec63e447) | [MIT](../licenses/grok-MIT.txt) |
 | Muse Code | 1.1.23 | [bfdf4b934c4af24129c079bff9863497fc8c7952](https://github.com/wjgoarxiv/litmuse/tree/bfdf4b934c4af24129c079bff9863497fc8c7952) | [MIT](../licenses/muse-MIT.txt) |
-| Antigravity CLI (agy) | 1.1.24 | [84d773f0dd5c3bf3f71daca83d995215a006396d](https://github.com/wjgoarxiv/litgravity/tree/84d773f0dd5c3bf3f71daca83d995215a006396d) | [MIT](../licenses/gravity-MIT.txt) |
+| Antigravity CLI (agy) | 1.1.25 | [428b2db866993c491dc892c8d465cc65f0268545](https://github.com/wjgoarxiv/litgravity/tree/428b2db866993c491dc892c8d465cc65f0268545) | [MIT](../licenses/gravity-MIT.txt) |
 | pi, oh-my-pi | 0.1.7 | [5293d9e0e8dc862eade2c2d4daca6000aa1c7ccb](https://github.com/wjgoarxiv/litpi/tree/5293d9e0e8dc862eade2c2d4daca6000aa1c7ccb) | [MIT](../licenses/pi-MIT.txt) |
 
 The machine-readable product records include `sourceCommit`, `sourceUrl`, `licensePath`, `licenseSha256` and `licenseBytes`; hub verification checks the distributed license bytes and source-link consistency.
 
 ## Verified standalone export
 
-`skills/grok/lit-humanizer/` exports `.grok/skills/lit-humanizer/` from the LitGrok 1.1.23 public release commit [`400baf35c0c695e116fd52ce2299dce74ebe52a3`](https://github.com/wjgoarxiv/litgrok/tree/400baf35c0c695e116fd52ce2299dce74ebe52a3/.grok/skills/lit-humanizer). The export includes its Grok Build entrypoint, references, examples, fixtures, assets, rules, helper scripts and `NOTICE`. Its Windows/Python process helper is vendored from the adjacent `litgrok` skill in that same snapshot, and two imports point to the local copy. The inventory records original source hashes, the helper dependency, the two import adaptations, the fixture’s equivalent Unicode category ranges and Python flag mapping, the rules-parser module extraction, and every distributed file hash. The skill retains Grok Build host requirements and makes no cross-host behavior claim.
+`skills/grok/lit-humanizer/` exports `.grok/skills/lit-humanizer/` from the LitGrok 1.1.24 public release commit [`ebe7b5dbaef6b52948b9373ebd9c6d59ec63e447`](https://github.com/wjgoarxiv/litgrok/tree/ebe7b5dbaef6b52948b9373ebd9c6d59ec63e447/.grok/skills/lit-humanizer). The export includes its Grok Build entrypoint, references, examples, fixtures, assets, rules, helper scripts and `NOTICE`. Its Windows/Python process helper is vendored from the adjacent `litgrok` skill in that same snapshot, and two imports point to the local copy. The inventory records original source hashes, the helper dependency, the two import adaptations, the fixture’s equivalent Unicode category ranges and Python flag mapping, the rules-parser module extraction, and every distributed file hash. The skill retains Grok Build host requirements and makes no cross-host behavior claim.
 
 With Node.js 22.20 or later, from a disposable project, use the absolute path to your clone of this hub in place of `/absolute/path/to/litfamily`:
 
@@ -57,79 +57,79 @@ On 2026-11-10 the content-production skills moved to the separate [wjgoarxiv-ski
 
 The core stays in every product (in LitPi its skill names begin with `litpi-`): the `lit` route, planning, execution, review, research, goals, handoffs, `lit-humanizer` for English and Korean prose revision, and the rest of the workflow skills. `lit-adhd` answers where things stand and what to do now: `lit now` and `lit adhd` are the same command, and `lit-rewind` remains an alias. The 2026-12-26 releases removed `lit recap` and the map it drew. Since the 2026-11-09 releases, `ultra-brainstorm`, wide ideation that fans out cheap idea agents and returns a judged short list, has joined the other seven products (LitPi has `litpi-brainstorm`), and `lit-team`, which turns the session into the orchestrator of a parallel team, joins LitHermes and LitOpenCode.
 
-### Claude Code — 1.1.23
+### Claude Code — 1.1.24
 
 43 native entries, 10 of them extension pointers; 21 supporting skill documents.
 
 | Skill | Distribution | Source path |
 |---|---|---|
-| `autoconference` | Native product | [plugins/litclaude/skills/autoconference/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/37ec82f0477adc415a1dc83b09761df02e0d2ee9/plugins/litclaude/skills/autoconference/SKILL.md) |
-| `autoresearch` | Native product | [plugins/litclaude/skills/autoresearch/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/37ec82f0477adc415a1dc83b09761df02e0d2ee9/plugins/litclaude/skills/autoresearch/SKILL.md) |
-| `browser-drive` | Native product | [plugins/litclaude/skills/browser-drive/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/37ec82f0477adc415a1dc83b09761df02e0d2ee9/plugins/litclaude/skills/browser-drive/SKILL.md) |
-| `comment-checker` | Native product | [plugins/litclaude/skills/comment-checker/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/37ec82f0477adc415a1dc83b09761df02e0d2ee9/plugins/litclaude/skills/comment-checker/SKILL.md) |
-| `debugging` | Native product | [plugins/litclaude/skills/debugging/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/37ec82f0477adc415a1dc83b09761df02e0d2ee9/plugins/litclaude/skills/debugging/SKILL.md) |
-| `deep-interview` | Native product | [plugins/litclaude/skills/deep-interview/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/37ec82f0477adc415a1dc83b09761df02e0d2ee9/plugins/litclaude/skills/deep-interview/SKILL.md) |
-| `frontend-ui-ux` | Pointer to the `design` extension | [plugins/litclaude/skills/frontend-ui-ux/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/37ec82f0477adc415a1dc83b09761df02e0d2ee9/plugins/litclaude/skills/frontend-ui-ux/SKILL.md) |
-| `lit-adhd` | Native product | [plugins/litclaude/skills/lit-adhd/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/37ec82f0477adc415a1dc83b09761df02e0d2ee9/plugins/litclaude/skills/lit-adhd/SKILL.md) |
-| `lit-brainstorm` | Native product | [plugins/litclaude/skills/lit-brainstorm/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/37ec82f0477adc415a1dc83b09761df02e0d2ee9/plugins/litclaude/skills/lit-brainstorm/SKILL.md) |
-| `lit-burnoff-file` | Native product | [plugins/litclaude/skills/lit-burnoff-file/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/37ec82f0477adc415a1dc83b09761df02e0d2ee9/plugins/litclaude/skills/lit-burnoff-file/SKILL.md) |
-| `lit-burnoff` | Native product | [plugins/litclaude/skills/lit-burnoff/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/37ec82f0477adc415a1dc83b09761df02e0d2ee9/plugins/litclaude/skills/lit-burnoff/SKILL.md) |
-| `lit-code` | Native product | [plugins/litclaude/skills/lit-code/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/37ec82f0477adc415a1dc83b09761df02e0d2ee9/plugins/litclaude/skills/lit-code/SKILL.md) |
-| `lit-commit` | Native product | [plugins/litclaude/skills/lit-commit/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/37ec82f0477adc415a1dc83b09761df02e0d2ee9/plugins/litclaude/skills/lit-commit/SKILL.md) |
-| `lit-comprehend` | Native product | [plugins/litclaude/skills/lit-comprehend/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/37ec82f0477adc415a1dc83b09761df02e0d2ee9/plugins/litclaude/skills/lit-comprehend/SKILL.md) |
-| `lit-crucible` | Native product | [plugins/litclaude/skills/lit-crucible/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/37ec82f0477adc415a1dc83b09761df02e0d2ee9/plugins/litclaude/skills/lit-crucible/SKILL.md) |
-| `lit-diagram-drawer` | Pointer to the `figures` extension | [plugins/litclaude/skills/lit-diagram-drawer/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/37ec82f0477adc415a1dc83b09761df02e0d2ee9/plugins/litclaude/skills/lit-diagram-drawer/SKILL.md) |
-| `lit-docx` | Pointer to the `documents` extension | [plugins/litclaude/skills/lit-docx/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/37ec82f0477adc415a1dc83b09761df02e0d2ee9/plugins/litclaude/skills/lit-docx/SKILL.md) |
-| `lit-handoff` | Native product | [plugins/litclaude/skills/lit-handoff/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/37ec82f0477adc415a1dc83b09761df02e0d2ee9/plugins/litclaude/skills/lit-handoff/SKILL.md) |
-| `lit-hijack` | Native product | [plugins/litclaude/skills/lit-hijack/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/37ec82f0477adc415a1dc83b09761df02e0d2ee9/plugins/litclaude/skills/lit-hijack/SKILL.md) |
-| `lit-humanizer` | Native product | [plugins/litclaude/skills/lit-humanizer/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/37ec82f0477adc415a1dc83b09761df02e0d2ee9/plugins/litclaude/skills/lit-humanizer/SKILL.md) |
-| `lit-init` | Native product | [plugins/litclaude/skills/lit-init/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/37ec82f0477adc415a1dc83b09761df02e0d2ee9/plugins/litclaude/skills/lit-init/SKILL.md) |
-| `lit-loop` | Native product | [plugins/litclaude/skills/lit-loop/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/37ec82f0477adc415a1dc83b09761df02e0d2ee9/plugins/litclaude/skills/lit-loop/SKILL.md) |
-| `lit-plan` | Native product | [plugins/litclaude/skills/lit-plan/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/37ec82f0477adc415a1dc83b09761df02e0d2ee9/plugins/litclaude/skills/lit-plan/SKILL.md) |
-| `lit-pptx` | Pointer to the `decks` extension | [plugins/litclaude/skills/lit-pptx/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/37ec82f0477adc415a1dc83b09761df02e0d2ee9/plugins/litclaude/skills/lit-pptx/SKILL.md) |
-| `lit-schematic` | Pointer to the `figures` extension | [plugins/litclaude/skills/lit-schematic/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/37ec82f0477adc415a1dc83b09761df02e0d2ee9/plugins/litclaude/skills/lit-schematic/SKILL.md) |
-| `lit-scientific-visualization` | Pointer to the `figures` extension | [plugins/litclaude/skills/lit-scientific-visualization/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/37ec82f0477adc415a1dc83b09761df02e0d2ee9/plugins/litclaude/skills/lit-scientific-visualization/SKILL.md) |
-| `lit-team` | Native product | [plugins/litclaude/skills/lit-team/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/37ec82f0477adc415a1dc83b09761df02e0d2ee9/plugins/litclaude/skills/lit-team/SKILL.md) |
-| `lit-typographic-motion` | Pointer to the `video-covers` extension | [plugins/litclaude/skills/lit-typographic-motion/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/37ec82f0477adc415a1dc83b09761df02e0d2ee9/plugins/litclaude/skills/lit-typographic-motion/SKILL.md) |
-| `lit-xlsx` | Pointer to the `sheets` extension | [plugins/litclaude/skills/lit-xlsx/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/37ec82f0477adc415a1dc83b09761df02e0d2ee9/plugins/litclaude/skills/lit-xlsx/SKILL.md) |
-| `litgoal` | Native product | [plugins/litclaude/skills/litgoal/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/37ec82f0477adc415a1dc83b09761df02e0d2ee9/plugins/litclaude/skills/litgoal/SKILL.md) |
-| `litresearch` | Native product | [plugins/litclaude/skills/litresearch/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/37ec82f0477adc415a1dc83b09761df02e0d2ee9/plugins/litclaude/skills/litresearch/SKILL.md) |
-| `litwork` | Native product | [plugins/litclaude/skills/litwork/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/37ec82f0477adc415a1dc83b09761df02e0d2ee9/plugins/litclaude/skills/litwork/SKILL.md) |
-| `lsp-setup` | Native product | [plugins/litclaude/skills/lsp-setup/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/37ec82f0477adc415a1dc83b09761df02e0d2ee9/plugins/litclaude/skills/lsp-setup/SKILL.md) |
-| `lsp` | Native product | [plugins/litclaude/skills/lsp/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/37ec82f0477adc415a1dc83b09761df02e0d2ee9/plugins/litclaude/skills/lsp/SKILL.md) |
-| `readme-studio` | Pointer to the `video-covers` extension | [plugins/litclaude/skills/readme-studio/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/37ec82f0477adc415a1dc83b09761df02e0d2ee9/plugins/litclaude/skills/readme-studio/SKILL.md) |
-| `refactor` | Native product | [plugins/litclaude/skills/refactor/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/37ec82f0477adc415a1dc83b09761df02e0d2ee9/plugins/litclaude/skills/refactor/SKILL.md) |
-| `review-work` | Native product | [plugins/litclaude/skills/review-work/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/37ec82f0477adc415a1dc83b09761df02e0d2ee9/plugins/litclaude/skills/review-work/SKILL.md) |
-| `rules` | Native product | [plugins/litclaude/skills/rules/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/37ec82f0477adc415a1dc83b09761df02e0d2ee9/plugins/litclaude/skills/rules/SKILL.md) |
-| `start-work` | Native product | [plugins/litclaude/skills/start-work/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/37ec82f0477adc415a1dc83b09761df02e0d2ee9/plugins/litclaude/skills/start-work/SKILL.md) |
-| `structural-search` | Native product | [plugins/litclaude/skills/structural-search/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/37ec82f0477adc415a1dc83b09761df02e0d2ee9/plugins/litclaude/skills/structural-search/SKILL.md) |
-| `ultra-brainstorm` | Native product | [plugins/litclaude/skills/ultra-brainstorm/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/37ec82f0477adc415a1dc83b09761df02e0d2ee9/plugins/litclaude/skills/ultra-brainstorm/SKILL.md) |
-| `visual-qa` | Pointer to the `design` extension | [plugins/litclaude/skills/visual-qa/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/37ec82f0477adc415a1dc83b09761df02e0d2ee9/plugins/litclaude/skills/visual-qa/SKILL.md) |
-| `wikify` | Native product | [plugins/litclaude/skills/wikify/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/37ec82f0477adc415a1dc83b09761df02e0d2ee9/plugins/litclaude/skills/wikify/SKILL.md) |
+| `autoconference` | Native product | [plugins/litclaude/skills/autoconference/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/781c3438646f45e6de6539ce6d0ed3202c256c72/plugins/litclaude/skills/autoconference/SKILL.md) |
+| `autoresearch` | Native product | [plugins/litclaude/skills/autoresearch/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/781c3438646f45e6de6539ce6d0ed3202c256c72/plugins/litclaude/skills/autoresearch/SKILL.md) |
+| `browser-drive` | Native product | [plugins/litclaude/skills/browser-drive/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/781c3438646f45e6de6539ce6d0ed3202c256c72/plugins/litclaude/skills/browser-drive/SKILL.md) |
+| `comment-checker` | Native product | [plugins/litclaude/skills/comment-checker/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/781c3438646f45e6de6539ce6d0ed3202c256c72/plugins/litclaude/skills/comment-checker/SKILL.md) |
+| `debugging` | Native product | [plugins/litclaude/skills/debugging/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/781c3438646f45e6de6539ce6d0ed3202c256c72/plugins/litclaude/skills/debugging/SKILL.md) |
+| `deep-interview` | Native product | [plugins/litclaude/skills/deep-interview/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/781c3438646f45e6de6539ce6d0ed3202c256c72/plugins/litclaude/skills/deep-interview/SKILL.md) |
+| `frontend-ui-ux` | Pointer to the `design` extension | [plugins/litclaude/skills/frontend-ui-ux/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/781c3438646f45e6de6539ce6d0ed3202c256c72/plugins/litclaude/skills/frontend-ui-ux/SKILL.md) |
+| `lit-adhd` | Native product | [plugins/litclaude/skills/lit-adhd/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/781c3438646f45e6de6539ce6d0ed3202c256c72/plugins/litclaude/skills/lit-adhd/SKILL.md) |
+| `lit-brainstorm` | Native product | [plugins/litclaude/skills/lit-brainstorm/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/781c3438646f45e6de6539ce6d0ed3202c256c72/plugins/litclaude/skills/lit-brainstorm/SKILL.md) |
+| `lit-burnoff-file` | Native product | [plugins/litclaude/skills/lit-burnoff-file/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/781c3438646f45e6de6539ce6d0ed3202c256c72/plugins/litclaude/skills/lit-burnoff-file/SKILL.md) |
+| `lit-burnoff` | Native product | [plugins/litclaude/skills/lit-burnoff/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/781c3438646f45e6de6539ce6d0ed3202c256c72/plugins/litclaude/skills/lit-burnoff/SKILL.md) |
+| `lit-code` | Native product | [plugins/litclaude/skills/lit-code/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/781c3438646f45e6de6539ce6d0ed3202c256c72/plugins/litclaude/skills/lit-code/SKILL.md) |
+| `lit-commit` | Native product | [plugins/litclaude/skills/lit-commit/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/781c3438646f45e6de6539ce6d0ed3202c256c72/plugins/litclaude/skills/lit-commit/SKILL.md) |
+| `lit-comprehend` | Native product | [plugins/litclaude/skills/lit-comprehend/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/781c3438646f45e6de6539ce6d0ed3202c256c72/plugins/litclaude/skills/lit-comprehend/SKILL.md) |
+| `lit-crucible` | Native product | [plugins/litclaude/skills/lit-crucible/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/781c3438646f45e6de6539ce6d0ed3202c256c72/plugins/litclaude/skills/lit-crucible/SKILL.md) |
+| `lit-diagram-drawer` | Pointer to the `figures` extension | [plugins/litclaude/skills/lit-diagram-drawer/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/781c3438646f45e6de6539ce6d0ed3202c256c72/plugins/litclaude/skills/lit-diagram-drawer/SKILL.md) |
+| `lit-docx` | Pointer to the `documents` extension | [plugins/litclaude/skills/lit-docx/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/781c3438646f45e6de6539ce6d0ed3202c256c72/plugins/litclaude/skills/lit-docx/SKILL.md) |
+| `lit-handoff` | Native product | [plugins/litclaude/skills/lit-handoff/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/781c3438646f45e6de6539ce6d0ed3202c256c72/plugins/litclaude/skills/lit-handoff/SKILL.md) |
+| `lit-hijack` | Native product | [plugins/litclaude/skills/lit-hijack/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/781c3438646f45e6de6539ce6d0ed3202c256c72/plugins/litclaude/skills/lit-hijack/SKILL.md) |
+| `lit-humanizer` | Native product | [plugins/litclaude/skills/lit-humanizer/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/781c3438646f45e6de6539ce6d0ed3202c256c72/plugins/litclaude/skills/lit-humanizer/SKILL.md) |
+| `lit-init` | Native product | [plugins/litclaude/skills/lit-init/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/781c3438646f45e6de6539ce6d0ed3202c256c72/plugins/litclaude/skills/lit-init/SKILL.md) |
+| `lit-loop` | Native product | [plugins/litclaude/skills/lit-loop/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/781c3438646f45e6de6539ce6d0ed3202c256c72/plugins/litclaude/skills/lit-loop/SKILL.md) |
+| `lit-plan` | Native product | [plugins/litclaude/skills/lit-plan/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/781c3438646f45e6de6539ce6d0ed3202c256c72/plugins/litclaude/skills/lit-plan/SKILL.md) |
+| `lit-pptx` | Pointer to the `decks` extension | [plugins/litclaude/skills/lit-pptx/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/781c3438646f45e6de6539ce6d0ed3202c256c72/plugins/litclaude/skills/lit-pptx/SKILL.md) |
+| `lit-schematic` | Pointer to the `figures` extension | [plugins/litclaude/skills/lit-schematic/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/781c3438646f45e6de6539ce6d0ed3202c256c72/plugins/litclaude/skills/lit-schematic/SKILL.md) |
+| `lit-scientific-visualization` | Pointer to the `figures` extension | [plugins/litclaude/skills/lit-scientific-visualization/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/781c3438646f45e6de6539ce6d0ed3202c256c72/plugins/litclaude/skills/lit-scientific-visualization/SKILL.md) |
+| `lit-team` | Native product | [plugins/litclaude/skills/lit-team/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/781c3438646f45e6de6539ce6d0ed3202c256c72/plugins/litclaude/skills/lit-team/SKILL.md) |
+| `lit-typographic-motion` | Pointer to the `video-covers` extension | [plugins/litclaude/skills/lit-typographic-motion/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/781c3438646f45e6de6539ce6d0ed3202c256c72/plugins/litclaude/skills/lit-typographic-motion/SKILL.md) |
+| `lit-xlsx` | Pointer to the `sheets` extension | [plugins/litclaude/skills/lit-xlsx/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/781c3438646f45e6de6539ce6d0ed3202c256c72/plugins/litclaude/skills/lit-xlsx/SKILL.md) |
+| `litgoal` | Native product | [plugins/litclaude/skills/litgoal/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/781c3438646f45e6de6539ce6d0ed3202c256c72/plugins/litclaude/skills/litgoal/SKILL.md) |
+| `litresearch` | Native product | [plugins/litclaude/skills/litresearch/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/781c3438646f45e6de6539ce6d0ed3202c256c72/plugins/litclaude/skills/litresearch/SKILL.md) |
+| `litwork` | Native product | [plugins/litclaude/skills/litwork/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/781c3438646f45e6de6539ce6d0ed3202c256c72/plugins/litclaude/skills/litwork/SKILL.md) |
+| `lsp-setup` | Native product | [plugins/litclaude/skills/lsp-setup/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/781c3438646f45e6de6539ce6d0ed3202c256c72/plugins/litclaude/skills/lsp-setup/SKILL.md) |
+| `lsp` | Native product | [plugins/litclaude/skills/lsp/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/781c3438646f45e6de6539ce6d0ed3202c256c72/plugins/litclaude/skills/lsp/SKILL.md) |
+| `readme-studio` | Pointer to the `video-covers` extension | [plugins/litclaude/skills/readme-studio/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/781c3438646f45e6de6539ce6d0ed3202c256c72/plugins/litclaude/skills/readme-studio/SKILL.md) |
+| `refactor` | Native product | [plugins/litclaude/skills/refactor/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/781c3438646f45e6de6539ce6d0ed3202c256c72/plugins/litclaude/skills/refactor/SKILL.md) |
+| `review-work` | Native product | [plugins/litclaude/skills/review-work/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/781c3438646f45e6de6539ce6d0ed3202c256c72/plugins/litclaude/skills/review-work/SKILL.md) |
+| `rules` | Native product | [plugins/litclaude/skills/rules/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/781c3438646f45e6de6539ce6d0ed3202c256c72/plugins/litclaude/skills/rules/SKILL.md) |
+| `start-work` | Native product | [plugins/litclaude/skills/start-work/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/781c3438646f45e6de6539ce6d0ed3202c256c72/plugins/litclaude/skills/start-work/SKILL.md) |
+| `structural-search` | Native product | [plugins/litclaude/skills/structural-search/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/781c3438646f45e6de6539ce6d0ed3202c256c72/plugins/litclaude/skills/structural-search/SKILL.md) |
+| `ultra-brainstorm` | Native product | [plugins/litclaude/skills/ultra-brainstorm/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/781c3438646f45e6de6539ce6d0ed3202c256c72/plugins/litclaude/skills/ultra-brainstorm/SKILL.md) |
+| `visual-qa` | Pointer to the `design` extension | [plugins/litclaude/skills/visual-qa/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/781c3438646f45e6de6539ce6d0ed3202c256c72/plugins/litclaude/skills/visual-qa/SKILL.md) |
+| `wikify` | Native product | [plugins/litclaude/skills/wikify/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/781c3438646f45e6de6539ce6d0ed3202c256c72/plugins/litclaude/skills/wikify/SKILL.md) |
 
 Supporting documents, preserved as inventory rather than independent routes:
 
-- [plugins/litclaude/vendor/autoconference/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/37ec82f0477adc415a1dc83b09761df02e0d2ee9/plugins/litclaude/vendor/autoconference/SKILL.md) — vendor-reference
-- [plugins/litclaude/vendor/autoconference/skills/analyze/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/37ec82f0477adc415a1dc83b09761df02e0d2ee9/plugins/litclaude/vendor/autoconference/skills/analyze/SKILL.md) — vendor-reference
-- [plugins/litclaude/vendor/autoconference/skills/autoconference/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/37ec82f0477adc415a1dc83b09761df02e0d2ee9/plugins/litclaude/vendor/autoconference/skills/autoconference/SKILL.md) — vendor-reference
-- [plugins/litclaude/vendor/autoconference/skills/debate/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/37ec82f0477adc415a1dc83b09761df02e0d2ee9/plugins/litclaude/vendor/autoconference/skills/debate/SKILL.md) — vendor-reference
-- [plugins/litclaude/vendor/autoconference/skills/plan/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/37ec82f0477adc415a1dc83b09761df02e0d2ee9/plugins/litclaude/vendor/autoconference/skills/plan/SKILL.md) — vendor-reference
-- [plugins/litclaude/vendor/autoconference/skills/resume/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/37ec82f0477adc415a1dc83b09761df02e0d2ee9/plugins/litclaude/vendor/autoconference/skills/resume/SKILL.md) — vendor-reference
-- [plugins/litclaude/vendor/autoconference/skills/ship/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/37ec82f0477adc415a1dc83b09761df02e0d2ee9/plugins/litclaude/vendor/autoconference/skills/ship/SKILL.md) — vendor-reference
-- [plugins/litclaude/vendor/autoconference/skills/survey/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/37ec82f0477adc415a1dc83b09761df02e0d2ee9/plugins/litclaude/vendor/autoconference/skills/survey/SKILL.md) — vendor-reference
-- [plugins/litclaude/vendor/autoresearch/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/37ec82f0477adc415a1dc83b09761df02e0d2ee9/plugins/litclaude/vendor/autoresearch/SKILL.md) — vendor-reference
-- [plugins/litclaude/vendor/autoresearch/skills/autoresearch/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/37ec82f0477adc415a1dc83b09761df02e0d2ee9/plugins/litclaude/vendor/autoresearch/skills/autoresearch/SKILL.md) — vendor-reference
-- [plugins/litclaude/vendor/autoresearch/skills/debug/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/37ec82f0477adc415a1dc83b09761df02e0d2ee9/plugins/litclaude/vendor/autoresearch/skills/debug/SKILL.md) — vendor-reference
-- [plugins/litclaude/vendor/autoresearch/skills/fix/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/37ec82f0477adc415a1dc83b09761df02e0d2ee9/plugins/litclaude/vendor/autoresearch/skills/fix/SKILL.md) — vendor-reference
-- [plugins/litclaude/vendor/autoresearch/skills/learn/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/37ec82f0477adc415a1dc83b09761df02e0d2ee9/plugins/litclaude/vendor/autoresearch/skills/learn/SKILL.md) — vendor-reference
-- [plugins/litclaude/vendor/autoresearch/skills/plan/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/37ec82f0477adc415a1dc83b09761df02e0d2ee9/plugins/litclaude/vendor/autoresearch/skills/plan/SKILL.md) — vendor-reference
-- [plugins/litclaude/vendor/autoresearch/skills/predict/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/37ec82f0477adc415a1dc83b09761df02e0d2ee9/plugins/litclaude/vendor/autoresearch/skills/predict/SKILL.md) — vendor-reference
-- [plugins/litclaude/vendor/autoresearch/skills/reason/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/37ec82f0477adc415a1dc83b09761df02e0d2ee9/plugins/litclaude/vendor/autoresearch/skills/reason/SKILL.md) — vendor-reference
-- [plugins/litclaude/vendor/autoresearch/skills/scenario/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/37ec82f0477adc415a1dc83b09761df02e0d2ee9/plugins/litclaude/vendor/autoresearch/skills/scenario/SKILL.md) — vendor-reference
-- [plugins/litclaude/vendor/autoresearch/skills/security/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/37ec82f0477adc415a1dc83b09761df02e0d2ee9/plugins/litclaude/vendor/autoresearch/skills/security/SKILL.md) — vendor-reference
-- [plugins/litclaude/vendor/autoresearch/skills/ship/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/37ec82f0477adc415a1dc83b09761df02e0d2ee9/plugins/litclaude/vendor/autoresearch/skills/ship/SKILL.md) — vendor-reference
-- [plugins/litclaude/vendor/handoff/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/37ec82f0477adc415a1dc83b09761df02e0d2ee9/plugins/litclaude/vendor/handoff/SKILL.md) — vendor-reference
-- [plugins/litclaude/vendor/llm-wikify/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/37ec82f0477adc415a1dc83b09761df02e0d2ee9/plugins/litclaude/vendor/llm-wikify/SKILL.md) — vendor-reference
+- [plugins/litclaude/vendor/autoconference/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/781c3438646f45e6de6539ce6d0ed3202c256c72/plugins/litclaude/vendor/autoconference/SKILL.md) — vendor-reference
+- [plugins/litclaude/vendor/autoconference/skills/analyze/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/781c3438646f45e6de6539ce6d0ed3202c256c72/plugins/litclaude/vendor/autoconference/skills/analyze/SKILL.md) — vendor-reference
+- [plugins/litclaude/vendor/autoconference/skills/autoconference/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/781c3438646f45e6de6539ce6d0ed3202c256c72/plugins/litclaude/vendor/autoconference/skills/autoconference/SKILL.md) — vendor-reference
+- [plugins/litclaude/vendor/autoconference/skills/debate/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/781c3438646f45e6de6539ce6d0ed3202c256c72/plugins/litclaude/vendor/autoconference/skills/debate/SKILL.md) — vendor-reference
+- [plugins/litclaude/vendor/autoconference/skills/plan/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/781c3438646f45e6de6539ce6d0ed3202c256c72/plugins/litclaude/vendor/autoconference/skills/plan/SKILL.md) — vendor-reference
+- [plugins/litclaude/vendor/autoconference/skills/resume/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/781c3438646f45e6de6539ce6d0ed3202c256c72/plugins/litclaude/vendor/autoconference/skills/resume/SKILL.md) — vendor-reference
+- [plugins/litclaude/vendor/autoconference/skills/ship/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/781c3438646f45e6de6539ce6d0ed3202c256c72/plugins/litclaude/vendor/autoconference/skills/ship/SKILL.md) — vendor-reference
+- [plugins/litclaude/vendor/autoconference/skills/survey/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/781c3438646f45e6de6539ce6d0ed3202c256c72/plugins/litclaude/vendor/autoconference/skills/survey/SKILL.md) — vendor-reference
+- [plugins/litclaude/vendor/autoresearch/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/781c3438646f45e6de6539ce6d0ed3202c256c72/plugins/litclaude/vendor/autoresearch/SKILL.md) — vendor-reference
+- [plugins/litclaude/vendor/autoresearch/skills/autoresearch/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/781c3438646f45e6de6539ce6d0ed3202c256c72/plugins/litclaude/vendor/autoresearch/skills/autoresearch/SKILL.md) — vendor-reference
+- [plugins/litclaude/vendor/autoresearch/skills/debug/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/781c3438646f45e6de6539ce6d0ed3202c256c72/plugins/litclaude/vendor/autoresearch/skills/debug/SKILL.md) — vendor-reference
+- [plugins/litclaude/vendor/autoresearch/skills/fix/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/781c3438646f45e6de6539ce6d0ed3202c256c72/plugins/litclaude/vendor/autoresearch/skills/fix/SKILL.md) — vendor-reference
+- [plugins/litclaude/vendor/autoresearch/skills/learn/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/781c3438646f45e6de6539ce6d0ed3202c256c72/plugins/litclaude/vendor/autoresearch/skills/learn/SKILL.md) — vendor-reference
+- [plugins/litclaude/vendor/autoresearch/skills/plan/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/781c3438646f45e6de6539ce6d0ed3202c256c72/plugins/litclaude/vendor/autoresearch/skills/plan/SKILL.md) — vendor-reference
+- [plugins/litclaude/vendor/autoresearch/skills/predict/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/781c3438646f45e6de6539ce6d0ed3202c256c72/plugins/litclaude/vendor/autoresearch/skills/predict/SKILL.md) — vendor-reference
+- [plugins/litclaude/vendor/autoresearch/skills/reason/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/781c3438646f45e6de6539ce6d0ed3202c256c72/plugins/litclaude/vendor/autoresearch/skills/reason/SKILL.md) — vendor-reference
+- [plugins/litclaude/vendor/autoresearch/skills/scenario/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/781c3438646f45e6de6539ce6d0ed3202c256c72/plugins/litclaude/vendor/autoresearch/skills/scenario/SKILL.md) — vendor-reference
+- [plugins/litclaude/vendor/autoresearch/skills/security/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/781c3438646f45e6de6539ce6d0ed3202c256c72/plugins/litclaude/vendor/autoresearch/skills/security/SKILL.md) — vendor-reference
+- [plugins/litclaude/vendor/autoresearch/skills/ship/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/781c3438646f45e6de6539ce6d0ed3202c256c72/plugins/litclaude/vendor/autoresearch/skills/ship/SKILL.md) — vendor-reference
+- [plugins/litclaude/vendor/handoff/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/781c3438646f45e6de6539ce6d0ed3202c256c72/plugins/litclaude/vendor/handoff/SKILL.md) — vendor-reference
+- [plugins/litclaude/vendor/llm-wikify/SKILL.md](https://github.com/wjgoarxiv/litclaude/blob/781c3438646f45e6de6539ce6d0ed3202c256c72/plugins/litclaude/vendor/llm-wikify/SKILL.md) — vendor-reference
 
 ### Hermes Agent — 1.1.25
 
@@ -206,65 +206,65 @@ Supporting documents, preserved as inventory rather than independent routes:
 - [packages/lithermes-installer/assets/lithermes-plugin/skills/wikify/modes/save/SKILL.md](https://github.com/wjgoarxiv/lithermes/blob/5bba1d7ffd83ceff8c6d5122771ecf737602c8c7/packages/lithermes-installer/assets/lithermes-plugin/skills/wikify/modes/save/SKILL.md) — nested-mode
 - [packages/lithermes-installer/assets/lithermes-plugin/vendor/handoff/SKILL.md](https://github.com/wjgoarxiv/lithermes/blob/5bba1d7ffd83ceff8c6d5122771ecf737602c8c7/packages/lithermes-installer/assets/lithermes-plugin/vendor/handoff/SKILL.md) — vendor-reference
 
-### Codex CLI — 1.1.25
+### Codex CLI — 1.1.27
 
 48 native entries, 10 of them extension pointers; 2 supporting skill documents.
 
 | Skill | Distribution | Source path |
 |---|---|---|
-| `autoconference` | Native product | [plugins/litcodex/skills/autoconference/SKILL.md](https://github.com/wjgoarxiv/litcodex/blob/415014ab29ce9266b26303b0011afd4c0f47750d/plugins/litcodex/skills/autoconference/SKILL.md) |
-| `autoresearch` | Native product | [plugins/litcodex/skills/autoresearch/SKILL.md](https://github.com/wjgoarxiv/litcodex/blob/415014ab29ce9266b26303b0011afd4c0f47750d/plugins/litcodex/skills/autoresearch/SKILL.md) |
-| `browser-drive` | Native product | [plugins/litcodex/skills/browser-drive/SKILL.md](https://github.com/wjgoarxiv/litcodex/blob/415014ab29ce9266b26303b0011afd4c0f47750d/plugins/litcodex/skills/browser-drive/SKILL.md) |
-| `coding-session-audit` | Native product | [plugins/litcodex/skills/coding-session-audit/SKILL.md](https://github.com/wjgoarxiv/litcodex/blob/415014ab29ce9266b26303b0011afd4c0f47750d/plugins/litcodex/skills/coding-session-audit/SKILL.md) |
-| `comment-checker` | Native product | [plugins/litcodex/skills/comment-checker/SKILL.md](https://github.com/wjgoarxiv/litcodex/blob/415014ab29ce9266b26303b0011afd4c0f47750d/plugins/litcodex/skills/comment-checker/SKILL.md) |
-| `debugging` | Native product | [plugins/litcodex/skills/debugging/SKILL.md](https://github.com/wjgoarxiv/litcodex/blob/415014ab29ce9266b26303b0011afd4c0f47750d/plugins/litcodex/skills/debugging/SKILL.md) |
-| `deep-interview` | Native product | [plugins/litcodex/skills/deep-interview/SKILL.md](https://github.com/wjgoarxiv/litcodex/blob/415014ab29ce9266b26303b0011afd4c0f47750d/plugins/litcodex/skills/deep-interview/SKILL.md) |
-| `frontend-ui-ux` | Pointer to the `design` extension | [plugins/litcodex/skills/frontend-ui-ux/SKILL.md](https://github.com/wjgoarxiv/litcodex/blob/415014ab29ce9266b26303b0011afd4c0f47750d/plugins/litcodex/skills/frontend-ui-ux/SKILL.md) |
-| `lit-adhd` | Native product | [plugins/litcodex/skills/lit-adhd/SKILL.md](https://github.com/wjgoarxiv/litcodex/blob/415014ab29ce9266b26303b0011afd4c0f47750d/plugins/litcodex/skills/lit-adhd/SKILL.md) |
-| `lit-brainstorm` | Native product | [plugins/litcodex/skills/lit-brainstorm/SKILL.md](https://github.com/wjgoarxiv/litcodex/blob/415014ab29ce9266b26303b0011afd4c0f47750d/plugins/litcodex/skills/lit-brainstorm/SKILL.md) |
-| `lit-burnoff-file` | Native product | [plugins/litcodex/skills/lit-burnoff-file/SKILL.md](https://github.com/wjgoarxiv/litcodex/blob/415014ab29ce9266b26303b0011afd4c0f47750d/plugins/litcodex/skills/lit-burnoff-file/SKILL.md) |
-| `lit-burnoff` | Native product | [plugins/litcodex/skills/lit-burnoff/SKILL.md](https://github.com/wjgoarxiv/litcodex/blob/415014ab29ce9266b26303b0011afd4c0f47750d/plugins/litcodex/skills/lit-burnoff/SKILL.md) |
-| `lit-code` | Native product | [plugins/litcodex/skills/lit-code/SKILL.md](https://github.com/wjgoarxiv/litcodex/blob/415014ab29ce9266b26303b0011afd4c0f47750d/plugins/litcodex/skills/lit-code/SKILL.md) |
-| `lit-commit` | Native product | [plugins/litcodex/skills/lit-commit/SKILL.md](https://github.com/wjgoarxiv/litcodex/blob/415014ab29ce9266b26303b0011afd4c0f47750d/plugins/litcodex/skills/lit-commit/SKILL.md) |
-| `lit-comprehend` | Native product | [plugins/litcodex/skills/lit-comprehend/SKILL.md](https://github.com/wjgoarxiv/litcodex/blob/415014ab29ce9266b26303b0011afd4c0f47750d/plugins/litcodex/skills/lit-comprehend/SKILL.md) |
-| `lit-crucible` | Native product | [plugins/litcodex/skills/lit-crucible/SKILL.md](https://github.com/wjgoarxiv/litcodex/blob/415014ab29ce9266b26303b0011afd4c0f47750d/plugins/litcodex/skills/lit-crucible/SKILL.md) |
-| `lit-diagram-drawer` | Pointer to the `figures` extension | [plugins/litcodex/skills/lit-diagram-drawer/SKILL.md](https://github.com/wjgoarxiv/litcodex/blob/415014ab29ce9266b26303b0011afd4c0f47750d/plugins/litcodex/skills/lit-diagram-drawer/SKILL.md) |
-| `lit-docx` | Pointer to the `documents` extension | [plugins/litcodex/skills/lit-docx/SKILL.md](https://github.com/wjgoarxiv/litcodex/blob/415014ab29ce9266b26303b0011afd4c0f47750d/plugins/litcodex/skills/lit-docx/SKILL.md) |
-| `lit-fetch` | Native product | [plugins/litcodex/skills/lit-fetch/SKILL.md](https://github.com/wjgoarxiv/litcodex/blob/415014ab29ce9266b26303b0011afd4c0f47750d/plugins/litcodex/skills/lit-fetch/SKILL.md) |
-| `lit-handoff` | Native product | [plugins/litcodex/skills/lit-handoff/SKILL.md](https://github.com/wjgoarxiv/litcodex/blob/415014ab29ce9266b26303b0011afd4c0f47750d/plugins/litcodex/skills/lit-handoff/SKILL.md) |
-| `lit-hijack` | Native product | [plugins/litcodex/skills/lit-hijack/SKILL.md](https://github.com/wjgoarxiv/litcodex/blob/415014ab29ce9266b26303b0011afd4c0f47750d/plugins/litcodex/skills/lit-hijack/SKILL.md) |
-| `lit-humanizer` | Native product | [plugins/litcodex/skills/lit-humanizer/SKILL.md](https://github.com/wjgoarxiv/litcodex/blob/415014ab29ce9266b26303b0011afd4c0f47750d/plugins/litcodex/skills/lit-humanizer/SKILL.md) |
-| `lit-init` | Native product | [plugins/litcodex/skills/lit-init/SKILL.md](https://github.com/wjgoarxiv/litcodex/blob/415014ab29ce9266b26303b0011afd4c0f47750d/plugins/litcodex/skills/lit-init/SKILL.md) |
-| `lit-loop` | Native product | [plugins/litcodex/skills/lit-loop/SKILL.md](https://github.com/wjgoarxiv/litcodex/blob/415014ab29ce9266b26303b0011afd4c0f47750d/plugins/litcodex/skills/lit-loop/SKILL.md) |
-| `lit-plan` | Native product | [plugins/litcodex/skills/lit-plan/SKILL.md](https://github.com/wjgoarxiv/litcodex/blob/415014ab29ce9266b26303b0011afd4c0f47750d/plugins/litcodex/skills/lit-plan/SKILL.md) |
-| `lit-pptx` | Pointer to the `decks` extension | [plugins/litcodex/skills/lit-pptx/SKILL.md](https://github.com/wjgoarxiv/litcodex/blob/415014ab29ce9266b26303b0011afd4c0f47750d/plugins/litcodex/skills/lit-pptx/SKILL.md) |
-| `lit-schematic` | Pointer to the `figures` extension | [plugins/litcodex/skills/lit-schematic/SKILL.md](https://github.com/wjgoarxiv/litcodex/blob/415014ab29ce9266b26303b0011afd4c0f47750d/plugins/litcodex/skills/lit-schematic/SKILL.md) |
-| `lit-scientific-visualization` | Pointer to the `figures` extension | [plugins/litcodex/skills/lit-scientific-visualization/SKILL.md](https://github.com/wjgoarxiv/litcodex/blob/415014ab29ce9266b26303b0011afd4c0f47750d/plugins/litcodex/skills/lit-scientific-visualization/SKILL.md) |
-| `lit-team` | Native product | [plugins/litcodex/skills/lit-team/SKILL.md](https://github.com/wjgoarxiv/litcodex/blob/415014ab29ce9266b26303b0011afd4c0f47750d/plugins/litcodex/skills/lit-team/SKILL.md) |
-| `lit-typographic-motion` | Pointer to the `video-covers` extension | [plugins/litcodex/skills/lit-typographic-motion/SKILL.md](https://github.com/wjgoarxiv/litcodex/blob/415014ab29ce9266b26303b0011afd4c0f47750d/plugins/litcodex/skills/lit-typographic-motion/SKILL.md) |
-| `lit-xlsx` | Pointer to the `sheets` extension | [plugins/litcodex/skills/lit-xlsx/SKILL.md](https://github.com/wjgoarxiv/litcodex/blob/415014ab29ce9266b26303b0011afd4c0f47750d/plugins/litcodex/skills/lit-xlsx/SKILL.md) |
-| `litcodex-contribute-bug-fix` | Native product | [plugins/litcodex/skills/litcodex-contribute-bug-fix/SKILL.md](https://github.com/wjgoarxiv/litcodex/blob/415014ab29ce9266b26303b0011afd4c0f47750d/plugins/litcodex/skills/litcodex-contribute-bug-fix/SKILL.md) |
-| `litcodex-doctor` | Native product | [plugins/litcodex/skills/litcodex-doctor/SKILL.md](https://github.com/wjgoarxiv/litcodex/blob/415014ab29ce9266b26303b0011afd4c0f47750d/plugins/litcodex/skills/litcodex-doctor/SKILL.md) |
-| `litcodex-report-bug` | Native product | [plugins/litcodex/skills/litcodex-report-bug/SKILL.md](https://github.com/wjgoarxiv/litcodex/blob/415014ab29ce9266b26303b0011afd4c0f47750d/plugins/litcodex/skills/litcodex-report-bug/SKILL.md) |
-| `litgoal` | Native product | [plugins/litcodex/skills/litgoal/SKILL.md](https://github.com/wjgoarxiv/litcodex/blob/415014ab29ce9266b26303b0011afd4c0f47750d/plugins/litcodex/skills/litgoal/SKILL.md) |
-| `litresearch` | Native product | [plugins/litcodex/skills/litresearch/SKILL.md](https://github.com/wjgoarxiv/litcodex/blob/415014ab29ce9266b26303b0011afd4c0f47750d/plugins/litcodex/skills/litresearch/SKILL.md) |
-| `litwork` | Native product | [plugins/litcodex/skills/litwork/SKILL.md](https://github.com/wjgoarxiv/litcodex/blob/415014ab29ce9266b26303b0011afd4c0f47750d/plugins/litcodex/skills/litwork/SKILL.md) |
-| `lsp-setup` | Native product | [plugins/litcodex/skills/lsp-setup/SKILL.md](https://github.com/wjgoarxiv/litcodex/blob/415014ab29ce9266b26303b0011afd4c0f47750d/plugins/litcodex/skills/lsp-setup/SKILL.md) |
-| `lsp` | Native product | [plugins/litcodex/skills/lsp/SKILL.md](https://github.com/wjgoarxiv/litcodex/blob/415014ab29ce9266b26303b0011afd4c0f47750d/plugins/litcodex/skills/lsp/SKILL.md) |
-| `readme-studio` | Pointer to the `video-covers` extension | [plugins/litcodex/skills/readme-studio/SKILL.md](https://github.com/wjgoarxiv/litcodex/blob/415014ab29ce9266b26303b0011afd4c0f47750d/plugins/litcodex/skills/readme-studio/SKILL.md) |
-| `refactor` | Native product | [plugins/litcodex/skills/refactor/SKILL.md](https://github.com/wjgoarxiv/litcodex/blob/415014ab29ce9266b26303b0011afd4c0f47750d/plugins/litcodex/skills/refactor/SKILL.md) |
-| `review-work` | Native product | [plugins/litcodex/skills/review-work/SKILL.md](https://github.com/wjgoarxiv/litcodex/blob/415014ab29ce9266b26303b0011afd4c0f47750d/plugins/litcodex/skills/review-work/SKILL.md) |
-| `rules` | Native product | [plugins/litcodex/skills/rules/SKILL.md](https://github.com/wjgoarxiv/litcodex/blob/415014ab29ce9266b26303b0011afd4c0f47750d/plugins/litcodex/skills/rules/SKILL.md) |
-| `start-work` | Native product | [plugins/litcodex/skills/start-work/SKILL.md](https://github.com/wjgoarxiv/litcodex/blob/415014ab29ce9266b26303b0011afd4c0f47750d/plugins/litcodex/skills/start-work/SKILL.md) |
-| `structural-search` | Native product | [plugins/litcodex/skills/structural-search/SKILL.md](https://github.com/wjgoarxiv/litcodex/blob/415014ab29ce9266b26303b0011afd4c0f47750d/plugins/litcodex/skills/structural-search/SKILL.md) |
-| `ultra-brainstorm` | Native product | [plugins/litcodex/skills/ultra-brainstorm/SKILL.md](https://github.com/wjgoarxiv/litcodex/blob/415014ab29ce9266b26303b0011afd4c0f47750d/plugins/litcodex/skills/ultra-brainstorm/SKILL.md) |
-| `visual-qa` | Pointer to the `design` extension | [plugins/litcodex/skills/visual-qa/SKILL.md](https://github.com/wjgoarxiv/litcodex/blob/415014ab29ce9266b26303b0011afd4c0f47750d/plugins/litcodex/skills/visual-qa/SKILL.md) |
-| `wikify` | Native product | [plugins/litcodex/skills/wikify/SKILL.md](https://github.com/wjgoarxiv/litcodex/blob/415014ab29ce9266b26303b0011afd4c0f47750d/plugins/litcodex/skills/wikify/SKILL.md) |
+| `autoconference` | Native product | [plugins/litcodex/skills/autoconference/SKILL.md](https://github.com/wjgoarxiv/litcodex/blob/d4fe328c8674b0cbe11656bec0ac5aba52bf70f4/plugins/litcodex/skills/autoconference/SKILL.md) |
+| `autoresearch` | Native product | [plugins/litcodex/skills/autoresearch/SKILL.md](https://github.com/wjgoarxiv/litcodex/blob/d4fe328c8674b0cbe11656bec0ac5aba52bf70f4/plugins/litcodex/skills/autoresearch/SKILL.md) |
+| `browser-drive` | Native product | [plugins/litcodex/skills/browser-drive/SKILL.md](https://github.com/wjgoarxiv/litcodex/blob/d4fe328c8674b0cbe11656bec0ac5aba52bf70f4/plugins/litcodex/skills/browser-drive/SKILL.md) |
+| `coding-session-audit` | Native product | [plugins/litcodex/skills/coding-session-audit/SKILL.md](https://github.com/wjgoarxiv/litcodex/blob/d4fe328c8674b0cbe11656bec0ac5aba52bf70f4/plugins/litcodex/skills/coding-session-audit/SKILL.md) |
+| `comment-checker` | Native product | [plugins/litcodex/skills/comment-checker/SKILL.md](https://github.com/wjgoarxiv/litcodex/blob/d4fe328c8674b0cbe11656bec0ac5aba52bf70f4/plugins/litcodex/skills/comment-checker/SKILL.md) |
+| `debugging` | Native product | [plugins/litcodex/skills/debugging/SKILL.md](https://github.com/wjgoarxiv/litcodex/blob/d4fe328c8674b0cbe11656bec0ac5aba52bf70f4/plugins/litcodex/skills/debugging/SKILL.md) |
+| `deep-interview` | Native product | [plugins/litcodex/skills/deep-interview/SKILL.md](https://github.com/wjgoarxiv/litcodex/blob/d4fe328c8674b0cbe11656bec0ac5aba52bf70f4/plugins/litcodex/skills/deep-interview/SKILL.md) |
+| `frontend-ui-ux` | Pointer to the `design` extension | [plugins/litcodex/skills/frontend-ui-ux/SKILL.md](https://github.com/wjgoarxiv/litcodex/blob/d4fe328c8674b0cbe11656bec0ac5aba52bf70f4/plugins/litcodex/skills/frontend-ui-ux/SKILL.md) |
+| `lit-adhd` | Native product | [plugins/litcodex/skills/lit-adhd/SKILL.md](https://github.com/wjgoarxiv/litcodex/blob/d4fe328c8674b0cbe11656bec0ac5aba52bf70f4/plugins/litcodex/skills/lit-adhd/SKILL.md) |
+| `lit-brainstorm` | Native product | [plugins/litcodex/skills/lit-brainstorm/SKILL.md](https://github.com/wjgoarxiv/litcodex/blob/d4fe328c8674b0cbe11656bec0ac5aba52bf70f4/plugins/litcodex/skills/lit-brainstorm/SKILL.md) |
+| `lit-burnoff-file` | Native product | [plugins/litcodex/skills/lit-burnoff-file/SKILL.md](https://github.com/wjgoarxiv/litcodex/blob/d4fe328c8674b0cbe11656bec0ac5aba52bf70f4/plugins/litcodex/skills/lit-burnoff-file/SKILL.md) |
+| `lit-burnoff` | Native product | [plugins/litcodex/skills/lit-burnoff/SKILL.md](https://github.com/wjgoarxiv/litcodex/blob/d4fe328c8674b0cbe11656bec0ac5aba52bf70f4/plugins/litcodex/skills/lit-burnoff/SKILL.md) |
+| `lit-code` | Native product | [plugins/litcodex/skills/lit-code/SKILL.md](https://github.com/wjgoarxiv/litcodex/blob/d4fe328c8674b0cbe11656bec0ac5aba52bf70f4/plugins/litcodex/skills/lit-code/SKILL.md) |
+| `lit-commit` | Native product | [plugins/litcodex/skills/lit-commit/SKILL.md](https://github.com/wjgoarxiv/litcodex/blob/d4fe328c8674b0cbe11656bec0ac5aba52bf70f4/plugins/litcodex/skills/lit-commit/SKILL.md) |
+| `lit-comprehend` | Native product | [plugins/litcodex/skills/lit-comprehend/SKILL.md](https://github.com/wjgoarxiv/litcodex/blob/d4fe328c8674b0cbe11656bec0ac5aba52bf70f4/plugins/litcodex/skills/lit-comprehend/SKILL.md) |
+| `lit-crucible` | Native product | [plugins/litcodex/skills/lit-crucible/SKILL.md](https://github.com/wjgoarxiv/litcodex/blob/d4fe328c8674b0cbe11656bec0ac5aba52bf70f4/plugins/litcodex/skills/lit-crucible/SKILL.md) |
+| `lit-diagram-drawer` | Pointer to the `figures` extension | [plugins/litcodex/skills/lit-diagram-drawer/SKILL.md](https://github.com/wjgoarxiv/litcodex/blob/d4fe328c8674b0cbe11656bec0ac5aba52bf70f4/plugins/litcodex/skills/lit-diagram-drawer/SKILL.md) |
+| `lit-docx` | Pointer to the `documents` extension | [plugins/litcodex/skills/lit-docx/SKILL.md](https://github.com/wjgoarxiv/litcodex/blob/d4fe328c8674b0cbe11656bec0ac5aba52bf70f4/plugins/litcodex/skills/lit-docx/SKILL.md) |
+| `lit-fetch` | Native product | [plugins/litcodex/skills/lit-fetch/SKILL.md](https://github.com/wjgoarxiv/litcodex/blob/d4fe328c8674b0cbe11656bec0ac5aba52bf70f4/plugins/litcodex/skills/lit-fetch/SKILL.md) |
+| `lit-handoff` | Native product | [plugins/litcodex/skills/lit-handoff/SKILL.md](https://github.com/wjgoarxiv/litcodex/blob/d4fe328c8674b0cbe11656bec0ac5aba52bf70f4/plugins/litcodex/skills/lit-handoff/SKILL.md) |
+| `lit-hijack` | Native product | [plugins/litcodex/skills/lit-hijack/SKILL.md](https://github.com/wjgoarxiv/litcodex/blob/d4fe328c8674b0cbe11656bec0ac5aba52bf70f4/plugins/litcodex/skills/lit-hijack/SKILL.md) |
+| `lit-humanizer` | Native product | [plugins/litcodex/skills/lit-humanizer/SKILL.md](https://github.com/wjgoarxiv/litcodex/blob/d4fe328c8674b0cbe11656bec0ac5aba52bf70f4/plugins/litcodex/skills/lit-humanizer/SKILL.md) |
+| `lit-init` | Native product | [plugins/litcodex/skills/lit-init/SKILL.md](https://github.com/wjgoarxiv/litcodex/blob/d4fe328c8674b0cbe11656bec0ac5aba52bf70f4/plugins/litcodex/skills/lit-init/SKILL.md) |
+| `lit-loop` | Native product | [plugins/litcodex/skills/lit-loop/SKILL.md](https://github.com/wjgoarxiv/litcodex/blob/d4fe328c8674b0cbe11656bec0ac5aba52bf70f4/plugins/litcodex/skills/lit-loop/SKILL.md) |
+| `lit-plan` | Native product | [plugins/litcodex/skills/lit-plan/SKILL.md](https://github.com/wjgoarxiv/litcodex/blob/d4fe328c8674b0cbe11656bec0ac5aba52bf70f4/plugins/litcodex/skills/lit-plan/SKILL.md) |
+| `lit-pptx` | Pointer to the `decks` extension | [plugins/litcodex/skills/lit-pptx/SKILL.md](https://github.com/wjgoarxiv/litcodex/blob/d4fe328c8674b0cbe11656bec0ac5aba52bf70f4/plugins/litcodex/skills/lit-pptx/SKILL.md) |
+| `lit-schematic` | Pointer to the `figures` extension | [plugins/litcodex/skills/lit-schematic/SKILL.md](https://github.com/wjgoarxiv/litcodex/blob/d4fe328c8674b0cbe11656bec0ac5aba52bf70f4/plugins/litcodex/skills/lit-schematic/SKILL.md) |
+| `lit-scientific-visualization` | Pointer to the `figures` extension | [plugins/litcodex/skills/lit-scientific-visualization/SKILL.md](https://github.com/wjgoarxiv/litcodex/blob/d4fe328c8674b0cbe11656bec0ac5aba52bf70f4/plugins/litcodex/skills/lit-scientific-visualization/SKILL.md) |
+| `lit-team` | Native product | [plugins/litcodex/skills/lit-team/SKILL.md](https://github.com/wjgoarxiv/litcodex/blob/d4fe328c8674b0cbe11656bec0ac5aba52bf70f4/plugins/litcodex/skills/lit-team/SKILL.md) |
+| `lit-typographic-motion` | Pointer to the `video-covers` extension | [plugins/litcodex/skills/lit-typographic-motion/SKILL.md](https://github.com/wjgoarxiv/litcodex/blob/d4fe328c8674b0cbe11656bec0ac5aba52bf70f4/plugins/litcodex/skills/lit-typographic-motion/SKILL.md) |
+| `lit-xlsx` | Pointer to the `sheets` extension | [plugins/litcodex/skills/lit-xlsx/SKILL.md](https://github.com/wjgoarxiv/litcodex/blob/d4fe328c8674b0cbe11656bec0ac5aba52bf70f4/plugins/litcodex/skills/lit-xlsx/SKILL.md) |
+| `litcodex-contribute-bug-fix` | Native product | [plugins/litcodex/skills/litcodex-contribute-bug-fix/SKILL.md](https://github.com/wjgoarxiv/litcodex/blob/d4fe328c8674b0cbe11656bec0ac5aba52bf70f4/plugins/litcodex/skills/litcodex-contribute-bug-fix/SKILL.md) |
+| `litcodex-doctor` | Native product | [plugins/litcodex/skills/litcodex-doctor/SKILL.md](https://github.com/wjgoarxiv/litcodex/blob/d4fe328c8674b0cbe11656bec0ac5aba52bf70f4/plugins/litcodex/skills/litcodex-doctor/SKILL.md) |
+| `litcodex-report-bug` | Native product | [plugins/litcodex/skills/litcodex-report-bug/SKILL.md](https://github.com/wjgoarxiv/litcodex/blob/d4fe328c8674b0cbe11656bec0ac5aba52bf70f4/plugins/litcodex/skills/litcodex-report-bug/SKILL.md) |
+| `litgoal` | Native product | [plugins/litcodex/skills/litgoal/SKILL.md](https://github.com/wjgoarxiv/litcodex/blob/d4fe328c8674b0cbe11656bec0ac5aba52bf70f4/plugins/litcodex/skills/litgoal/SKILL.md) |
+| `litresearch` | Native product | [plugins/litcodex/skills/litresearch/SKILL.md](https://github.com/wjgoarxiv/litcodex/blob/d4fe328c8674b0cbe11656bec0ac5aba52bf70f4/plugins/litcodex/skills/litresearch/SKILL.md) |
+| `litwork` | Native product | [plugins/litcodex/skills/litwork/SKILL.md](https://github.com/wjgoarxiv/litcodex/blob/d4fe328c8674b0cbe11656bec0ac5aba52bf70f4/plugins/litcodex/skills/litwork/SKILL.md) |
+| `lsp-setup` | Native product | [plugins/litcodex/skills/lsp-setup/SKILL.md](https://github.com/wjgoarxiv/litcodex/blob/d4fe328c8674b0cbe11656bec0ac5aba52bf70f4/plugins/litcodex/skills/lsp-setup/SKILL.md) |
+| `lsp` | Native product | [plugins/litcodex/skills/lsp/SKILL.md](https://github.com/wjgoarxiv/litcodex/blob/d4fe328c8674b0cbe11656bec0ac5aba52bf70f4/plugins/litcodex/skills/lsp/SKILL.md) |
+| `readme-studio` | Pointer to the `video-covers` extension | [plugins/litcodex/skills/readme-studio/SKILL.md](https://github.com/wjgoarxiv/litcodex/blob/d4fe328c8674b0cbe11656bec0ac5aba52bf70f4/plugins/litcodex/skills/readme-studio/SKILL.md) |
+| `refactor` | Native product | [plugins/litcodex/skills/refactor/SKILL.md](https://github.com/wjgoarxiv/litcodex/blob/d4fe328c8674b0cbe11656bec0ac5aba52bf70f4/plugins/litcodex/skills/refactor/SKILL.md) |
+| `review-work` | Native product | [plugins/litcodex/skills/review-work/SKILL.md](https://github.com/wjgoarxiv/litcodex/blob/d4fe328c8674b0cbe11656bec0ac5aba52bf70f4/plugins/litcodex/skills/review-work/SKILL.md) |
+| `rules` | Native product | [plugins/litcodex/skills/rules/SKILL.md](https://github.com/wjgoarxiv/litcodex/blob/d4fe328c8674b0cbe11656bec0ac5aba52bf70f4/plugins/litcodex/skills/rules/SKILL.md) |
+| `start-work` | Native product | [plugins/litcodex/skills/start-work/SKILL.md](https://github.com/wjgoarxiv/litcodex/blob/d4fe328c8674b0cbe11656bec0ac5aba52bf70f4/plugins/litcodex/skills/start-work/SKILL.md) |
+| `structural-search` | Native product | [plugins/litcodex/skills/structural-search/SKILL.md](https://github.com/wjgoarxiv/litcodex/blob/d4fe328c8674b0cbe11656bec0ac5aba52bf70f4/plugins/litcodex/skills/structural-search/SKILL.md) |
+| `ultra-brainstorm` | Native product | [plugins/litcodex/skills/ultra-brainstorm/SKILL.md](https://github.com/wjgoarxiv/litcodex/blob/d4fe328c8674b0cbe11656bec0ac5aba52bf70f4/plugins/litcodex/skills/ultra-brainstorm/SKILL.md) |
+| `visual-qa` | Pointer to the `design` extension | [plugins/litcodex/skills/visual-qa/SKILL.md](https://github.com/wjgoarxiv/litcodex/blob/d4fe328c8674b0cbe11656bec0ac5aba52bf70f4/plugins/litcodex/skills/visual-qa/SKILL.md) |
+| `wikify` | Native product | [plugins/litcodex/skills/wikify/SKILL.md](https://github.com/wjgoarxiv/litcodex/blob/d4fe328c8674b0cbe11656bec0ac5aba52bf70f4/plugins/litcodex/skills/wikify/SKILL.md) |
 
 Supporting documents, preserved as inventory rather than independent routes:
 
-- [packages/litcodex-ai/src/install/test-fixtures/legacy-lit-korean/SKILL.md](https://github.com/wjgoarxiv/litcodex/blob/415014ab29ce9266b26303b0011afd4c0f47750d/packages/litcodex-ai/src/install/test-fixtures/legacy-lit-korean/SKILL.md) — test-fixture
-- [plugins/litcodex/vendor/handoff/SKILL.md](https://github.com/wjgoarxiv/litcodex/blob/415014ab29ce9266b26303b0011afd4c0f47750d/plugins/litcodex/vendor/handoff/SKILL.md) — vendor-reference
+- [packages/litcodex-ai/src/install/test-fixtures/legacy-lit-korean/SKILL.md](https://github.com/wjgoarxiv/litcodex/blob/d4fe328c8674b0cbe11656bec0ac5aba52bf70f4/packages/litcodex-ai/src/install/test-fixtures/legacy-lit-korean/SKILL.md) — test-fixture
+- [plugins/litcodex/vendor/handoff/SKILL.md](https://github.com/wjgoarxiv/litcodex/blob/d4fe328c8674b0cbe11656bec0ac5aba52bf70f4/plugins/litcodex/vendor/handoff/SKILL.md) — vendor-reference
 
 ### OpenCode — 1.1.24
 
@@ -329,7 +329,7 @@ Supporting documents, preserved as inventory rather than independent routes:
 - [test/fixtures/retired-lit-korean/SKILL.md](https://github.com/wjgoarxiv/litopencode/blob/d3fd153142bd33ffe6a11bc18519b296428502a6/test/fixtures/retired-lit-korean/SKILL.md) — test-fixture
 - [vendor/handoff/SKILL.md](https://github.com/wjgoarxiv/litopencode/blob/d3fd153142bd33ffe6a11bc18519b296428502a6/vendor/handoff/SKILL.md) — vendor-reference
 
-### Grok Build — 1.1.23
+### Grok Build — 1.1.24
 
 43 native entries, 10 of them extension pointers; 0 supporting skill documents.
 
@@ -337,49 +337,49 @@ The `lit-humanizer` row is the standalone export described above, copied from th
 
 | Skill | Distribution | Source path |
 |---|---|---|
-| `autoconference` | Native product | [.grok/skills/autoconference/SKILL.md](https://github.com/wjgoarxiv/litgrok/blob/400baf35c0c695e116fd52ce2299dce74ebe52a3/.grok/skills/autoconference/SKILL.md) |
-| `autoresearch` | Native product | [.grok/skills/autoresearch/SKILL.md](https://github.com/wjgoarxiv/litgrok/blob/400baf35c0c695e116fd52ce2299dce74ebe52a3/.grok/skills/autoresearch/SKILL.md) |
-| `browser-drive` | Native product | [.grok/skills/browser-drive/SKILL.md](https://github.com/wjgoarxiv/litgrok/blob/400baf35c0c695e116fd52ce2299dce74ebe52a3/.grok/skills/browser-drive/SKILL.md) |
-| `comment-checker` | Native product | [.grok/skills/comment-checker/SKILL.md](https://github.com/wjgoarxiv/litgrok/blob/400baf35c0c695e116fd52ce2299dce74ebe52a3/.grok/skills/comment-checker/SKILL.md) |
-| `debugging` | Native product | [.grok/skills/debugging/SKILL.md](https://github.com/wjgoarxiv/litgrok/blob/400baf35c0c695e116fd52ce2299dce74ebe52a3/.grok/skills/debugging/SKILL.md) |
-| `deep-interview` | Native product | [.grok/skills/deep-interview/SKILL.md](https://github.com/wjgoarxiv/litgrok/blob/400baf35c0c695e116fd52ce2299dce74ebe52a3/.grok/skills/deep-interview/SKILL.md) |
-| `frontend-ui-ux` | Pointer to the `design` extension | [.grok/skills/frontend-ui-ux/SKILL.md](https://github.com/wjgoarxiv/litgrok/blob/400baf35c0c695e116fd52ce2299dce74ebe52a3/.grok/skills/frontend-ui-ux/SKILL.md) |
-| `lit-adhd` | Native product | [.grok/skills/lit-adhd/SKILL.md](https://github.com/wjgoarxiv/litgrok/blob/400baf35c0c695e116fd52ce2299dce74ebe52a3/.grok/skills/lit-adhd/SKILL.md) |
-| `lit-brainstorm` | Native product | [.grok/skills/lit-brainstorm/SKILL.md](https://github.com/wjgoarxiv/litgrok/blob/400baf35c0c695e116fd52ce2299dce74ebe52a3/.grok/skills/lit-brainstorm/SKILL.md) |
-| `lit-burnoff-file` | Native product | [.grok/skills/lit-burnoff-file/SKILL.md](https://github.com/wjgoarxiv/litgrok/blob/400baf35c0c695e116fd52ce2299dce74ebe52a3/.grok/skills/lit-burnoff-file/SKILL.md) |
-| `lit-burnoff` | Native product | [.grok/skills/lit-burnoff/SKILL.md](https://github.com/wjgoarxiv/litgrok/blob/400baf35c0c695e116fd52ce2299dce74ebe52a3/.grok/skills/lit-burnoff/SKILL.md) |
-| `lit-code` | Native product | [.grok/skills/lit-code/SKILL.md](https://github.com/wjgoarxiv/litgrok/blob/400baf35c0c695e116fd52ce2299dce74ebe52a3/.grok/skills/lit-code/SKILL.md) |
-| `lit-commit` | Native product | [.grok/skills/lit-commit/SKILL.md](https://github.com/wjgoarxiv/litgrok/blob/400baf35c0c695e116fd52ce2299dce74ebe52a3/.grok/skills/lit-commit/SKILL.md) |
-| `lit-comprehend` | Native product | [.grok/skills/lit-comprehend/SKILL.md](https://github.com/wjgoarxiv/litgrok/blob/400baf35c0c695e116fd52ce2299dce74ebe52a3/.grok/skills/lit-comprehend/SKILL.md) |
-| `lit-crucible` | Native product | [.grok/skills/lit-crucible/SKILL.md](https://github.com/wjgoarxiv/litgrok/blob/400baf35c0c695e116fd52ce2299dce74ebe52a3/.grok/skills/lit-crucible/SKILL.md) |
-| `lit-diagram-drawer` | Pointer to the `figures` extension | [.grok/skills/lit-diagram-drawer/SKILL.md](https://github.com/wjgoarxiv/litgrok/blob/400baf35c0c695e116fd52ce2299dce74ebe52a3/.grok/skills/lit-diagram-drawer/SKILL.md) |
-| `lit-docx` | Pointer to the `documents` extension | [.grok/skills/lit-docx/SKILL.md](https://github.com/wjgoarxiv/litgrok/blob/400baf35c0c695e116fd52ce2299dce74ebe52a3/.grok/skills/lit-docx/SKILL.md) |
-| `lit-handoff` | Native product | [.grok/skills/lit-handoff/SKILL.md](https://github.com/wjgoarxiv/litgrok/blob/400baf35c0c695e116fd52ce2299dce74ebe52a3/.grok/skills/lit-handoff/SKILL.md) |
-| `lit-hijack` | Native product | [.grok/skills/lit-hijack/SKILL.md](https://github.com/wjgoarxiv/litgrok/blob/400baf35c0c695e116fd52ce2299dce74ebe52a3/.grok/skills/lit-hijack/SKILL.md) |
-| `lit-humanizer` | Standalone Grok | [.grok/skills/lit-humanizer/SKILL.md](https://github.com/wjgoarxiv/litgrok/blob/400baf35c0c695e116fd52ce2299dce74ebe52a3/.grok/skills/lit-humanizer/SKILL.md) |
-| `lit-init` | Native product | [.grok/skills/lit-init/SKILL.md](https://github.com/wjgoarxiv/litgrok/blob/400baf35c0c695e116fd52ce2299dce74ebe52a3/.grok/skills/lit-init/SKILL.md) |
-| `lit-plan` | Native product | [.grok/skills/lit-plan/SKILL.md](https://github.com/wjgoarxiv/litgrok/blob/400baf35c0c695e116fd52ce2299dce74ebe52a3/.grok/skills/lit-plan/SKILL.md) |
-| `lit-pptx` | Pointer to the `decks` extension | [.grok/skills/lit-pptx/SKILL.md](https://github.com/wjgoarxiv/litgrok/blob/400baf35c0c695e116fd52ce2299dce74ebe52a3/.grok/skills/lit-pptx/SKILL.md) |
-| `lit-schematic` | Pointer to the `figures` extension | [.grok/skills/lit-schematic/SKILL.md](https://github.com/wjgoarxiv/litgrok/blob/400baf35c0c695e116fd52ce2299dce74ebe52a3/.grok/skills/lit-schematic/SKILL.md) |
-| `lit-scientific-visualization` | Pointer to the `figures` extension | [.grok/skills/lit-scientific-visualization/SKILL.md](https://github.com/wjgoarxiv/litgrok/blob/400baf35c0c695e116fd52ce2299dce74ebe52a3/.grok/skills/lit-scientific-visualization/SKILL.md) |
-| `lit-team` | Native product | [.grok/skills/lit-team/SKILL.md](https://github.com/wjgoarxiv/litgrok/blob/400baf35c0c695e116fd52ce2299dce74ebe52a3/.grok/skills/lit-team/SKILL.md) |
-| `lit-typographic-motion` | Pointer to the `video-covers` extension | [.grok/skills/lit-typographic-motion/SKILL.md](https://github.com/wjgoarxiv/litgrok/blob/400baf35c0c695e116fd52ce2299dce74ebe52a3/.grok/skills/lit-typographic-motion/SKILL.md) |
-| `lit-xlsx` | Pointer to the `sheets` extension | [.grok/skills/lit-xlsx/SKILL.md](https://github.com/wjgoarxiv/litgrok/blob/400baf35c0c695e116fd52ce2299dce74ebe52a3/.grok/skills/lit-xlsx/SKILL.md) |
-| `litgoal` | Native product | [.grok/skills/litgoal/SKILL.md](https://github.com/wjgoarxiv/litgrok/blob/400baf35c0c695e116fd52ce2299dce74ebe52a3/.grok/skills/litgoal/SKILL.md) |
-| `litgrok` | Native product | [.grok/skills/litgrok/SKILL.md](https://github.com/wjgoarxiv/litgrok/blob/400baf35c0c695e116fd52ce2299dce74ebe52a3/.grok/skills/litgrok/SKILL.md) |
-| `litresearch` | Native product | [.grok/skills/litresearch/SKILL.md](https://github.com/wjgoarxiv/litgrok/blob/400baf35c0c695e116fd52ce2299dce74ebe52a3/.grok/skills/litresearch/SKILL.md) |
-| `litwork` | Native product | [.grok/skills/litwork/SKILL.md](https://github.com/wjgoarxiv/litgrok/blob/400baf35c0c695e116fd52ce2299dce74ebe52a3/.grok/skills/litwork/SKILL.md) |
-| `lsp-setup` | Native product | [.grok/skills/lsp-setup/SKILL.md](https://github.com/wjgoarxiv/litgrok/blob/400baf35c0c695e116fd52ce2299dce74ebe52a3/.grok/skills/lsp-setup/SKILL.md) |
-| `lsp` | Native product | [.grok/skills/lsp/SKILL.md](https://github.com/wjgoarxiv/litgrok/blob/400baf35c0c695e116fd52ce2299dce74ebe52a3/.grok/skills/lsp/SKILL.md) |
-| `readme-studio` | Pointer to the `video-covers` extension | [.grok/skills/readme-studio/SKILL.md](https://github.com/wjgoarxiv/litgrok/blob/400baf35c0c695e116fd52ce2299dce74ebe52a3/.grok/skills/readme-studio/SKILL.md) |
-| `refactor` | Native product | [.grok/skills/refactor/SKILL.md](https://github.com/wjgoarxiv/litgrok/blob/400baf35c0c695e116fd52ce2299dce74ebe52a3/.grok/skills/refactor/SKILL.md) |
-| `review-work` | Native product | [.grok/skills/review-work/SKILL.md](https://github.com/wjgoarxiv/litgrok/blob/400baf35c0c695e116fd52ce2299dce74ebe52a3/.grok/skills/review-work/SKILL.md) |
-| `rules` | Native product | [.grok/skills/rules/SKILL.md](https://github.com/wjgoarxiv/litgrok/blob/400baf35c0c695e116fd52ce2299dce74ebe52a3/.grok/skills/rules/SKILL.md) |
-| `start-work` | Native product | [.grok/skills/start-work/SKILL.md](https://github.com/wjgoarxiv/litgrok/blob/400baf35c0c695e116fd52ce2299dce74ebe52a3/.grok/skills/start-work/SKILL.md) |
-| `structural-search` | Native product | [.grok/skills/structural-search/SKILL.md](https://github.com/wjgoarxiv/litgrok/blob/400baf35c0c695e116fd52ce2299dce74ebe52a3/.grok/skills/structural-search/SKILL.md) |
-| `ultra-brainstorm` | Native product | [.grok/skills/ultra-brainstorm/SKILL.md](https://github.com/wjgoarxiv/litgrok/blob/400baf35c0c695e116fd52ce2299dce74ebe52a3/.grok/skills/ultra-brainstorm/SKILL.md) |
-| `visual-qa` | Pointer to the `design` extension | [.grok/skills/visual-qa/SKILL.md](https://github.com/wjgoarxiv/litgrok/blob/400baf35c0c695e116fd52ce2299dce74ebe52a3/.grok/skills/visual-qa/SKILL.md) |
-| `wikify` | Native product | [.grok/skills/wikify/SKILL.md](https://github.com/wjgoarxiv/litgrok/blob/400baf35c0c695e116fd52ce2299dce74ebe52a3/.grok/skills/wikify/SKILL.md) |
+| `autoconference` | Native product | [.grok/skills/autoconference/SKILL.md](https://github.com/wjgoarxiv/litgrok/blob/ebe7b5dbaef6b52948b9373ebd9c6d59ec63e447/.grok/skills/autoconference/SKILL.md) |
+| `autoresearch` | Native product | [.grok/skills/autoresearch/SKILL.md](https://github.com/wjgoarxiv/litgrok/blob/ebe7b5dbaef6b52948b9373ebd9c6d59ec63e447/.grok/skills/autoresearch/SKILL.md) |
+| `browser-drive` | Native product | [.grok/skills/browser-drive/SKILL.md](https://github.com/wjgoarxiv/litgrok/blob/ebe7b5dbaef6b52948b9373ebd9c6d59ec63e447/.grok/skills/browser-drive/SKILL.md) |
+| `comment-checker` | Native product | [.grok/skills/comment-checker/SKILL.md](https://github.com/wjgoarxiv/litgrok/blob/ebe7b5dbaef6b52948b9373ebd9c6d59ec63e447/.grok/skills/comment-checker/SKILL.md) |
+| `debugging` | Native product | [.grok/skills/debugging/SKILL.md](https://github.com/wjgoarxiv/litgrok/blob/ebe7b5dbaef6b52948b9373ebd9c6d59ec63e447/.grok/skills/debugging/SKILL.md) |
+| `deep-interview` | Native product | [.grok/skills/deep-interview/SKILL.md](https://github.com/wjgoarxiv/litgrok/blob/ebe7b5dbaef6b52948b9373ebd9c6d59ec63e447/.grok/skills/deep-interview/SKILL.md) |
+| `frontend-ui-ux` | Pointer to the `design` extension | [.grok/skills/frontend-ui-ux/SKILL.md](https://github.com/wjgoarxiv/litgrok/blob/ebe7b5dbaef6b52948b9373ebd9c6d59ec63e447/.grok/skills/frontend-ui-ux/SKILL.md) |
+| `lit-adhd` | Native product | [.grok/skills/lit-adhd/SKILL.md](https://github.com/wjgoarxiv/litgrok/blob/ebe7b5dbaef6b52948b9373ebd9c6d59ec63e447/.grok/skills/lit-adhd/SKILL.md) |
+| `lit-brainstorm` | Native product | [.grok/skills/lit-brainstorm/SKILL.md](https://github.com/wjgoarxiv/litgrok/blob/ebe7b5dbaef6b52948b9373ebd9c6d59ec63e447/.grok/skills/lit-brainstorm/SKILL.md) |
+| `lit-burnoff-file` | Native product | [.grok/skills/lit-burnoff-file/SKILL.md](https://github.com/wjgoarxiv/litgrok/blob/ebe7b5dbaef6b52948b9373ebd9c6d59ec63e447/.grok/skills/lit-burnoff-file/SKILL.md) |
+| `lit-burnoff` | Native product | [.grok/skills/lit-burnoff/SKILL.md](https://github.com/wjgoarxiv/litgrok/blob/ebe7b5dbaef6b52948b9373ebd9c6d59ec63e447/.grok/skills/lit-burnoff/SKILL.md) |
+| `lit-code` | Native product | [.grok/skills/lit-code/SKILL.md](https://github.com/wjgoarxiv/litgrok/blob/ebe7b5dbaef6b52948b9373ebd9c6d59ec63e447/.grok/skills/lit-code/SKILL.md) |
+| `lit-commit` | Native product | [.grok/skills/lit-commit/SKILL.md](https://github.com/wjgoarxiv/litgrok/blob/ebe7b5dbaef6b52948b9373ebd9c6d59ec63e447/.grok/skills/lit-commit/SKILL.md) |
+| `lit-comprehend` | Native product | [.grok/skills/lit-comprehend/SKILL.md](https://github.com/wjgoarxiv/litgrok/blob/ebe7b5dbaef6b52948b9373ebd9c6d59ec63e447/.grok/skills/lit-comprehend/SKILL.md) |
+| `lit-crucible` | Native product | [.grok/skills/lit-crucible/SKILL.md](https://github.com/wjgoarxiv/litgrok/blob/ebe7b5dbaef6b52948b9373ebd9c6d59ec63e447/.grok/skills/lit-crucible/SKILL.md) |
+| `lit-diagram-drawer` | Pointer to the `figures` extension | [.grok/skills/lit-diagram-drawer/SKILL.md](https://github.com/wjgoarxiv/litgrok/blob/ebe7b5dbaef6b52948b9373ebd9c6d59ec63e447/.grok/skills/lit-diagram-drawer/SKILL.md) |
+| `lit-docx` | Pointer to the `documents` extension | [.grok/skills/lit-docx/SKILL.md](https://github.com/wjgoarxiv/litgrok/blob/ebe7b5dbaef6b52948b9373ebd9c6d59ec63e447/.grok/skills/lit-docx/SKILL.md) |
+| `lit-handoff` | Native product | [.grok/skills/lit-handoff/SKILL.md](https://github.com/wjgoarxiv/litgrok/blob/ebe7b5dbaef6b52948b9373ebd9c6d59ec63e447/.grok/skills/lit-handoff/SKILL.md) |
+| `lit-hijack` | Native product | [.grok/skills/lit-hijack/SKILL.md](https://github.com/wjgoarxiv/litgrok/blob/ebe7b5dbaef6b52948b9373ebd9c6d59ec63e447/.grok/skills/lit-hijack/SKILL.md) |
+| `lit-humanizer` | Standalone Grok | [.grok/skills/lit-humanizer/SKILL.md](https://github.com/wjgoarxiv/litgrok/blob/ebe7b5dbaef6b52948b9373ebd9c6d59ec63e447/.grok/skills/lit-humanizer/SKILL.md) |
+| `lit-init` | Native product | [.grok/skills/lit-init/SKILL.md](https://github.com/wjgoarxiv/litgrok/blob/ebe7b5dbaef6b52948b9373ebd9c6d59ec63e447/.grok/skills/lit-init/SKILL.md) |
+| `lit-plan` | Native product | [.grok/skills/lit-plan/SKILL.md](https://github.com/wjgoarxiv/litgrok/blob/ebe7b5dbaef6b52948b9373ebd9c6d59ec63e447/.grok/skills/lit-plan/SKILL.md) |
+| `lit-pptx` | Pointer to the `decks` extension | [.grok/skills/lit-pptx/SKILL.md](https://github.com/wjgoarxiv/litgrok/blob/ebe7b5dbaef6b52948b9373ebd9c6d59ec63e447/.grok/skills/lit-pptx/SKILL.md) |
+| `lit-schematic` | Pointer to the `figures` extension | [.grok/skills/lit-schematic/SKILL.md](https://github.com/wjgoarxiv/litgrok/blob/ebe7b5dbaef6b52948b9373ebd9c6d59ec63e447/.grok/skills/lit-schematic/SKILL.md) |
+| `lit-scientific-visualization` | Pointer to the `figures` extension | [.grok/skills/lit-scientific-visualization/SKILL.md](https://github.com/wjgoarxiv/litgrok/blob/ebe7b5dbaef6b52948b9373ebd9c6d59ec63e447/.grok/skills/lit-scientific-visualization/SKILL.md) |
+| `lit-team` | Native product | [.grok/skills/lit-team/SKILL.md](https://github.com/wjgoarxiv/litgrok/blob/ebe7b5dbaef6b52948b9373ebd9c6d59ec63e447/.grok/skills/lit-team/SKILL.md) |
+| `lit-typographic-motion` | Pointer to the `video-covers` extension | [.grok/skills/lit-typographic-motion/SKILL.md](https://github.com/wjgoarxiv/litgrok/blob/ebe7b5dbaef6b52948b9373ebd9c6d59ec63e447/.grok/skills/lit-typographic-motion/SKILL.md) |
+| `lit-xlsx` | Pointer to the `sheets` extension | [.grok/skills/lit-xlsx/SKILL.md](https://github.com/wjgoarxiv/litgrok/blob/ebe7b5dbaef6b52948b9373ebd9c6d59ec63e447/.grok/skills/lit-xlsx/SKILL.md) |
+| `litgoal` | Native product | [.grok/skills/litgoal/SKILL.md](https://github.com/wjgoarxiv/litgrok/blob/ebe7b5dbaef6b52948b9373ebd9c6d59ec63e447/.grok/skills/litgoal/SKILL.md) |
+| `litgrok` | Native product | [.grok/skills/litgrok/SKILL.md](https://github.com/wjgoarxiv/litgrok/blob/ebe7b5dbaef6b52948b9373ebd9c6d59ec63e447/.grok/skills/litgrok/SKILL.md) |
+| `litresearch` | Native product | [.grok/skills/litresearch/SKILL.md](https://github.com/wjgoarxiv/litgrok/blob/ebe7b5dbaef6b52948b9373ebd9c6d59ec63e447/.grok/skills/litresearch/SKILL.md) |
+| `litwork` | Native product | [.grok/skills/litwork/SKILL.md](https://github.com/wjgoarxiv/litgrok/blob/ebe7b5dbaef6b52948b9373ebd9c6d59ec63e447/.grok/skills/litwork/SKILL.md) |
+| `lsp-setup` | Native product | [.grok/skills/lsp-setup/SKILL.md](https://github.com/wjgoarxiv/litgrok/blob/ebe7b5dbaef6b52948b9373ebd9c6d59ec63e447/.grok/skills/lsp-setup/SKILL.md) |
+| `lsp` | Native product | [.grok/skills/lsp/SKILL.md](https://github.com/wjgoarxiv/litgrok/blob/ebe7b5dbaef6b52948b9373ebd9c6d59ec63e447/.grok/skills/lsp/SKILL.md) |
+| `readme-studio` | Pointer to the `video-covers` extension | [.grok/skills/readme-studio/SKILL.md](https://github.com/wjgoarxiv/litgrok/blob/ebe7b5dbaef6b52948b9373ebd9c6d59ec63e447/.grok/skills/readme-studio/SKILL.md) |
+| `refactor` | Native product | [.grok/skills/refactor/SKILL.md](https://github.com/wjgoarxiv/litgrok/blob/ebe7b5dbaef6b52948b9373ebd9c6d59ec63e447/.grok/skills/refactor/SKILL.md) |
+| `review-work` | Native product | [.grok/skills/review-work/SKILL.md](https://github.com/wjgoarxiv/litgrok/blob/ebe7b5dbaef6b52948b9373ebd9c6d59ec63e447/.grok/skills/review-work/SKILL.md) |
+| `rules` | Native product | [.grok/skills/rules/SKILL.md](https://github.com/wjgoarxiv/litgrok/blob/ebe7b5dbaef6b52948b9373ebd9c6d59ec63e447/.grok/skills/rules/SKILL.md) |
+| `start-work` | Native product | [.grok/skills/start-work/SKILL.md](https://github.com/wjgoarxiv/litgrok/blob/ebe7b5dbaef6b52948b9373ebd9c6d59ec63e447/.grok/skills/start-work/SKILL.md) |
+| `structural-search` | Native product | [.grok/skills/structural-search/SKILL.md](https://github.com/wjgoarxiv/litgrok/blob/ebe7b5dbaef6b52948b9373ebd9c6d59ec63e447/.grok/skills/structural-search/SKILL.md) |
+| `ultra-brainstorm` | Native product | [.grok/skills/ultra-brainstorm/SKILL.md](https://github.com/wjgoarxiv/litgrok/blob/ebe7b5dbaef6b52948b9373ebd9c6d59ec63e447/.grok/skills/ultra-brainstorm/SKILL.md) |
+| `visual-qa` | Pointer to the `design` extension | [.grok/skills/visual-qa/SKILL.md](https://github.com/wjgoarxiv/litgrok/blob/ebe7b5dbaef6b52948b9373ebd9c6d59ec63e447/.grok/skills/visual-qa/SKILL.md) |
+| `wikify` | Native product | [.grok/skills/wikify/SKILL.md](https://github.com/wjgoarxiv/litgrok/blob/ebe7b5dbaef6b52948b9373ebd9c6d59ec63e447/.grok/skills/wikify/SKILL.md) |
 
 ### Muse Code — 1.1.23
 
@@ -431,55 +431,55 @@ The `lit-humanizer` row is the standalone export described above, copied from th
 | `visual-qa` | Pointer to the `design` extension | [plugin/skills/visual-qa/SKILL.md](https://github.com/wjgoarxiv/litmuse/blob/bfdf4b934c4af24129c079bff9863497fc8c7952/plugin/skills/visual-qa/SKILL.md) |
 | `wikify` | Native product | [plugin/skills/wikify/SKILL.md](https://github.com/wjgoarxiv/litmuse/blob/bfdf4b934c4af24129c079bff9863497fc8c7952/plugin/skills/wikify/SKILL.md) |
 
-### Antigravity CLI (agy) — 1.1.24
+### Antigravity CLI (agy) — 1.1.25
 
 43 native entries, 10 of them extension pointers; 0 supporting skill documents.
 
 | Skill | Distribution | Source path |
 |---|---|---|
-| `autoconference` | Native product | [plugin/skills/autoconference/SKILL.md](https://github.com/wjgoarxiv/litgravity/blob/84d773f0dd5c3bf3f71daca83d995215a006396d/plugin/skills/autoconference/SKILL.md) |
-| `autoresearch` | Native product | [plugin/skills/autoresearch/SKILL.md](https://github.com/wjgoarxiv/litgravity/blob/84d773f0dd5c3bf3f71daca83d995215a006396d/plugin/skills/autoresearch/SKILL.md) |
-| `browser-drive` | Native product | [plugin/skills/browser-drive/SKILL.md](https://github.com/wjgoarxiv/litgravity/blob/84d773f0dd5c3bf3f71daca83d995215a006396d/plugin/skills/browser-drive/SKILL.md) |
-| `comment-checker` | Native product | [plugin/skills/comment-checker/SKILL.md](https://github.com/wjgoarxiv/litgravity/blob/84d773f0dd5c3bf3f71daca83d995215a006396d/plugin/skills/comment-checker/SKILL.md) |
-| `debugging` | Native product | [plugin/skills/debugging/SKILL.md](https://github.com/wjgoarxiv/litgravity/blob/84d773f0dd5c3bf3f71daca83d995215a006396d/plugin/skills/debugging/SKILL.md) |
-| `deep-interview` | Native product | [plugin/skills/deep-interview/SKILL.md](https://github.com/wjgoarxiv/litgravity/blob/84d773f0dd5c3bf3f71daca83d995215a006396d/plugin/skills/deep-interview/SKILL.md) |
-| `frontend-ui-ux` | Pointer to the `design` extension | [plugin/skills/frontend-ui-ux/SKILL.md](https://github.com/wjgoarxiv/litgravity/blob/84d773f0dd5c3bf3f71daca83d995215a006396d/plugin/skills/frontend-ui-ux/SKILL.md) |
-| `lit-adhd` | Native product | [plugin/skills/lit-adhd/SKILL.md](https://github.com/wjgoarxiv/litgravity/blob/84d773f0dd5c3bf3f71daca83d995215a006396d/plugin/skills/lit-adhd/SKILL.md) |
-| `lit-brainstorm` | Native product | [plugin/skills/lit-brainstorm/SKILL.md](https://github.com/wjgoarxiv/litgravity/blob/84d773f0dd5c3bf3f71daca83d995215a006396d/plugin/skills/lit-brainstorm/SKILL.md) |
-| `lit-burnoff-file` | Native product | [plugin/skills/lit-burnoff-file/SKILL.md](https://github.com/wjgoarxiv/litgravity/blob/84d773f0dd5c3bf3f71daca83d995215a006396d/plugin/skills/lit-burnoff-file/SKILL.md) |
-| `lit-burnoff` | Native product | [plugin/skills/lit-burnoff/SKILL.md](https://github.com/wjgoarxiv/litgravity/blob/84d773f0dd5c3bf3f71daca83d995215a006396d/plugin/skills/lit-burnoff/SKILL.md) |
-| `lit-code` | Native product | [plugin/skills/lit-code/SKILL.md](https://github.com/wjgoarxiv/litgravity/blob/84d773f0dd5c3bf3f71daca83d995215a006396d/plugin/skills/lit-code/SKILL.md) |
-| `lit-commit` | Native product | [plugin/skills/lit-commit/SKILL.md](https://github.com/wjgoarxiv/litgravity/blob/84d773f0dd5c3bf3f71daca83d995215a006396d/plugin/skills/lit-commit/SKILL.md) |
-| `lit-comprehend` | Native product | [plugin/skills/lit-comprehend/SKILL.md](https://github.com/wjgoarxiv/litgravity/blob/84d773f0dd5c3bf3f71daca83d995215a006396d/plugin/skills/lit-comprehend/SKILL.md) |
-| `lit-crucible` | Native product | [plugin/skills/lit-crucible/SKILL.md](https://github.com/wjgoarxiv/litgravity/blob/84d773f0dd5c3bf3f71daca83d995215a006396d/plugin/skills/lit-crucible/SKILL.md) |
-| `lit-diagram-drawer` | Pointer to the `figures` extension | [plugin/skills/lit-diagram-drawer/SKILL.md](https://github.com/wjgoarxiv/litgravity/blob/84d773f0dd5c3bf3f71daca83d995215a006396d/plugin/skills/lit-diagram-drawer/SKILL.md) |
-| `lit-docx` | Pointer to the `documents` extension | [plugin/skills/lit-docx/SKILL.md](https://github.com/wjgoarxiv/litgravity/blob/84d773f0dd5c3bf3f71daca83d995215a006396d/plugin/skills/lit-docx/SKILL.md) |
-| `lit-handoff` | Native product | [plugin/skills/lit-handoff/SKILL.md](https://github.com/wjgoarxiv/litgravity/blob/84d773f0dd5c3bf3f71daca83d995215a006396d/plugin/skills/lit-handoff/SKILL.md) |
-| `lit-hijack` | Native product | [plugin/skills/lit-hijack/SKILL.md](https://github.com/wjgoarxiv/litgravity/blob/84d773f0dd5c3bf3f71daca83d995215a006396d/plugin/skills/lit-hijack/SKILL.md) |
-| `lit-humanizer` | Native product | [plugin/skills/lit-humanizer/SKILL.md](https://github.com/wjgoarxiv/litgravity/blob/84d773f0dd5c3bf3f71daca83d995215a006396d/plugin/skills/lit-humanizer/SKILL.md) |
-| `lit-init` | Native product | [plugin/skills/lit-init/SKILL.md](https://github.com/wjgoarxiv/litgravity/blob/84d773f0dd5c3bf3f71daca83d995215a006396d/plugin/skills/lit-init/SKILL.md) |
-| `lit-loop` | Native product | [plugin/skills/lit-loop/SKILL.md](https://github.com/wjgoarxiv/litgravity/blob/84d773f0dd5c3bf3f71daca83d995215a006396d/plugin/skills/lit-loop/SKILL.md) |
-| `lit-plan` | Native product | [plugin/skills/lit-plan/SKILL.md](https://github.com/wjgoarxiv/litgravity/blob/84d773f0dd5c3bf3f71daca83d995215a006396d/plugin/skills/lit-plan/SKILL.md) |
-| `lit-pptx` | Pointer to the `decks` extension | [plugin/skills/lit-pptx/SKILL.md](https://github.com/wjgoarxiv/litgravity/blob/84d773f0dd5c3bf3f71daca83d995215a006396d/plugin/skills/lit-pptx/SKILL.md) |
-| `lit-schematic` | Pointer to the `figures` extension | [plugin/skills/lit-schematic/SKILL.md](https://github.com/wjgoarxiv/litgravity/blob/84d773f0dd5c3bf3f71daca83d995215a006396d/plugin/skills/lit-schematic/SKILL.md) |
-| `lit-scientific-visualization` | Pointer to the `figures` extension | [plugin/skills/lit-scientific-visualization/SKILL.md](https://github.com/wjgoarxiv/litgravity/blob/84d773f0dd5c3bf3f71daca83d995215a006396d/plugin/skills/lit-scientific-visualization/SKILL.md) |
-| `lit-team` | Native product | [plugin/skills/lit-team/SKILL.md](https://github.com/wjgoarxiv/litgravity/blob/84d773f0dd5c3bf3f71daca83d995215a006396d/plugin/skills/lit-team/SKILL.md) |
-| `lit-typographic-motion` | Pointer to the `video-covers` extension | [plugin/skills/lit-typographic-motion/SKILL.md](https://github.com/wjgoarxiv/litgravity/blob/84d773f0dd5c3bf3f71daca83d995215a006396d/plugin/skills/lit-typographic-motion/SKILL.md) |
-| `lit-xlsx` | Pointer to the `sheets` extension | [plugin/skills/lit-xlsx/SKILL.md](https://github.com/wjgoarxiv/litgravity/blob/84d773f0dd5c3bf3f71daca83d995215a006396d/plugin/skills/lit-xlsx/SKILL.md) |
-| `litgoal` | Native product | [plugin/skills/litgoal/SKILL.md](https://github.com/wjgoarxiv/litgravity/blob/84d773f0dd5c3bf3f71daca83d995215a006396d/plugin/skills/litgoal/SKILL.md) |
-| `litresearch` | Native product | [plugin/skills/litresearch/SKILL.md](https://github.com/wjgoarxiv/litgravity/blob/84d773f0dd5c3bf3f71daca83d995215a006396d/plugin/skills/litresearch/SKILL.md) |
-| `litwork` | Native product | [plugin/skills/litwork/SKILL.md](https://github.com/wjgoarxiv/litgravity/blob/84d773f0dd5c3bf3f71daca83d995215a006396d/plugin/skills/litwork/SKILL.md) |
-| `lsp-setup` | Native product | [plugin/skills/lsp-setup/SKILL.md](https://github.com/wjgoarxiv/litgravity/blob/84d773f0dd5c3bf3f71daca83d995215a006396d/plugin/skills/lsp-setup/SKILL.md) |
-| `lsp` | Native product | [plugin/skills/lsp/SKILL.md](https://github.com/wjgoarxiv/litgravity/blob/84d773f0dd5c3bf3f71daca83d995215a006396d/plugin/skills/lsp/SKILL.md) |
-| `readme-studio` | Pointer to the `video-covers` extension | [plugin/skills/readme-studio/SKILL.md](https://github.com/wjgoarxiv/litgravity/blob/84d773f0dd5c3bf3f71daca83d995215a006396d/plugin/skills/readme-studio/SKILL.md) |
-| `refactor` | Native product | [plugin/skills/refactor/SKILL.md](https://github.com/wjgoarxiv/litgravity/blob/84d773f0dd5c3bf3f71daca83d995215a006396d/plugin/skills/refactor/SKILL.md) |
-| `review-work` | Native product | [plugin/skills/review-work/SKILL.md](https://github.com/wjgoarxiv/litgravity/blob/84d773f0dd5c3bf3f71daca83d995215a006396d/plugin/skills/review-work/SKILL.md) |
-| `rules` | Native product | [plugin/skills/rules/SKILL.md](https://github.com/wjgoarxiv/litgravity/blob/84d773f0dd5c3bf3f71daca83d995215a006396d/plugin/skills/rules/SKILL.md) |
-| `start-work` | Native product | [plugin/skills/start-work/SKILL.md](https://github.com/wjgoarxiv/litgravity/blob/84d773f0dd5c3bf3f71daca83d995215a006396d/plugin/skills/start-work/SKILL.md) |
-| `structural-search` | Native product | [plugin/skills/structural-search/SKILL.md](https://github.com/wjgoarxiv/litgravity/blob/84d773f0dd5c3bf3f71daca83d995215a006396d/plugin/skills/structural-search/SKILL.md) |
-| `ultra-brainstorm` | Native product | [plugin/skills/ultra-brainstorm/SKILL.md](https://github.com/wjgoarxiv/litgravity/blob/84d773f0dd5c3bf3f71daca83d995215a006396d/plugin/skills/ultra-brainstorm/SKILL.md) |
-| `visual-qa` | Pointer to the `design` extension | [plugin/skills/visual-qa/SKILL.md](https://github.com/wjgoarxiv/litgravity/blob/84d773f0dd5c3bf3f71daca83d995215a006396d/plugin/skills/visual-qa/SKILL.md) |
-| `wikify` | Native product | [plugin/skills/wikify/SKILL.md](https://github.com/wjgoarxiv/litgravity/blob/84d773f0dd5c3bf3f71daca83d995215a006396d/plugin/skills/wikify/SKILL.md) |
+| `autoconference` | Native product | [plugin/skills/autoconference/SKILL.md](https://github.com/wjgoarxiv/litgravity/blob/428b2db866993c491dc892c8d465cc65f0268545/plugin/skills/autoconference/SKILL.md) |
+| `autoresearch` | Native product | [plugin/skills/autoresearch/SKILL.md](https://github.com/wjgoarxiv/litgravity/blob/428b2db866993c491dc892c8d465cc65f0268545/plugin/skills/autoresearch/SKILL.md) |
+| `browser-drive` | Native product | [plugin/skills/browser-drive/SKILL.md](https://github.com/wjgoarxiv/litgravity/blob/428b2db866993c491dc892c8d465cc65f0268545/plugin/skills/browser-drive/SKILL.md) |
+| `comment-checker` | Native product | [plugin/skills/comment-checker/SKILL.md](https://github.com/wjgoarxiv/litgravity/blob/428b2db866993c491dc892c8d465cc65f0268545/plugin/skills/comment-checker/SKILL.md) |
+| `debugging` | Native product | [plugin/skills/debugging/SKILL.md](https://github.com/wjgoarxiv/litgravity/blob/428b2db866993c491dc892c8d465cc65f0268545/plugin/skills/debugging/SKILL.md) |
+| `deep-interview` | Native product | [plugin/skills/deep-interview/SKILL.md](https://github.com/wjgoarxiv/litgravity/blob/428b2db866993c491dc892c8d465cc65f0268545/plugin/skills/deep-interview/SKILL.md) |
+| `frontend-ui-ux` | Pointer to the `design` extension | [plugin/skills/frontend-ui-ux/SKILL.md](https://github.com/wjgoarxiv/litgravity/blob/428b2db866993c491dc892c8d465cc65f0268545/plugin/skills/frontend-ui-ux/SKILL.md) |
+| `lit-adhd` | Native product | [plugin/skills/lit-adhd/SKILL.md](https://github.com/wjgoarxiv/litgravity/blob/428b2db866993c491dc892c8d465cc65f0268545/plugin/skills/lit-adhd/SKILL.md) |
+| `lit-brainstorm` | Native product | [plugin/skills/lit-brainstorm/SKILL.md](https://github.com/wjgoarxiv/litgravity/blob/428b2db866993c491dc892c8d465cc65f0268545/plugin/skills/lit-brainstorm/SKILL.md) |
+| `lit-burnoff-file` | Native product | [plugin/skills/lit-burnoff-file/SKILL.md](https://github.com/wjgoarxiv/litgravity/blob/428b2db866993c491dc892c8d465cc65f0268545/plugin/skills/lit-burnoff-file/SKILL.md) |
+| `lit-burnoff` | Native product | [plugin/skills/lit-burnoff/SKILL.md](https://github.com/wjgoarxiv/litgravity/blob/428b2db866993c491dc892c8d465cc65f0268545/plugin/skills/lit-burnoff/SKILL.md) |
+| `lit-code` | Native product | [plugin/skills/lit-code/SKILL.md](https://github.com/wjgoarxiv/litgravity/blob/428b2db866993c491dc892c8d465cc65f0268545/plugin/skills/lit-code/SKILL.md) |
+| `lit-commit` | Native product | [plugin/skills/lit-commit/SKILL.md](https://github.com/wjgoarxiv/litgravity/blob/428b2db866993c491dc892c8d465cc65f0268545/plugin/skills/lit-commit/SKILL.md) |
+| `lit-comprehend` | Native product | [plugin/skills/lit-comprehend/SKILL.md](https://github.com/wjgoarxiv/litgravity/blob/428b2db866993c491dc892c8d465cc65f0268545/plugin/skills/lit-comprehend/SKILL.md) |
+| `lit-crucible` | Native product | [plugin/skills/lit-crucible/SKILL.md](https://github.com/wjgoarxiv/litgravity/blob/428b2db866993c491dc892c8d465cc65f0268545/plugin/skills/lit-crucible/SKILL.md) |
+| `lit-diagram-drawer` | Pointer to the `figures` extension | [plugin/skills/lit-diagram-drawer/SKILL.md](https://github.com/wjgoarxiv/litgravity/blob/428b2db866993c491dc892c8d465cc65f0268545/plugin/skills/lit-diagram-drawer/SKILL.md) |
+| `lit-docx` | Pointer to the `documents` extension | [plugin/skills/lit-docx/SKILL.md](https://github.com/wjgoarxiv/litgravity/blob/428b2db866993c491dc892c8d465cc65f0268545/plugin/skills/lit-docx/SKILL.md) |
+| `lit-handoff` | Native product | [plugin/skills/lit-handoff/SKILL.md](https://github.com/wjgoarxiv/litgravity/blob/428b2db866993c491dc892c8d465cc65f0268545/plugin/skills/lit-handoff/SKILL.md) |
+| `lit-hijack` | Native product | [plugin/skills/lit-hijack/SKILL.md](https://github.com/wjgoarxiv/litgravity/blob/428b2db866993c491dc892c8d465cc65f0268545/plugin/skills/lit-hijack/SKILL.md) |
+| `lit-humanizer` | Native product | [plugin/skills/lit-humanizer/SKILL.md](https://github.com/wjgoarxiv/litgravity/blob/428b2db866993c491dc892c8d465cc65f0268545/plugin/skills/lit-humanizer/SKILL.md) |
+| `lit-init` | Native product | [plugin/skills/lit-init/SKILL.md](https://github.com/wjgoarxiv/litgravity/blob/428b2db866993c491dc892c8d465cc65f0268545/plugin/skills/lit-init/SKILL.md) |
+| `lit-loop` | Native product | [plugin/skills/lit-loop/SKILL.md](https://github.com/wjgoarxiv/litgravity/blob/428b2db866993c491dc892c8d465cc65f0268545/plugin/skills/lit-loop/SKILL.md) |
+| `lit-plan` | Native product | [plugin/skills/lit-plan/SKILL.md](https://github.com/wjgoarxiv/litgravity/blob/428b2db866993c491dc892c8d465cc65f0268545/plugin/skills/lit-plan/SKILL.md) |
+| `lit-pptx` | Pointer to the `decks` extension | [plugin/skills/lit-pptx/SKILL.md](https://github.com/wjgoarxiv/litgravity/blob/428b2db866993c491dc892c8d465cc65f0268545/plugin/skills/lit-pptx/SKILL.md) |
+| `lit-schematic` | Pointer to the `figures` extension | [plugin/skills/lit-schematic/SKILL.md](https://github.com/wjgoarxiv/litgravity/blob/428b2db866993c491dc892c8d465cc65f0268545/plugin/skills/lit-schematic/SKILL.md) |
+| `lit-scientific-visualization` | Pointer to the `figures` extension | [plugin/skills/lit-scientific-visualization/SKILL.md](https://github.com/wjgoarxiv/litgravity/blob/428b2db866993c491dc892c8d465cc65f0268545/plugin/skills/lit-scientific-visualization/SKILL.md) |
+| `lit-team` | Native product | [plugin/skills/lit-team/SKILL.md](https://github.com/wjgoarxiv/litgravity/blob/428b2db866993c491dc892c8d465cc65f0268545/plugin/skills/lit-team/SKILL.md) |
+| `lit-typographic-motion` | Pointer to the `video-covers` extension | [plugin/skills/lit-typographic-motion/SKILL.md](https://github.com/wjgoarxiv/litgravity/blob/428b2db866993c491dc892c8d465cc65f0268545/plugin/skills/lit-typographic-motion/SKILL.md) |
+| `lit-xlsx` | Pointer to the `sheets` extension | [plugin/skills/lit-xlsx/SKILL.md](https://github.com/wjgoarxiv/litgravity/blob/428b2db866993c491dc892c8d465cc65f0268545/plugin/skills/lit-xlsx/SKILL.md) |
+| `litgoal` | Native product | [plugin/skills/litgoal/SKILL.md](https://github.com/wjgoarxiv/litgravity/blob/428b2db866993c491dc892c8d465cc65f0268545/plugin/skills/litgoal/SKILL.md) |
+| `litresearch` | Native product | [plugin/skills/litresearch/SKILL.md](https://github.com/wjgoarxiv/litgravity/blob/428b2db866993c491dc892c8d465cc65f0268545/plugin/skills/litresearch/SKILL.md) |
+| `litwork` | Native product | [plugin/skills/litwork/SKILL.md](https://github.com/wjgoarxiv/litgravity/blob/428b2db866993c491dc892c8d465cc65f0268545/plugin/skills/litwork/SKILL.md) |
+| `lsp-setup` | Native product | [plugin/skills/lsp-setup/SKILL.md](https://github.com/wjgoarxiv/litgravity/blob/428b2db866993c491dc892c8d465cc65f0268545/plugin/skills/lsp-setup/SKILL.md) |
+| `lsp` | Native product | [plugin/skills/lsp/SKILL.md](https://github.com/wjgoarxiv/litgravity/blob/428b2db866993c491dc892c8d465cc65f0268545/plugin/skills/lsp/SKILL.md) |
+| `readme-studio` | Pointer to the `video-covers` extension | [plugin/skills/readme-studio/SKILL.md](https://github.com/wjgoarxiv/litgravity/blob/428b2db866993c491dc892c8d465cc65f0268545/plugin/skills/readme-studio/SKILL.md) |
+| `refactor` | Native product | [plugin/skills/refactor/SKILL.md](https://github.com/wjgoarxiv/litgravity/blob/428b2db866993c491dc892c8d465cc65f0268545/plugin/skills/refactor/SKILL.md) |
+| `review-work` | Native product | [plugin/skills/review-work/SKILL.md](https://github.com/wjgoarxiv/litgravity/blob/428b2db866993c491dc892c8d465cc65f0268545/plugin/skills/review-work/SKILL.md) |
+| `rules` | Native product | [plugin/skills/rules/SKILL.md](https://github.com/wjgoarxiv/litgravity/blob/428b2db866993c491dc892c8d465cc65f0268545/plugin/skills/rules/SKILL.md) |
+| `start-work` | Native product | [plugin/skills/start-work/SKILL.md](https://github.com/wjgoarxiv/litgravity/blob/428b2db866993c491dc892c8d465cc65f0268545/plugin/skills/start-work/SKILL.md) |
+| `structural-search` | Native product | [plugin/skills/structural-search/SKILL.md](https://github.com/wjgoarxiv/litgravity/blob/428b2db866993c491dc892c8d465cc65f0268545/plugin/skills/structural-search/SKILL.md) |
+| `ultra-brainstorm` | Native product | [plugin/skills/ultra-brainstorm/SKILL.md](https://github.com/wjgoarxiv/litgravity/blob/428b2db866993c491dc892c8d465cc65f0268545/plugin/skills/ultra-brainstorm/SKILL.md) |
+| `visual-qa` | Pointer to the `design` extension | [plugin/skills/visual-qa/SKILL.md](https://github.com/wjgoarxiv/litgravity/blob/428b2db866993c491dc892c8d465cc65f0268545/plugin/skills/visual-qa/SKILL.md) |
+| `wikify` | Native product | [plugin/skills/wikify/SKILL.md](https://github.com/wjgoarxiv/litgravity/blob/428b2db866993c491dc892c8d465cc65f0268545/plugin/skills/wikify/SKILL.md) |
 
 ### pi and oh-my-pi — 0.1.7
 
