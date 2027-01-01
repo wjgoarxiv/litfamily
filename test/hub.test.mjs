@@ -23,8 +23,8 @@ test('the standalone Grok export pins the LitGrok humanizer final public release
   const inventory = JSON.parse(await readFile(new URL('../docs/skill-inventory.json', import.meta.url), 'utf8'));
   const entry = inventory.exports.find((item) => item.id === 'lit-humanizer');
   assert.equal(entry.product, 'grok');
-  assert.equal(entry.sourceVersion, '1.1.27');
-  assert.equal(entry.sourceCommit, 'c0ca1660772822a94428e47a08319b1e78f0e65c');
+  assert.equal(entry.sourceVersion, '1.1.28');
+  assert.equal(entry.sourceCommit, 'bcfd41c9a499d8398ddd6d397cf711d9fdf3bd3b');
   assert.equal(entry.sourcePath, '.grok/skills/lit-humanizer');
   assert.equal(entry.destinationPath, 'skills/grok/lit-humanizer');
   assert.equal(entry.files.length, 74);
@@ -51,14 +51,14 @@ test('the hub binds the 2026-12-28 and 2026-12-29 public release commits', async
     "name": "LitCodex"
   },
   "opencode": {
-    "version": "1.1.27",
-    "sourceCommit": "9879695718a911c911329250e6ddecb62b941754",
+    "version": "1.1.28",
+    "sourceCommit": "4448f045ef7eb635e99c28033d1dd0538c5f5164",
     "repository": "https://github.com/wjgoarxiv/litopencode",
     "name": "LitOpenCode"
   },
   "grok": {
-    "version": "1.1.27",
-    "sourceCommit": "c0ca1660772822a94428e47a08319b1e78f0e65c",
+    "version": "1.1.28",
+    "sourceCommit": "bcfd41c9a499d8398ddd6d397cf711d9fdf3bd3b",
     "repository": "https://github.com/wjgoarxiv/litgrok",
     "name": "LitGrok"
   },
@@ -260,8 +260,8 @@ test('new member installation and native registration remain host-specific', asy
 });
 
 test('the catalog pins the 2026-12-28 and 2026-12-29 releases and the brand gallery installs the same ones', async () => {
-  const catalogued = { claude: '1.1.28', hermes: '1.1.29', codex: '1.1.32', opencode: '1.1.27', grok: '1.1.27', muse: '1.1.26', gravity: '1.1.30', pi: '0.1.11' };
-  const current = { claude: '1.1.28', hermes: '1.1.29', codex: '1.1.32', opencode: '1.1.27', grok: '1.1.27', muse: '1.1.26', gravity: '1.1.30', pi: '0.1.11' };
+  const catalogued = { claude: '1.1.28', hermes: '1.1.29', codex: '1.1.32', opencode: '1.1.28', grok: '1.1.28', muse: '1.1.26', gravity: '1.1.30', pi: '0.1.11' };
+  const current = { claude: '1.1.28', hermes: '1.1.29', codex: '1.1.32', opencode: '1.1.28', grok: '1.1.28', muse: '1.1.26', gravity: '1.1.30', pi: '0.1.11' };
   const inventory = JSON.parse(await readFile(new URL('../docs/skill-inventory.json', import.meta.url), 'utf8'));
   assert.equal(inventory.state, 'released');
   for (const product of inventory.products) {

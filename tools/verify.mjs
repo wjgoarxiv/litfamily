@@ -8,8 +8,8 @@ const root = fileURLToPath(new URL('../', import.meta.url));
 const litGrokHumanizer = {
   product: 'grok',
   id: 'lit-humanizer',
-  sourceVersion: '1.1.27',
-  sourceCommit: 'c0ca1660772822a94428e47a08319b1e78f0e65c',
+  sourceVersion: '1.1.28',
+  sourceCommit: 'bcfd41c9a499d8398ddd6d397cf711d9fdf3bd3b',
   sourcePath: '.grok/skills/lit-humanizer',
   destinationPath: 'skills/grok/lit-humanizer',
 };
