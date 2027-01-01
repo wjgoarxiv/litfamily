@@ -39,20 +39,20 @@ test('the hub binds the 2026-12-28 and 2026-12-29 public release commits', async
     "name": "LitClaude"
   },
   "hermes": {
-    "version": "1.1.26",
-    "sourceCommit": "d51e8fb19bb75ff4ce9f1abc08d2612edc324daa",
+    "version": "1.1.27",
+    "sourceCommit": "136282d19218244d8c45007240bd034efad8b2c5",
     "repository": "https://github.com/wjgoarxiv/lithermes",
     "name": "LitHermes"
   },
   "codex": {
-    "version": "1.1.30",
-    "sourceCommit": "4ab24a4ab71c4a970c6a785283ce66691b743d1c",
+    "version": "1.1.31",
+    "sourceCommit": "35fef9ea3dd586884219a5c2d5a84f803a758420",
     "repository": "https://github.com/wjgoarxiv/litcodex",
     "name": "LitCodex"
   },
   "opencode": {
-    "version": "1.1.25",
-    "sourceCommit": "9ccd004b465bbed4280551b2a155142607ae4288",
+    "version": "1.1.26",
+    "sourceCommit": "7d17a9334dda0400c470f4894c5cabc39c777bca",
     "repository": "https://github.com/wjgoarxiv/litopencode",
     "name": "LitOpenCode"
   },
@@ -260,8 +260,8 @@ test('new member installation and native registration remain host-specific', asy
 });
 
 test('the catalog pins the 2026-12-28 and 2026-12-29 releases and the brand gallery installs the same ones', async () => {
-  const catalogued = { claude: '1.1.27', hermes: '1.1.26', codex: '1.1.30', opencode: '1.1.25', grok: '1.1.25', muse: '1.1.24', gravity: '1.1.28', pi: '0.1.10' };
-  const current = { claude: '1.1.27', hermes: '1.1.26', codex: '1.1.30', opencode: '1.1.25', grok: '1.1.25', muse: '1.1.24', gravity: '1.1.28', pi: '0.1.10' };
+  const catalogued = { claude: '1.1.27', hermes: '1.1.27', codex: '1.1.31', opencode: '1.1.26', grok: '1.1.25', muse: '1.1.24', gravity: '1.1.28', pi: '0.1.10' };
+  const current = { claude: '1.1.27', hermes: '1.1.27', codex: '1.1.31', opencode: '1.1.26', grok: '1.1.25', muse: '1.1.24', gravity: '1.1.28', pi: '0.1.10' };
   const inventory = JSON.parse(await readFile(new URL('../docs/skill-inventory.json', import.meta.url), 'utf8'));
   assert.equal(inventory.state, 'released');
   for (const product of inventory.products) {

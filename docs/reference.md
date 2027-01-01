@@ -29,9 +29,9 @@ Every product needs its agent and Node.js with npm. LitClaude states no lowest N
 | Product | Answer |
 | --- | --- |
 | LitClaude | Node.js and Claude Code<br /><sub>[1.1.27](https://github.com/wjgoarxiv/litclaude/blob/881be64e26b069efa0f4be5df046ee95f232e6c7/README.md?plain=1#L13) · 2027-01-01</sub> |
-| LitCodex | Node.js 22 or later<br /><sub>[1.1.30](https://github.com/wjgoarxiv/litcodex/blob/4ab24a4ab71c4a970c6a785283ce66691b743d1c/README.md?plain=1#L16) · 2027-01-01</sub> |
-| LitOpenCode | Node.js 18 or later, and OpenCode 1.18.29 or later or OpenCode 2<br /><sub>[1.1.25](https://github.com/wjgoarxiv/litopencode/blob/9ccd004b465bbed4280551b2a155142607ae4288/package.json#L29-L30) · 2027-01-01</sub> |
-| LitHermes | Node.js 18 or later and Hermes Agent 0.21.3 or later<br /><sub>[1.1.26](https://github.com/wjgoarxiv/lithermes/blob/d51e8fb19bb75ff4ce9f1abc08d2612edc324daa/README.md?plain=1#L15) · 2027-01-01</sub> |
+| LitCodex | Node.js 22 or later<br /><sub>[1.1.31](https://github.com/wjgoarxiv/litcodex/blob/35fef9ea3dd586884219a5c2d5a84f803a758420/README.md?plain=1#L16) · 2027-01-01</sub> |
+| LitOpenCode | Node.js 18 or later, and OpenCode 1.18.29 or later or OpenCode 2<br /><sub>[1.1.26](https://github.com/wjgoarxiv/litopencode/blob/7d17a9334dda0400c470f4894c5cabc39c777bca/package.json#L29-L30) · 2027-01-01</sub> |
+| LitHermes | Node.js 18 or later and Hermes Agent 0.21.3 or later<br /><sub>[1.1.27](https://github.com/wjgoarxiv/lithermes/blob/136282d19218244d8c45007240bd034efad8b2c5/README.md?plain=1#L15) · 2027-01-01</sub> |
 | LitGrok | Node.js 18 or later, and a project with a Git root<br /><sub>[1.1.25](https://github.com/wjgoarxiv/litgrok/blob/c8c1ac87e043360e68a08f281fbdae2dfb9c8de6/package.json#L22) · 2027-01-01</sub> |
 | LitMuse | Node.js 20 or later<br /><sub>[1.1.24](https://github.com/wjgoarxiv/litmuse/blob/34f35877d7ad1ce9b6342b307f9ea10c8d32ce71/README.md?plain=1#L13) · 2027-01-01</sub> |
 | LitGravity | Node.js 20 or later<br /><sub>[1.1.28](https://github.com/wjgoarxiv/litgravity/blob/e39f47377caaee7791807d207f5fc5f0deb76d36/README.md?plain=1#L14) · 2027-01-01</sub> |
@@ -42,9 +42,9 @@ Every product needs its agent and Node.js with npm. LitClaude states no lowest N
 | Product | Answer |
 | --- | --- |
 | LitClaude | Quit Claude Code and start it again<br /><sub>[1.1.27](https://github.com/wjgoarxiv/litclaude/blob/881be64e26b069efa0f4be5df046ee95f232e6c7/README.md?plain=1#L24) · 2027-01-01</sub> |
-| LitCodex | Restart Codex and approve the hooks. Until then `lit` does nothing<br /><sub>[1.1.30](https://github.com/wjgoarxiv/litcodex/blob/4ab24a4ab71c4a970c6a785283ce66691b743d1c/README.md?plain=1#L30-L31) · 2027-01-01</sub> |
-| LitOpenCode | Restart OpenCode. It opens on `lit-loop`<br /><sub>[1.1.25](https://github.com/wjgoarxiv/litopencode/blob/9ccd004b465bbed4280551b2a155142607ae4288/src/agents/registry.ts#L405) · 2027-01-01</sub> |
-| LitHermes | Restart the Hermes CLI and any running gateway<br /><sub>[1.1.26](https://github.com/wjgoarxiv/lithermes/blob/d51e8fb19bb75ff4ce9f1abc08d2612edc324daa/README.md?plain=1#L23) · 2027-01-01</sub> |
+| LitCodex | Restart Codex and approve the hooks. Until then `lit` does nothing<br /><sub>[1.1.31](https://github.com/wjgoarxiv/litcodex/blob/35fef9ea3dd586884219a5c2d5a84f803a758420/README.md?plain=1#L30-L31) · 2027-01-01</sub> |
+| LitOpenCode | Restart OpenCode. It opens on `lit-loop`<br /><sub>[1.1.26](https://github.com/wjgoarxiv/litopencode/blob/7d17a9334dda0400c470f4894c5cabc39c777bca/src/agents/registry.ts#L405) · 2027-01-01</sub> |
+| LitHermes | Restart the Hermes CLI and any running gateway<br /><sub>[1.1.27](https://github.com/wjgoarxiv/lithermes/blob/136282d19218244d8c45007240bd034efad8b2c5/README.md?plain=1#L23) · 2027-01-01</sub> |
 | LitGrok | Restart Grok Build from the Git root and trust the hooks in `/hooks-trust`. Until then the skills work and the hooks wait<br /><sub>[1.1.25](https://github.com/wjgoarxiv/litgrok/blob/c8c1ac87e043360e68a08f281fbdae2dfb9c8de6/README.md?plain=1#L23-L30) · 2027-01-01</sub> |
 | LitMuse | Press `y` at Approvals during the install; Enter means No. Then restart Muse. After an update Muse asks again for the agents<br /><sub>[1.1.24](https://github.com/wjgoarxiv/litmuse/blob/34f35877d7ad1ce9b6342b307f9ea10c8d32ce71/README.md?plain=1#L20-L32) · 2027-01-01</sub> |
 | LitGravity | Press `y` when it asks whether to install; Enter means No. Then restart `agy` if it was open<br /><sub>[1.1.28](https://github.com/wjgoarxiv/litgravity/blob/e39f47377caaee7791807d207f5fc5f0deb76d36/lib/install.mjs#L184) · 2027-01-01</sub> |
@@ -57,9 +57,9 @@ This is about a run you start yourself. In every product except LitPi, a run tha
 | Product | Answer |
 | --- | --- |
 | LitClaude | Yes<br /><sub>[1.1.27](https://github.com/wjgoarxiv/litclaude/blob/881be64e26b069efa0f4be5df046ee95f232e6c7/plugins/litclaude/lib/start-work-zero-touch.mjs#L24-L31) · 2027-01-01</sub> |
-| LitCodex | Yes, once the hooks are approved<br /><sub>[1.1.30](https://github.com/wjgoarxiv/litcodex/blob/4ab24a4ab71c4a970c6a785283ce66691b743d1c/plugins/litcodex/components/start-work-continuation/src/autonomy.ts#L20-L36) · 2027-01-01</sub> |
-| LitOpenCode | Yes<br /><sub>[1.1.25](https://github.com/wjgoarxiv/litopencode/blob/9ccd004b465bbed4280551b2a155142607ae4288/src/autopilot-zero-touch.ts#L23-L36) · 2027-01-01</sub> |
-| LitHermes | Yes. If the run stops when a turn ends, your next message carries it on<br /><sub>[1.1.26](https://github.com/wjgoarxiv/lithermes/blob/d51e8fb19bb75ff4ce9f1abc08d2612edc324daa/README.md?plain=1#L97) · 2027-01-01</sub> |
+| LitCodex | Yes, once the hooks are approved<br /><sub>[1.1.31](https://github.com/wjgoarxiv/litcodex/blob/35fef9ea3dd586884219a5c2d5a84f803a758420/plugins/litcodex/components/start-work-continuation/src/autonomy.ts#L20-L36) · 2027-01-01</sub> |
+| LitOpenCode | Yes<br /><sub>[1.1.26](https://github.com/wjgoarxiv/litopencode/blob/7d17a9334dda0400c470f4894c5cabc39c777bca/src/autopilot-zero-touch.ts#L23-L36) · 2027-01-01</sub> |
+| LitHermes | Yes. If the run stops when a turn ends, your next message carries it on<br /><sub>[1.1.27](https://github.com/wjgoarxiv/lithermes/blob/136282d19218244d8c45007240bd034efad8b2c5/README.md?plain=1#L97) · 2027-01-01</sub> |
 | LitGrok | Yes, once the hooks are trusted<br /><sub>[1.1.25](https://github.com/wjgoarxiv/litgrok/blob/c8c1ac87e043360e68a08f281fbdae2dfb9c8de6/.grok/hooks/start-work-zero-touch.mjs#L30-L39) · 2027-01-01</sub> |
 | LitMuse | Yes, once the hooks are approved<br /><sub>[1.1.24](https://github.com/wjgoarxiv/litmuse/blob/34f35877d7ad1ce9b6342b307f9ea10c8d32ce71/plugin/hooks/lib/zero-touch.mjs#L57-L59) · 2027-01-01</sub> |
 | LitGravity | Yes<br /><sub>[1.1.28](https://github.com/wjgoarxiv/litgravity/blob/e39f47377caaee7791807d207f5fc5f0deb76d36/plugin/hooks/lib/zero-touch.mjs#L26-L38) · 2027-01-01</sub> |
@@ -70,9 +70,9 @@ This is about a run you start yourself. In every product except LitPi, a run tha
 | Product | Answer |
 | --- | --- |
 | LitClaude | It is blocked and listed in the report<br /><sub>[1.1.27](https://github.com/wjgoarxiv/litclaude/blob/881be64e26b069efa0f4be5df046ee95f232e6c7/plugins/litclaude/lib/start-work-lifecycle.mjs#L3796) · 2027-01-01</sub> |
-| LitCodex | It is blocked and listed in the report, once the hooks are approved<br /><sub>[1.1.30](https://github.com/wjgoarxiv/litcodex/blob/4ab24a4ab71c4a970c6a785283ce66691b743d1c/plugins/litcodex/components/start-work-continuation/src/pre-tool-hook.ts#L289-L298) · 2027-01-01</sub> |
-| LitOpenCode | It is blocked and listed in the report<br /><sub>[1.1.25](https://github.com/wjgoarxiv/litopencode/blob/9ccd004b465bbed4280551b2a155142607ae4288/src/autopilot-hooks.ts#L130-L143) · 2027-01-01</sub> |
-| LitHermes | It is blocked and listed in the report<br /><sub>[1.1.26](https://github.com/wjgoarxiv/lithermes/blob/d51e8fb19bb75ff4ce9f1abc08d2612edc324daa/packages/lithermes-installer/assets/lithermes-plugin/autopilot.py#L1636-L1650) · 2027-01-01</sub> |
+| LitCodex | It is blocked and listed in the report, once the hooks are approved<br /><sub>[1.1.31](https://github.com/wjgoarxiv/litcodex/blob/35fef9ea3dd586884219a5c2d5a84f803a758420/plugins/litcodex/components/start-work-continuation/src/pre-tool-hook.ts#L301-L310) · 2027-01-01</sub> |
+| LitOpenCode | It is blocked and listed in the report<br /><sub>[1.1.26](https://github.com/wjgoarxiv/litopencode/blob/7d17a9334dda0400c470f4894c5cabc39c777bca/src/autopilot-hooks.ts#L130-L143) · 2027-01-01</sub> |
+| LitHermes | It is blocked and listed in the report<br /><sub>[1.1.27](https://github.com/wjgoarxiv/lithermes/blob/136282d19218244d8c45007240bd034efad8b2c5/packages/lithermes-installer/assets/lithermes-plugin/autopilot.py#L1636-L1650) · 2027-01-01</sub> |
 | LitGrok | It is blocked and listed in the report, once the hooks are trusted<br /><sub>[1.1.25](https://github.com/wjgoarxiv/litgrok/blob/c8c1ac87e043360e68a08f281fbdae2dfb9c8de6/.grok/hooks/pre-tool-use.mjs#L40-L67) · 2027-01-01</sub> |
 | LitMuse | It is blocked and listed in the report, once the hooks are approved<br /><sub>[1.1.24](https://github.com/wjgoarxiv/litmuse/blob/34f35877d7ad1ce9b6342b307f9ea10c8d32ce71/plugin/hooks/pre-tool-use.mjs#L160-L180) · 2027-01-01</sub> |
 | LitGravity | The model is told to leave it alone. Nothing stops the command if the model runs it anyway<br /><sub>[1.1.28](https://github.com/wjgoarxiv/litgravity/blob/e39f47377caaee7791807d207f5fc5f0deb76d36/plugin/hooks/lib/zero-touch.mjs#L16-L20) · 2027-01-01</sub> |
@@ -85,9 +85,9 @@ Run the line in a terminal, in the project folder. The report prints it with the
 | Product | Answer |
 | --- | --- |
 | LitClaude | `litclaude-ai start-work restore <id>`<br /><sub>[1.1.27](https://github.com/wjgoarxiv/litclaude/blob/881be64e26b069efa0f4be5df046ee95f232e6c7/docs/reference.md?plain=1#L651) · 2027-01-01</sub> |
-| LitCodex | Paste the `node … restore <id>` line from the report<br /><sub>[1.1.30](https://github.com/wjgoarxiv/litcodex/blob/4ab24a4ab71c4a970c6a785283ce66691b743d1c/plugins/litcodex/components/start-work-continuation/src/zero-touch.ts#L435) · 2027-01-01</sub> |
-| LitOpenCode | `litopencode start-work restore <id>`<br /><sub>[1.1.25](https://github.com/wjgoarxiv/litopencode/blob/9ccd004b465bbed4280551b2a155142607ae4288/docs/guide.md?plain=1#L358) · 2027-01-01</sub> |
-| LitHermes | `hermes lithermes restore <id>`<br /><sub>[1.1.26](https://github.com/wjgoarxiv/lithermes/blob/d51e8fb19bb75ff4ce9f1abc08d2612edc324daa/docs/reference.md?plain=1#L111) · 2027-01-01</sub> |
+| LitCodex | Paste the `node … restore <id>` line from the report<br /><sub>[1.1.31](https://github.com/wjgoarxiv/litcodex/blob/35fef9ea3dd586884219a5c2d5a84f803a758420/plugins/litcodex/components/start-work-continuation/src/zero-touch.ts#L435) · 2027-01-01</sub> |
+| LitOpenCode | `litopencode start-work restore <id>`<br /><sub>[1.1.26](https://github.com/wjgoarxiv/litopencode/blob/7d17a9334dda0400c470f4894c5cabc39c777bca/docs/guide.md?plain=1#L358) · 2027-01-01</sub> |
+| LitHermes | `hermes lithermes restore <id>`<br /><sub>[1.1.27](https://github.com/wjgoarxiv/lithermes/blob/136282d19218244d8c45007240bd034efad8b2c5/docs/reference.md?plain=1#L111) · 2027-01-01</sub> |
 | LitGrok | `litgrok start-work restore <id>`<br /><sub>[1.1.25](https://github.com/wjgoarxiv/litgrok/blob/c8c1ac87e043360e68a08f281fbdae2dfb9c8de6/docs/guide.md?plain=1#L254) · 2027-01-01</sub> |
 | LitMuse | Paste the `npx … restore <id>` line from the report<br /><sub>[1.1.24](https://github.com/wjgoarxiv/litmuse/blob/34f35877d7ad1ce9b6342b307f9ea10c8d32ce71/docs/reference.md?plain=1#L442) · 2027-01-01</sub> |
 | LitGravity | Paste the `node … restore.mjs <id>` line from the report<br /><sub>[1.1.28](https://github.com/wjgoarxiv/litgravity/blob/e39f47377caaee7791807d207f5fc5f0deb76d36/plugin/hooks/lib/autopilot.mjs#L621) · 2027-01-01</sub> |
@@ -100,9 +100,9 @@ The percentage says how full the space is that the model can read at once (its c
 | Product | Answer |
 | --- | --- |
 | LitClaude | When you choose a percentage. A short save before Claude Code shortens the conversation is always on<br /><sub>[1.1.27](https://github.com/wjgoarxiv/litclaude/blob/881be64e26b069efa0f4be5df046ee95f232e6c7/docs/reference.md?plain=1#L571-L576) · 2027-01-01</sub> |
-| LitCodex | Yes, at 40%. You then run `/compact`<br /><sub>[1.1.30](https://github.com/wjgoarxiv/litcodex/blob/4ab24a4ab71c4a970c6a785283ce66691b743d1c/docs/auto-handoff.md?plain=1#L9) · 2027-01-01</sub> |
-| LitOpenCode | Yes, at 40%. It also shortens the conversation and loads the note back<br /><sub>[1.1.25](https://github.com/wjgoarxiv/litopencode/blob/9ccd004b465bbed4280551b2a155142607ae4288/README.md?plain=1#L78) · 2027-01-01</sub> |
-| LitHermes | When you choose a percentage<br /><sub>[1.1.26](https://github.com/wjgoarxiv/lithermes/blob/d51e8fb19bb75ff4ce9f1abc08d2612edc324daa/docs/automatic-handoff.md?plain=1#L5) · 2027-01-01</sub> |
+| LitCodex | Yes, at 40%. You then run `/compact`<br /><sub>[1.1.31](https://github.com/wjgoarxiv/litcodex/blob/35fef9ea3dd586884219a5c2d5a84f803a758420/docs/auto-handoff.md?plain=1#L9) · 2027-01-01</sub> |
+| LitOpenCode | Yes, at 40%. It also shortens the conversation and loads the note back<br /><sub>[1.1.26](https://github.com/wjgoarxiv/litopencode/blob/7d17a9334dda0400c470f4894c5cabc39c777bca/README.md?plain=1#L78) · 2027-01-01</sub> |
+| LitHermes | When you choose a percentage<br /><sub>[1.1.27](https://github.com/wjgoarxiv/lithermes/blob/136282d19218244d8c45007240bd034efad8b2c5/docs/automatic-handoff.md?plain=1#L5) · 2027-01-01</sub> |
 | LitGrok | When you choose a percentage and use the status row<br /><sub>[1.1.25](https://github.com/wjgoarxiv/litgrok/blob/c8c1ac87e043360e68a08f281fbdae2dfb9c8de6/docs/guide.md?plain=1#L678) · 2027-01-01</sub> |
 | LitMuse | When you choose a percentage<br /><sub>[1.1.24](https://github.com/wjgoarxiv/litmuse/blob/34f35877d7ad1ce9b6342b307f9ea10c8d32ce71/plugin/hooks/lib/auto-handoff.mjs#L1-L6) · 2027-01-01</sub> |
 | LitGravity | When you choose a percentage. A small note is also saved when a turn ends in a conversation with `lit` work<br /><sub>[1.1.28](https://github.com/wjgoarxiv/litgravity/blob/e39f47377caaee7791807d207f5fc5f0deb76d36/plugin/hooks/lib/auto-handoff.mjs#L10-L12) · 2027-01-01</sub> |
@@ -113,9 +113,9 @@ The percentage says how full the space is that the model can read at once (its c
 | Product | Answer |
 | --- | --- |
 | LitClaude | By the prompt, from the start<br /><sub>[1.1.27](https://github.com/wjgoarxiv/litclaude/blob/881be64e26b069efa0f4be5df046ee95f232e6c7/README.md?plain=1#L174-L175) · 2027-01-01</sub> |
-| LitCodex | In a second window with `litcodex hud`. A smaller one in Codex's footer with `litcodex sunset on`<br /><sub>[1.1.30](https://github.com/wjgoarxiv/litcodex/blob/4ab24a4ab71c4a970c6a785283ce66691b743d1c/README.md?plain=1#L176-L180) · 2027-01-01</sub> |
-| LitOpenCode | Under the prompt, from the start<br /><sub>[1.1.25](https://github.com/wjgoarxiv/litopencode/blob/9ccd004b465bbed4280551b2a155142607ae4288/docs/guide.md?plain=1#L275) · 2027-01-01</sub> |
-| LitHermes | Under the prompt in `hermes --tui` while a goal is open. The classic CLI prints it in the reply<br /><sub>[1.1.26](https://github.com/wjgoarxiv/lithermes/blob/d51e8fb19bb75ff4ce9f1abc08d2612edc324daa/README.md?plain=1#L113) · 2027-01-01</sub> |
+| LitCodex | In a second window with `litcodex hud`. A smaller one in Codex's footer with `litcodex sunset on`<br /><sub>[1.1.31](https://github.com/wjgoarxiv/litcodex/blob/35fef9ea3dd586884219a5c2d5a84f803a758420/README.md?plain=1#L176-L180) · 2027-01-01</sub> |
+| LitOpenCode | Under the prompt, from the start<br /><sub>[1.1.26](https://github.com/wjgoarxiv/litopencode/blob/7d17a9334dda0400c470f4894c5cabc39c777bca/docs/guide.md?plain=1#L275) · 2027-01-01</sub> |
+| LitHermes | Under the prompt in `hermes --tui` while a goal is open. The classic CLI prints it in the reply<br /><sub>[1.1.27](https://github.com/wjgoarxiv/lithermes/blob/136282d19218244d8c45007240bd034efad8b2c5/README.md?plain=1#L113) · 2027-01-01</sub> |
 | LitGrok | At the bottom of the screen after `install --user --status-line`<br /><sub>[1.1.25](https://github.com/wjgoarxiv/litgrok/blob/c8c1ac87e043360e68a08f281fbdae2dfb9c8de6/docs/guide.md?plain=1#L443) · 2027-01-01</sub> |
 | LitMuse | In a second window with `status --card --watch`<br /><sub>[1.1.24](https://github.com/wjgoarxiv/litmuse/blob/34f35877d7ad1ce9b6342b307f9ea10c8d32ce71/README.md?plain=1#L187) · 2027-01-01</sub> |
 | LitGravity | Under the prompt after `install --status-line`<br /><sub>[1.1.28](https://github.com/wjgoarxiv/litgravity/blob/e39f47377caaee7791807d207f5fc5f0deb76d36/docs/reference.md?plain=1#L359) · 2027-01-01</sub> |
@@ -128,9 +128,9 @@ A helper is a second agent that takes one part of the job, such as a review.
 | Product | Answer |
 | --- | --- |
 | LitClaude | 11 of its own<br /><sub>[1.1.27](https://github.com/wjgoarxiv/litclaude/tree/881be64e26b069efa0f4be5df046ee95f232e6c7/plugins/litclaude/agents) · 2027-01-01</sub> |
-| LitCodex | 13 of its own<br /><sub>[1.1.30](https://github.com/wjgoarxiv/litcodex/tree/4ab24a4ab71c4a970c6a785283ce66691b743d1c/plugins/litcodex/components/lit-loop/agents) · 2027-01-01</sub> |
-| LitOpenCode | Its own set, such as Lit Forge and Lit Prover<br /><sub>[1.1.25](https://github.com/wjgoarxiv/litopencode/blob/9ccd004b465bbed4280551b2a155142607ae4288/src/agents/specialists.ts#L183-L447) · 2027-01-01</sub> |
-| LitHermes | Hermes' own helpers, which LitHermes sends out<br /><sub>[1.1.26](https://github.com/wjgoarxiv/lithermes/blob/d51e8fb19bb75ff4ce9f1abc08d2612edc324daa/docs/reference.md?plain=1#L208) · 2027-01-01</sub> |
+| LitCodex | 13 of its own<br /><sub>[1.1.31](https://github.com/wjgoarxiv/litcodex/tree/35fef9ea3dd586884219a5c2d5a84f803a758420/plugins/litcodex/components/lit-loop/agents) · 2027-01-01</sub> |
+| LitOpenCode | Its own set, such as Lit Forge and Lit Prover<br /><sub>[1.1.26](https://github.com/wjgoarxiv/litopencode/blob/7d17a9334dda0400c470f4894c5cabc39c777bca/src/agents/specialists.ts#L183-L447) · 2027-01-01</sub> |
+| LitHermes | Hermes' own helpers, which LitHermes sends out<br /><sub>[1.1.27](https://github.com/wjgoarxiv/lithermes/blob/136282d19218244d8c45007240bd034efad8b2c5/docs/reference.md?plain=1#L208) · 2027-01-01</sub> |
 | LitGrok | 11 of its own<br /><sub>[1.1.25](https://github.com/wjgoarxiv/litgrok/tree/c8c1ac87e043360e68a08f281fbdae2dfb9c8de6/.grok/agents) · 2027-01-01</sub> |
 | LitMuse | 11 of its own, once you approve them<br /><sub>[1.1.24](https://github.com/wjgoarxiv/litmuse/tree/34f35877d7ad1ce9b6342b307f9ea10c8d32ce71/plugin/agents) · 2027-01-01</sub> |
 | LitGravity | 11 of its own<br /><sub>[1.1.28](https://github.com/wjgoarxiv/litgravity/tree/e39f47377caaee7791807d207f5fc5f0deb76d36/plugin/agents) · 2027-01-01</sub> |
@@ -180,9 +180,9 @@ These words are the same in every product:
 | Product | Answer |
 | --- | --- |
 | LitClaude | `handoff`<br /><sub>[1.1.27](https://github.com/wjgoarxiv/litclaude/blob/881be64e26b069efa0f4be5df046ee95f232e6c7/README.md?plain=1#L131) · 2027-01-01</sub> |
-| LitCodex | `handoff`<br /><sub>[1.1.30](https://github.com/wjgoarxiv/litcodex/blob/4ab24a4ab71c4a970c6a785283ce66691b743d1c/README.md?plain=1#L162) · 2027-01-01</sub> |
-| LitOpenCode | `handoff` or `/lit-handoff`<br /><sub>[1.1.25](https://github.com/wjgoarxiv/litopencode/blob/9ccd004b465bbed4280551b2a155142607ae4288/README.md?plain=1#L104) · 2027-01-01</sub> |
-| LitHermes | `handoff` or `/lit-handoff`<br /><sub>[1.1.26](https://github.com/wjgoarxiv/lithermes/blob/d51e8fb19bb75ff4ce9f1abc08d2612edc324daa/README.md?plain=1#L80) · 2027-01-01</sub> |
+| LitCodex | `handoff`<br /><sub>[1.1.31](https://github.com/wjgoarxiv/litcodex/blob/35fef9ea3dd586884219a5c2d5a84f803a758420/README.md?plain=1#L162) · 2027-01-01</sub> |
+| LitOpenCode | `handoff` or `/lit-handoff`<br /><sub>[1.1.26](https://github.com/wjgoarxiv/litopencode/blob/7d17a9334dda0400c470f4894c5cabc39c777bca/README.md?plain=1#L104) · 2027-01-01</sub> |
+| LitHermes | `handoff` or `/lit-handoff`<br /><sub>[1.1.27](https://github.com/wjgoarxiv/lithermes/blob/136282d19218244d8c45007240bd034efad8b2c5/README.md?plain=1#L80) · 2027-01-01</sub> |
 | LitGrok | `handoff`<br /><sub>[1.1.25](https://github.com/wjgoarxiv/litgrok/blob/c8c1ac87e043360e68a08f281fbdae2dfb9c8de6/README.md?plain=1#L158) · 2027-01-01</sub> |
 | LitMuse | `lit handoff`<br /><sub>[1.1.24](https://github.com/wjgoarxiv/litmuse/blob/34f35877d7ad1ce9b6342b307f9ea10c8d32ce71/README.md?plain=1#L116) · 2027-01-01</sub> |
 | LitGravity | `lit handoff`<br /><sub>[1.1.28](https://github.com/wjgoarxiv/litgravity/blob/e39f47377caaee7791807d207f5fc5f0deb76d36/README.md?plain=1#L83) · 2027-01-01</sub> |

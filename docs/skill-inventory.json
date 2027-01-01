@@ -18,38 +18,38 @@
     {
       "id": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.26",
+      "version": "1.1.27",
       "repository": "https://github.com/wjgoarxiv/lithermes",
-      "sourceCommit": "d51e8fb19bb75ff4ce9f1abc08d2612edc324daa",
+      "sourceCommit": "136282d19218244d8c45007240bd034efad8b2c5",
       "licensePath": "licenses/hermes-MIT.txt",
       "licenseSha256": "8b63387196e2fa43a40bfc4c7b8a367ed72ea9b421954a9f4e5050e43b91026e",
       "licenseBytes": 1066,
       "sourceHistory": "curated-public",
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/tree/d51e8fb19bb75ff4ce9f1abc08d2612edc324daa"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/tree/136282d19218244d8c45007240bd034efad8b2c5"
     },
     {
       "id": "codex",
       "host": "Codex CLI",
-      "version": "1.1.30",
+      "version": "1.1.31",
       "repository": "https://github.com/wjgoarxiv/litcodex",
-      "sourceCommit": "4ab24a4ab71c4a970c6a785283ce66691b743d1c",
+      "sourceCommit": "35fef9ea3dd586884219a5c2d5a84f803a758420",
       "licensePath": "licenses/codex-MIT.txt",
       "licenseSha256": "d554c256cf439e9ffd704b37e61b45f6f618a44b3dae62304b86cb67634c077b",
       "licenseBytes": 1073,
       "sourceHistory": "curated-public",
-      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/tree/4ab24a4ab71c4a970c6a785283ce66691b743d1c"
+      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/tree/35fef9ea3dd586884219a5c2d5a84f803a758420"
     },
     {
       "id": "opencode",
       "host": "OpenCode",
-      "version": "1.1.25",
+      "version": "1.1.26",
       "repository": "https://github.com/wjgoarxiv/litopencode",
-      "sourceCommit": "9ccd004b465bbed4280551b2a155142607ae4288",
+      "sourceCommit": "7d17a9334dda0400c470f4894c5cabc39c777bca",
       "licensePath": "licenses/opencode-MIT.txt",
       "licenseSha256": "08e82b8955dcb59f169176aac3871c51a96cf63e2a7529f6f7de8854c8a36906",
       "licenseBytes": 1081,
       "sourceHistory": "curated-public",
-      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/tree/9ccd004b465bbed4280551b2a155142607ae4288"
+      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/tree/7d17a9334dda0400c470f4894c5cabc39c777bca"
     },
     {
       "id": "grok",
@@ -1847,7 +1847,7 @@
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.26",
+      "version": "1.1.27",
       "id": "autoconference",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/autoconference/SKILL.md",
       "role": "native-entry",
@@ -1874,12 +1874,12 @@
           "text": "  - lithermes:autoconference"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d51e8fb19bb75ff4ce9f1abc08d2612edc324daa/packages/lithermes-installer/assets/lithermes-plugin/skills/autoconference/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/136282d19218244d8c45007240bd034efad8b2c5/packages/lithermes-installer/assets/lithermes-plugin/skills/autoconference/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.26",
+      "version": "1.1.27",
       "id": "autoconference-analyze-mode",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/autoconference/modes/analyze/SKILL.md",
       "role": "nested-mode",
@@ -1898,12 +1898,12 @@
           "text": "This mode is selected only as `analyze` by the registered `lithermes:autoconference` root; it is not a callable skill or route."
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d51e8fb19bb75ff4ce9f1abc08d2612edc324daa/packages/lithermes-installer/assets/lithermes-plugin/skills/autoconference/modes/analyze/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/136282d19218244d8c45007240bd034efad8b2c5/packages/lithermes-installer/assets/lithermes-plugin/skills/autoconference/modes/analyze/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.26",
+      "version": "1.1.27",
       "id": "autoconference",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/autoconference/modes/core/SKILL.md",
       "role": "nested-mode",
@@ -1918,12 +1918,12 @@
           "text": "## LitHermes child boundary"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d51e8fb19bb75ff4ce9f1abc08d2612edc324daa/packages/lithermes-installer/assets/lithermes-plugin/skills/autoconference/modes/core/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/136282d19218244d8c45007240bd034efad8b2c5/packages/lithermes-installer/assets/lithermes-plugin/skills/autoconference/modes/core/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.26",
+      "version": "1.1.27",
       "id": "autoconference-debate-mode",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/autoconference/modes/debate/SKILL.md",
       "role": "nested-mode",
@@ -1942,12 +1942,12 @@
           "text": "This mode is selected only as `debate` by the registered `lithermes:autoconference` root; it is not a callable skill or route."
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d51e8fb19bb75ff4ce9f1abc08d2612edc324daa/packages/lithermes-installer/assets/lithermes-plugin/skills/autoconference/modes/debate/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/136282d19218244d8c45007240bd034efad8b2c5/packages/lithermes-installer/assets/lithermes-plugin/skills/autoconference/modes/debate/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.26",
+      "version": "1.1.27",
       "id": "autoconference-plan-mode",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/autoconference/modes/plan/SKILL.md",
       "role": "nested-mode",
@@ -1974,12 +1974,12 @@
           "text": "approves a real host scheduler. LitHermes does not ship or fabricate a daemon,"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d51e8fb19bb75ff4ce9f1abc08d2612edc324daa/packages/lithermes-installer/assets/lithermes-plugin/skills/autoconference/modes/plan/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/136282d19218244d8c45007240bd034efad8b2c5/packages/lithermes-installer/assets/lithermes-plugin/skills/autoconference/modes/plan/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.26",
+      "version": "1.1.27",
       "id": "autoconference-resume-mode",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/autoconference/modes/resume/SKILL.md",
       "role": "nested-mode",
@@ -1998,12 +1998,12 @@
           "text": "This mode is selected only as `resume` by the registered `lithermes:autoconference` root; it is not a callable skill or route."
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d51e8fb19bb75ff4ce9f1abc08d2612edc324daa/packages/lithermes-installer/assets/lithermes-plugin/skills/autoconference/modes/resume/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/136282d19218244d8c45007240bd034efad8b2c5/packages/lithermes-installer/assets/lithermes-plugin/skills/autoconference/modes/resume/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.26",
+      "version": "1.1.27",
       "id": "autoconference-ship-mode",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/autoconference/modes/ship/SKILL.md",
       "role": "nested-mode",
@@ -2022,12 +2022,12 @@
           "text": "This mode is selected only as `ship` by the registered `lithermes:autoconference` root; it is not a callable skill or route."
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d51e8fb19bb75ff4ce9f1abc08d2612edc324daa/packages/lithermes-installer/assets/lithermes-plugin/skills/autoconference/modes/ship/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/136282d19218244d8c45007240bd034efad8b2c5/packages/lithermes-installer/assets/lithermes-plugin/skills/autoconference/modes/ship/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.26",
+      "version": "1.1.27",
       "id": "autoconference-survey-mode",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/autoconference/modes/survey/SKILL.md",
       "role": "nested-mode",
@@ -2046,12 +2046,12 @@
           "text": "This mode is selected only as `survey` by the registered `lithermes:autoconference` root; it is not a callable skill or route."
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d51e8fb19bb75ff4ce9f1abc08d2612edc324daa/packages/lithermes-installer/assets/lithermes-plugin/skills/autoconference/modes/survey/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/136282d19218244d8c45007240bd034efad8b2c5/packages/lithermes-installer/assets/lithermes-plugin/skills/autoconference/modes/survey/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.26",
+      "version": "1.1.27",
       "id": "autoresearch",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/autoresearch/SKILL.md",
       "role": "native-entry",
@@ -2078,12 +2078,12 @@
           "text": "  - lithermes:autoresearch"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d51e8fb19bb75ff4ce9f1abc08d2612edc324daa/packages/lithermes-installer/assets/lithermes-plugin/skills/autoresearch/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/136282d19218244d8c45007240bd034efad8b2c5/packages/lithermes-installer/assets/lithermes-plugin/skills/autoresearch/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.26",
+      "version": "1.1.27",
       "id": "autoresearch",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/autoresearch/modes/core/SKILL.md",
       "role": "nested-mode",
@@ -2110,12 +2110,12 @@
           "text": "| **Tier 2** | Hermes Agent with approved public retrieval | host retrieval lanes | Web research, literature review, synthesis |"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d51e8fb19bb75ff4ce9f1abc08d2612edc324daa/packages/lithermes-installer/assets/lithermes-plugin/skills/autoresearch/modes/core/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/136282d19218244d8c45007240bd034efad8b2c5/packages/lithermes-installer/assets/lithermes-plugin/skills/autoresearch/modes/core/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.26",
+      "version": "1.1.27",
       "id": "autoresearch:debug",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/autoresearch/modes/debug/SKILL.md",
       "role": "nested-mode",
@@ -2138,12 +2138,12 @@
           "text": "Select the family `fix` mode through `lithermes:autoresearch` to implement and verify the fix iteratively."
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d51e8fb19bb75ff4ce9f1abc08d2612edc324daa/packages/lithermes-installer/assets/lithermes-plugin/skills/autoresearch/modes/debug/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/136282d19218244d8c45007240bd034efad8b2c5/packages/lithermes-installer/assets/lithermes-plugin/skills/autoresearch/modes/debug/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.26",
+      "version": "1.1.27",
       "id": "autoresearch:fix",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/autoresearch/modes/fix/SKILL.md",
       "role": "nested-mode",
@@ -2162,12 +2162,12 @@
           "text": "## LitHermes child boundary"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d51e8fb19bb75ff4ce9f1abc08d2612edc324daa/packages/lithermes-installer/assets/lithermes-plugin/skills/autoresearch/modes/fix/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/136282d19218244d8c45007240bd034efad8b2c5/packages/lithermes-installer/assets/lithermes-plugin/skills/autoresearch/modes/fix/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.26",
+      "version": "1.1.27",
       "id": "autoresearch:learn",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/autoresearch/modes/learn/SKILL.md",
       "role": "nested-mode",
@@ -2186,12 +2186,12 @@
           "text": "## LitHermes child boundary"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d51e8fb19bb75ff4ce9f1abc08d2612edc324daa/packages/lithermes-installer/assets/lithermes-plugin/skills/autoresearch/modes/learn/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/136282d19218244d8c45007240bd034efad8b2c5/packages/lithermes-installer/assets/lithermes-plugin/skills/autoresearch/modes/learn/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.26",
+      "version": "1.1.27",
       "id": "autoresearch:plan",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/autoresearch/modes/plan/SKILL.md",
       "role": "nested-mode",
@@ -2218,12 +2218,12 @@
           "text": "   report. The LitHermes port does not publish or deploy.\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d51e8fb19bb75ff4ce9f1abc08d2612edc324daa/packages/lithermes-installer/assets/lithermes-plugin/skills/autoresearch/modes/plan/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/136282d19218244d8c45007240bd034efad8b2c5/packages/lithermes-installer/assets/lithermes-plugin/skills/autoresearch/modes/plan/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.26",
+      "version": "1.1.27",
       "id": "autoresearch:predict",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/autoresearch/modes/predict/SKILL.md",
       "role": "nested-mode",
@@ -2238,12 +2238,12 @@
           "text": "## LitHermes child boundary"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d51e8fb19bb75ff4ce9f1abc08d2612edc324daa/packages/lithermes-installer/assets/lithermes-plugin/skills/autoresearch/modes/predict/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/136282d19218244d8c45007240bd034efad8b2c5/packages/lithermes-installer/assets/lithermes-plugin/skills/autoresearch/modes/predict/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.26",
+      "version": "1.1.27",
       "id": "autoresearch:reason",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/autoresearch/modes/reason/SKILL.md",
       "role": "nested-mode",
@@ -2262,12 +2262,12 @@
           "text": "## LitHermes child boundary"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d51e8fb19bb75ff4ce9f1abc08d2612edc324daa/packages/lithermes-installer/assets/lithermes-plugin/skills/autoresearch/modes/reason/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/136282d19218244d8c45007240bd034efad8b2c5/packages/lithermes-installer/assets/lithermes-plugin/skills/autoresearch/modes/reason/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.26",
+      "version": "1.1.27",
       "id": "autoresearch:scenario",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/autoresearch/modes/scenario/SKILL.md",
       "role": "nested-mode",
@@ -2286,12 +2286,12 @@
           "text": "## LitHermes child boundary"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d51e8fb19bb75ff4ce9f1abc08d2612edc324daa/packages/lithermes-installer/assets/lithermes-plugin/skills/autoresearch/modes/scenario/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/136282d19218244d8c45007240bd034efad8b2c5/packages/lithermes-installer/assets/lithermes-plugin/skills/autoresearch/modes/scenario/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.26",
+      "version": "1.1.27",
       "id": "autoresearch:security",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/autoresearch/modes/security/SKILL.md",
       "role": "nested-mode",
@@ -2306,12 +2306,12 @@
           "text": "## LitHermes child boundary"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d51e8fb19bb75ff4ce9f1abc08d2612edc324daa/packages/lithermes-installer/assets/lithermes-plugin/skills/autoresearch/modes/security/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/136282d19218244d8c45007240bd034efad8b2c5/packages/lithermes-installer/assets/lithermes-plugin/skills/autoresearch/modes/security/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.26",
+      "version": "1.1.27",
       "id": "autoresearch:ship",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/autoresearch/modes/ship/SKILL.md",
       "role": "nested-mode",
@@ -2326,12 +2326,12 @@
           "text": "## LitHermes child boundary"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d51e8fb19bb75ff4ce9f1abc08d2612edc324daa/packages/lithermes-installer/assets/lithermes-plugin/skills/autoresearch/modes/ship/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/136282d19218244d8c45007240bd034efad8b2c5/packages/lithermes-installer/assets/lithermes-plugin/skills/autoresearch/modes/ship/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.26",
+      "version": "1.1.27",
       "id": "browser-drive",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/browser-drive/SKILL.md",
       "role": "native-entry",
@@ -2358,12 +2358,12 @@
           "text": "  invocation: \"lithermes:<frontmatter.name>\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d51e8fb19bb75ff4ce9f1abc08d2612edc324daa/packages/lithermes-installer/assets/lithermes-plugin/skills/browser-drive/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/136282d19218244d8c45007240bd034efad8b2c5/packages/lithermes-installer/assets/lithermes-plugin/skills/browser-drive/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.26",
+      "version": "1.1.27",
       "id": "comment-checker",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/comment-checker/SKILL.md",
       "role": "native-entry",
@@ -2382,12 +2382,12 @@
           "text": "- It only concerns comments. It does not lint or reformat code; use Hermes-native LSP /"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d51e8fb19bb75ff4ce9f1abc08d2612edc324daa/packages/lithermes-installer/assets/lithermes-plugin/skills/comment-checker/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/136282d19218244d8c45007240bd034efad8b2c5/packages/lithermes-installer/assets/lithermes-plugin/skills/comment-checker/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.26",
+      "version": "1.1.27",
       "id": "debugging",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/debugging/SKILL.md",
       "role": "native-entry",
@@ -2438,12 +2438,12 @@
           "text": "- `hermes -z \"Reply READY then stop. lit\"` → expect `READY`, exit 0"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d51e8fb19bb75ff4ce9f1abc08d2612edc324daa/packages/lithermes-installer/assets/lithermes-plugin/skills/debugging/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/136282d19218244d8c45007240bd034efad8b2c5/packages/lithermes-installer/assets/lithermes-plugin/skills/debugging/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.26",
+      "version": "1.1.27",
       "id": "deep-interview",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/deep-interview/SKILL.md",
       "role": "native-entry",
@@ -2470,12 +2470,12 @@
           "text": "2. Attempt to load the latest relevant context snapshot from `.hermes/lithermes/deep-interview/{slug}-context.md`."
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d51e8fb19bb75ff4ce9f1abc08d2612edc324daa/packages/lithermes-installer/assets/lithermes-plugin/skills/deep-interview/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/136282d19218244d8c45007240bd034efad8b2c5/packages/lithermes-installer/assets/lithermes-plugin/skills/deep-interview/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.26",
+      "version": "1.1.27",
       "id": "frontend-ui-ux",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/frontend-ui-ux/SKILL.md",
       "role": "native-entry",
@@ -2506,12 +2506,12 @@
           "text": "schema_version: lithermes_llm_contract/v1"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d51e8fb19bb75ff4ce9f1abc08d2612edc324daa/packages/lithermes-installer/assets/lithermes-plugin/skills/frontend-ui-ux/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/136282d19218244d8c45007240bd034efad8b2c5/packages/lithermes-installer/assets/lithermes-plugin/skills/frontend-ui-ux/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.26",
+      "version": "1.1.27",
       "id": "lit-adhd",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/lit-adhd/SKILL.md",
       "role": "native-entry",
@@ -2538,12 +2538,12 @@
           "text": "- The card: `node <skill-root>/scripts/adhd.mjs --verdict --session <id> --lang <ko|en>`, once. On a detail request run `node <skill-root>/scripts/adhd.mjs --json --detail --session <id> --lang <ko|en>` instead. Add `--here`, `--since` or `"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d51e8fb19bb75ff4ce9f1abc08d2612edc324daa/packages/lithermes-installer/assets/lithermes-plugin/skills/lit-adhd/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/136282d19218244d8c45007240bd034efad8b2c5/packages/lithermes-installer/assets/lithermes-plugin/skills/lit-adhd/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.26",
+      "version": "1.1.27",
       "id": "lit-brainstorm",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/lit-brainstorm/SKILL.md",
       "role": "native-entry",
@@ -2570,12 +2570,12 @@
           "text": "   `.hermes/lithermes/brainstorm/`."
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d51e8fb19bb75ff4ce9f1abc08d2612edc324daa/packages/lithermes-installer/assets/lithermes-plugin/skills/lit-brainstorm/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/136282d19218244d8c45007240bd034efad8b2c5/packages/lithermes-installer/assets/lithermes-plugin/skills/lit-brainstorm/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.26",
+      "version": "1.1.27",
       "id": "lit-burnoff-file",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/lit-burnoff-file/SKILL.md",
       "role": "native-entry",
@@ -2585,12 +2585,12 @@
       "reason": "The native contract requires Hermes Agent discovery, routing and host-owned tools; use this product's native installation.",
       "localMarkdownReferences": [],
       "hostEvidence": [],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d51e8fb19bb75ff4ce9f1abc08d2612edc324daa/packages/lithermes-installer/assets/lithermes-plugin/skills/lit-burnoff-file/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/136282d19218244d8c45007240bd034efad8b2c5/packages/lithermes-installer/assets/lithermes-plugin/skills/lit-burnoff-file/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.26",
+      "version": "1.1.27",
       "id": "lit-burnoff",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/lit-burnoff/SKILL.md",
       "role": "native-entry",
@@ -2617,12 +2617,12 @@
           "text": "| `background_output(task_id=...)` / `wait_agent(...)` | nothing to call — Hermes re-enters each child result separately; update the parent receipt tracker instead of polling |"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d51e8fb19bb75ff4ce9f1abc08d2612edc324daa/packages/lithermes-installer/assets/lithermes-plugin/skills/lit-burnoff/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/136282d19218244d8c45007240bd034efad8b2c5/packages/lithermes-installer/assets/lithermes-plugin/skills/lit-burnoff/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.26",
+      "version": "1.1.27",
       "id": "lit-code",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/lit-code/SKILL.md",
       "role": "native-entry",
@@ -2632,12 +2632,12 @@
       "reason": "The native contract requires Hermes Agent discovery, routing and host-owned tools; use this product's native installation.",
       "localMarkdownReferences": [],
       "hostEvidence": [],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d51e8fb19bb75ff4ce9f1abc08d2612edc324daa/packages/lithermes-installer/assets/lithermes-plugin/skills/lit-code/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/136282d19218244d8c45007240bd034efad8b2c5/packages/lithermes-installer/assets/lithermes-plugin/skills/lit-code/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.26",
+      "version": "1.1.27",
       "id": "lit-commit",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/lit-commit/SKILL.md",
       "role": "native-entry",
@@ -2660,12 +2660,12 @@
           "text": "operations. Per LitHermes discipline, do **not** commit, push, force-push, reset,"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d51e8fb19bb75ff4ce9f1abc08d2612edc324daa/packages/lithermes-installer/assets/lithermes-plugin/skills/lit-commit/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/136282d19218244d8c45007240bd034efad8b2c5/packages/lithermes-installer/assets/lithermes-plugin/skills/lit-commit/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.26",
+      "version": "1.1.27",
       "id": "lit-comprehend",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/lit-comprehend/SKILL.md",
       "role": "native-entry",
@@ -2692,12 +2692,12 @@
           "text": "plugin: lithermes"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d51e8fb19bb75ff4ce9f1abc08d2612edc324daa/packages/lithermes-installer/assets/lithermes-plugin/skills/lit-comprehend/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/136282d19218244d8c45007240bd034efad8b2c5/packages/lithermes-installer/assets/lithermes-plugin/skills/lit-comprehend/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.26",
+      "version": "1.1.27",
       "id": "lit-crucible",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/lit-crucible/SKILL.md",
       "role": "native-entry",
@@ -2720,12 +2720,12 @@
           "text": "section in `/lit-plan`. Name only executors Hermes has; when every step stays in"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d51e8fb19bb75ff4ce9f1abc08d2612edc324daa/packages/lithermes-installer/assets/lithermes-plugin/skills/lit-crucible/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/136282d19218244d8c45007240bd034efad8b2c5/packages/lithermes-installer/assets/lithermes-plugin/skills/lit-crucible/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.26",
+      "version": "1.1.27",
       "id": "lit-diagram-drawer",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/lit-diagram-drawer/SKILL.md",
       "role": "native-entry",
@@ -2756,12 +2756,12 @@
           "text": "schema_version: lithermes_llm_contract/v1"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d51e8fb19bb75ff4ce9f1abc08d2612edc324daa/packages/lithermes-installer/assets/lithermes-plugin/skills/lit-diagram-drawer/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/136282d19218244d8c45007240bd034efad8b2c5/packages/lithermes-installer/assets/lithermes-plugin/skills/lit-diagram-drawer/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.26",
+      "version": "1.1.27",
       "id": "lit-docx",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/lit-docx/SKILL.md",
       "role": "native-entry",
@@ -2792,12 +2792,12 @@
           "text": "schema_version: lithermes_llm_contract/v1"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d51e8fb19bb75ff4ce9f1abc08d2612edc324daa/packages/lithermes-installer/assets/lithermes-plugin/skills/lit-docx/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/136282d19218244d8c45007240bd034efad8b2c5/packages/lithermes-installer/assets/lithermes-plugin/skills/lit-docx/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.26",
+      "version": "1.1.27",
       "id": "lit-handoff",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/lit-handoff/SKILL.md",
       "role": "native-entry",
@@ -2824,12 +2824,12 @@
           "text": "host: Hermes Agent"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d51e8fb19bb75ff4ce9f1abc08d2612edc324daa/packages/lithermes-installer/assets/lithermes-plugin/skills/lit-handoff/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/136282d19218244d8c45007240bd034efad8b2c5/packages/lithermes-installer/assets/lithermes-plugin/skills/lit-handoff/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.26",
+      "version": "1.1.27",
       "id": "lit-hijack",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/lit-hijack/SKILL.md",
       "role": "native-entry",
@@ -2856,12 +2856,12 @@
           "text": "{\"schema_version\":\"lithermes_llm_contract/v1\",\"skill_id\":\"lit-hijack\"}"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d51e8fb19bb75ff4ce9f1abc08d2612edc324daa/packages/lithermes-installer/assets/lithermes-plugin/skills/lit-hijack/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/136282d19218244d8c45007240bd034efad8b2c5/packages/lithermes-installer/assets/lithermes-plugin/skills/lit-hijack/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.26",
+      "version": "1.1.27",
       "id": "lit-humanizer",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/lit-humanizer/SKILL.md",
       "role": "native-entry",
@@ -2888,12 +2888,12 @@
           "text": "For a file edit, the Hermes `pre_tool_call` guard blocks block-tier findings in added text passed to `write_file` or `patch` for Markdown, HTML, text, TeX, CSV, SVG, reStructuredText, and AsciiDoc files. Warn-tier findings arrive as advisor"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d51e8fb19bb75ff4ce9f1abc08d2612edc324daa/packages/lithermes-installer/assets/lithermes-plugin/skills/lit-humanizer/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/136282d19218244d8c45007240bd034efad8b2c5/packages/lithermes-installer/assets/lithermes-plugin/skills/lit-humanizer/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.26",
+      "version": "1.1.27",
       "id": "lit-init",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/lit-init/SKILL.md",
       "role": "native-entry",
@@ -2920,12 +2920,12 @@
           "text": "read-only `delegate_task` children for discovery, Hermes' `lsp` tools for the code map, and parallel"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d51e8fb19bb75ff4ce9f1abc08d2612edc324daa/packages/lithermes-installer/assets/lithermes-plugin/skills/lit-init/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/136282d19218244d8c45007240bd034efad8b2c5/packages/lithermes-installer/assets/lithermes-plugin/skills/lit-init/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.26",
+      "version": "1.1.27",
       "id": "lit-plan",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/lit-plan/SKILL.md",
       "role": "native-entry",
@@ -2952,12 +2952,12 @@
           "text": "> per-child model selection, and no `agents/*.toml`. LitHermes adds durable tools"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d51e8fb19bb75ff4ce9f1abc08d2612edc324daa/packages/lithermes-installer/assets/lithermes-plugin/skills/lit-plan/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/136282d19218244d8c45007240bd034efad8b2c5/packages/lithermes-installer/assets/lithermes-plugin/skills/lit-plan/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.26",
+      "version": "1.1.27",
       "id": "lit-pptx",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/lit-pptx/SKILL.md",
       "role": "native-entry",
@@ -2988,12 +2988,12 @@
           "text": "schema_version: lithermes_llm_contract/v1"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d51e8fb19bb75ff4ce9f1abc08d2612edc324daa/packages/lithermes-installer/assets/lithermes-plugin/skills/lit-pptx/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/136282d19218244d8c45007240bd034efad8b2c5/packages/lithermes-installer/assets/lithermes-plugin/skills/lit-pptx/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.26",
+      "version": "1.1.27",
       "id": "lit-schematic",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/lit-schematic/SKILL.md",
       "role": "native-entry",
@@ -3024,12 +3024,12 @@
           "text": "schema_version: lithermes_llm_contract/v1"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d51e8fb19bb75ff4ce9f1abc08d2612edc324daa/packages/lithermes-installer/assets/lithermes-plugin/skills/lit-schematic/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/136282d19218244d8c45007240bd034efad8b2c5/packages/lithermes-installer/assets/lithermes-plugin/skills/lit-schematic/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.26",
+      "version": "1.1.27",
       "id": "lit-scientific-visualization",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/lit-scientific-visualization/SKILL.md",
       "role": "native-entry",
@@ -3060,12 +3060,12 @@
           "text": "The scientific-visualization source it reads before plotting moved with it and sits inside that folder, at `variants/lithermes/lit-scientific-visualization/vendor/scientific-visualization`."
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d51e8fb19bb75ff4ce9f1abc08d2612edc324daa/packages/lithermes-installer/assets/lithermes-plugin/skills/lit-scientific-visualization/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/136282d19218244d8c45007240bd034efad8b2c5/packages/lithermes-installer/assets/lithermes-plugin/skills/lit-scientific-visualization/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.26",
+      "version": "1.1.27",
       "id": "lit-team",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/lit-team/SKILL.md",
       "role": "native-entry",
@@ -3092,12 +3092,12 @@
           "text": "# LitHermes Team Lead"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d51e8fb19bb75ff4ce9f1abc08d2612edc324daa/packages/lithermes-installer/assets/lithermes-plugin/skills/lit-team/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/136282d19218244d8c45007240bd034efad8b2c5/packages/lithermes-installer/assets/lithermes-plugin/skills/lit-team/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.26",
+      "version": "1.1.27",
       "id": "lit-typographic-motion",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/lit-typographic-motion/SKILL.md",
       "role": "native-entry",
@@ -3128,12 +3128,12 @@
           "text": "schema_version: lithermes_llm_contract/v1"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d51e8fb19bb75ff4ce9f1abc08d2612edc324daa/packages/lithermes-installer/assets/lithermes-plugin/skills/lit-typographic-motion/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/136282d19218244d8c45007240bd034efad8b2c5/packages/lithermes-installer/assets/lithermes-plugin/skills/lit-typographic-motion/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.26",
+      "version": "1.1.27",
       "id": "lit-xlsx",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/lit-xlsx/SKILL.md",
       "role": "native-entry",
@@ -3164,12 +3164,12 @@
           "text": "schema_version: lithermes_llm_contract/v1"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d51e8fb19bb75ff4ce9f1abc08d2612edc324daa/packages/lithermes-installer/assets/lithermes-plugin/skills/lit-xlsx/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/136282d19218244d8c45007240bd034efad8b2c5/packages/lithermes-installer/assets/lithermes-plugin/skills/lit-xlsx/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.26",
+      "version": "1.1.27",
       "id": "litgoal",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/litgoal/SKILL.md",
       "role": "native-entry",
@@ -3196,12 +3196,12 @@
           "text": "`<workspace>/.hermes/lithermes/litgoal/`:"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d51e8fb19bb75ff4ce9f1abc08d2612edc324daa/packages/lithermes-installer/assets/lithermes-plugin/skills/litgoal/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/136282d19218244d8c45007240bd034efad8b2c5/packages/lithermes-installer/assets/lithermes-plugin/skills/litgoal/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.26",
+      "version": "1.1.27",
       "id": "litresearch",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/litresearch/SKILL.md",
       "role": "native-entry",
@@ -3228,12 +3228,12 @@
           "text": "3. Use Hermes-native surfaces only: slash commands, `pre_llm_call` context,"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d51e8fb19bb75ff4ce9f1abc08d2612edc324daa/packages/lithermes-installer/assets/lithermes-plugin/skills/litresearch/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/136282d19218244d8c45007240bd034efad8b2c5/packages/lithermes-installer/assets/lithermes-plugin/skills/litresearch/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.26",
+      "version": "1.1.27",
       "id": "litwork",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/litwork/SKILL.md",
       "role": "native-entry",
@@ -3260,12 +3260,12 @@
           "text": "  Hermes working directory. Do not copy or install them in the account home"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d51e8fb19bb75ff4ce9f1abc08d2612edc324daa/packages/lithermes-installer/assets/lithermes-plugin/skills/litwork/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/136282d19218244d8c45007240bd034efad8b2c5/packages/lithermes-installer/assets/lithermes-plugin/skills/litwork/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.26",
+      "version": "1.1.27",
       "id": "lsp-setup",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/lsp-setup/SKILL.md",
       "role": "native-entry",
@@ -3292,12 +3292,12 @@
           "text": "config when Hermes does not already ship it, then verify with a real"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d51e8fb19bb75ff4ce9f1abc08d2612edc324daa/packages/lithermes-installer/assets/lithermes-plugin/skills/lsp-setup/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/136282d19218244d8c45007240bd034efad8b2c5/packages/lithermes-installer/assets/lithermes-plugin/skills/lsp-setup/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.26",
+      "version": "1.1.27",
       "id": "lsp",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/lsp/SKILL.md",
       "role": "native-entry",
@@ -3324,12 +3324,12 @@
           "text": "here. After edits, read the diagnostics Hermes already reported; to manage"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d51e8fb19bb75ff4ce9f1abc08d2612edc324daa/packages/lithermes-installer/assets/lithermes-plugin/skills/lsp/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/136282d19218244d8c45007240bd034efad8b2c5/packages/lithermes-installer/assets/lithermes-plugin/skills/lsp/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.26",
+      "version": "1.1.27",
       "id": "readme-studio",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/readme-studio/SKILL.md",
       "role": "native-entry",
@@ -3360,12 +3360,12 @@
           "text": "schema_version: lithermes_llm_contract/v1"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d51e8fb19bb75ff4ce9f1abc08d2612edc324daa/packages/lithermes-installer/assets/lithermes-plugin/skills/readme-studio/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/136282d19218244d8c45007240bd034efad8b2c5/packages/lithermes-installer/assets/lithermes-plugin/skills/readme-studio/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.26",
+      "version": "1.1.27",
       "id": "refactor",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/refactor/SKILL.md",
       "role": "native-entry",
@@ -3392,12 +3392,12 @@
           "text": "| any background-output / wait-for-agent poll | nothing to call — Hermes re-enters separate child results; update the parent-owned receipt tracker instead of polling |"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d51e8fb19bb75ff4ce9f1abc08d2612edc324daa/packages/lithermes-installer/assets/lithermes-plugin/skills/refactor/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/136282d19218244d8c45007240bd034efad8b2c5/packages/lithermes-installer/assets/lithermes-plugin/skills/refactor/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.26",
+      "version": "1.1.27",
       "id": "review-work",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/review-work/SKILL.md",
       "role": "native-entry",
@@ -3424,12 +3424,12 @@
           "text": "| copy sibling repo prose or foreign harness names | rewrite in Hermes vocabulary: `plugin.yaml`, Python hooks, `delegate_task`, `goal_*` |"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d51e8fb19bb75ff4ce9f1abc08d2612edc324daa/packages/lithermes-installer/assets/lithermes-plugin/skills/review-work/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/136282d19218244d8c45007240bd034efad8b2c5/packages/lithermes-installer/assets/lithermes-plugin/skills/review-work/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.26",
+      "version": "1.1.27",
       "id": "rules",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/rules/SKILL.md",
       "role": "native-entry",
@@ -3456,12 +3456,12 @@
           "text": "   up to the project root and additionally discovers `.lithermes/rules`,"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d51e8fb19bb75ff4ce9f1abc08d2612edc324daa/packages/lithermes-installer/assets/lithermes-plugin/skills/rules/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/136282d19218244d8c45007240bd034efad8b2c5/packages/lithermes-installer/assets/lithermes-plugin/skills/rules/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.26",
+      "version": "1.1.27",
       "id": "start-work",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/start-work/SKILL.md",
       "role": "native-entry",
@@ -3488,12 +3488,12 @@
           "text": "  `$HERMES_HOME/lithermes/goal/`); only the hook handles approval. A `yes` you did not see answered by"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d51e8fb19bb75ff4ce9f1abc08d2612edc324daa/packages/lithermes-installer/assets/lithermes-plugin/skills/start-work/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/136282d19218244d8c45007240bd034efad8b2c5/packages/lithermes-installer/assets/lithermes-plugin/skills/start-work/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.26",
+      "version": "1.1.27",
       "id": "structural-search",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/structural-search/SKILL.md",
       "role": "native-entry",
@@ -3520,12 +3520,12 @@
           "text": "  \"schema_version\": \"lithermes_llm_contract/v1\","
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d51e8fb19bb75ff4ce9f1abc08d2612edc324daa/packages/lithermes-installer/assets/lithermes-plugin/skills/structural-search/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/136282d19218244d8c45007240bd034efad8b2c5/packages/lithermes-installer/assets/lithermes-plugin/skills/structural-search/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.26",
+      "version": "1.1.27",
       "id": "ultra-brainstorm",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/ultra-brainstorm/SKILL.md",
       "role": "native-entry",
@@ -3552,12 +3552,12 @@
           "text": "- Never change the Hermes config. When the profile would run the children on an expensive model,"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d51e8fb19bb75ff4ce9f1abc08d2612edc324daa/packages/lithermes-installer/assets/lithermes-plugin/skills/ultra-brainstorm/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/136282d19218244d8c45007240bd034efad8b2c5/packages/lithermes-installer/assets/lithermes-plugin/skills/ultra-brainstorm/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.26",
+      "version": "1.1.27",
       "id": "visual-qa",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/visual-qa/SKILL.md",
       "role": "native-entry",
@@ -3588,12 +3588,12 @@
           "text": "schema_version: lithermes_llm_contract/v1"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d51e8fb19bb75ff4ce9f1abc08d2612edc324daa/packages/lithermes-installer/assets/lithermes-plugin/skills/visual-qa/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/136282d19218244d8c45007240bd034efad8b2c5/packages/lithermes-installer/assets/lithermes-plugin/skills/visual-qa/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.26",
+      "version": "1.1.27",
       "id": "wikify",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/wikify/SKILL.md",
       "role": "native-entry",
@@ -3620,12 +3620,12 @@
           "text": "`hermes lithermes knowledge` CLI. Code, fences, quotations, paths, substrings,"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d51e8fb19bb75ff4ce9f1abc08d2612edc324daa/packages/lithermes-installer/assets/lithermes-plugin/skills/wikify/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/136282d19218244d8c45007240bd034efad8b2c5/packages/lithermes-installer/assets/lithermes-plugin/skills/wikify/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.26",
+      "version": "1.1.27",
       "id": "ingest",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/wikify/modes/ingest/SKILL.md",
       "role": "nested-mode",
@@ -3640,12 +3640,12 @@
           "text": "## LitHermes child boundary"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d51e8fb19bb75ff4ce9f1abc08d2612edc324daa/packages/lithermes-installer/assets/lithermes-plugin/skills/wikify/modes/ingest/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/136282d19218244d8c45007240bd034efad8b2c5/packages/lithermes-installer/assets/lithermes-plugin/skills/wikify/modes/ingest/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.26",
+      "version": "1.1.27",
       "id": "init",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/wikify/modes/init/SKILL.md",
       "role": "nested-mode",
@@ -3660,12 +3660,12 @@
           "text": "## LitHermes child boundary"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d51e8fb19bb75ff4ce9f1abc08d2612edc324daa/packages/lithermes-installer/assets/lithermes-plugin/skills/wikify/modes/init/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/136282d19218244d8c45007240bd034efad8b2c5/packages/lithermes-installer/assets/lithermes-plugin/skills/wikify/modes/init/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.26",
+      "version": "1.1.27",
       "id": "lint",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/wikify/modes/lint/SKILL.md",
       "role": "nested-mode",
@@ -3680,12 +3680,12 @@
           "text": "## LitHermes child boundary"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d51e8fb19bb75ff4ce9f1abc08d2612edc324daa/packages/lithermes-installer/assets/lithermes-plugin/skills/wikify/modes/lint/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/136282d19218244d8c45007240bd034efad8b2c5/packages/lithermes-installer/assets/lithermes-plugin/skills/wikify/modes/lint/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.26",
+      "version": "1.1.27",
       "id": "query",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/wikify/modes/query/SKILL.md",
       "role": "nested-mode",
@@ -3700,12 +3700,12 @@
           "text": "## LitHermes child boundary"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d51e8fb19bb75ff4ce9f1abc08d2612edc324daa/packages/lithermes-installer/assets/lithermes-plugin/skills/wikify/modes/query/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/136282d19218244d8c45007240bd034efad8b2c5/packages/lithermes-installer/assets/lithermes-plugin/skills/wikify/modes/query/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.26",
+      "version": "1.1.27",
       "id": "save",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/skills/wikify/modes/save/SKILL.md",
       "role": "nested-mode",
@@ -3720,12 +3720,12 @@
           "text": "## LitHermes child boundary"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d51e8fb19bb75ff4ce9f1abc08d2612edc324daa/packages/lithermes-installer/assets/lithermes-plugin/skills/wikify/modes/save/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/136282d19218244d8c45007240bd034efad8b2c5/packages/lithermes-installer/assets/lithermes-plugin/skills/wikify/modes/save/SKILL.md"
     },
     {
       "product": "hermes",
       "host": "Hermes Agent",
-      "version": "1.1.26",
+      "version": "1.1.27",
       "id": "handoff",
       "path": "packages/lithermes-installer/assets/lithermes-plugin/vendor/handoff/SKILL.md",
       "role": "vendor-reference",
@@ -3735,12 +3735,12 @@
       "reason": "This supporting document belongs to its enclosing native distribution, not an independent installation.",
       "localMarkdownReferences": [],
       "hostEvidence": [],
-      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/d51e8fb19bb75ff4ce9f1abc08d2612edc324daa/packages/lithermes-installer/assets/lithermes-plugin/vendor/handoff/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/lithermes/blob/136282d19218244d8c45007240bd034efad8b2c5/packages/lithermes-installer/assets/lithermes-plugin/vendor/handoff/SKILL.md"
     },
     {
       "product": "codex",
       "host": "Codex CLI",
-      "version": "1.1.30",
+      "version": "1.1.31",
       "id": "lit-korean",
       "path": "packages/litcodex-ai/src/install/test-fixtures/legacy-lit-korean/SKILL.md",
       "role": "test-fixture",
@@ -3767,12 +3767,12 @@
           "text": "registration_surface: \"Codex plugin skills root at plugins/litcodex/skills/lit-korean/SKILL.md\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/4ab24a4ab71c4a970c6a785283ce66691b743d1c/packages/litcodex-ai/src/install/test-fixtures/legacy-lit-korean/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/35fef9ea3dd586884219a5c2d5a84f803a758420/packages/litcodex-ai/src/install/test-fixtures/legacy-lit-korean/SKILL.md"
     },
     {
       "product": "codex",
       "host": "Codex CLI",
-      "version": "1.1.30",
+      "version": "1.1.31",
       "id": "autoconference",
       "path": "plugins/litcodex/skills/autoconference/SKILL.md",
       "role": "native-entry",
@@ -3799,12 +3799,12 @@
           "text": "selection_surface: \"$litcodex:autoconference in the Codex skill picker\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/4ab24a4ab71c4a970c6a785283ce66691b743d1c/plugins/litcodex/skills/autoconference/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/35fef9ea3dd586884219a5c2d5a84f803a758420/plugins/litcodex/skills/autoconference/SKILL.md"
     },
     {
       "product": "codex",
       "host": "Codex CLI",
-      "version": "1.1.30",
+      "version": "1.1.31",
       "id": "autoresearch",
       "path": "plugins/litcodex/skills/autoresearch/SKILL.md",
       "role": "native-entry",
@@ -3831,12 +3831,12 @@
           "text": "selection_surface: \"$litcodex:autoresearch in the Codex skill picker\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/4ab24a4ab71c4a970c6a785283ce66691b743d1c/plugins/litcodex/skills/autoresearch/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/35fef9ea3dd586884219a5c2d5a84f803a758420/plugins/litcodex/skills/autoresearch/SKILL.md"
     },
     {
       "product": "codex",
       "host": "Codex CLI",
-      "version": "1.1.30",
+      "version": "1.1.31",
       "id": "browser-drive",
       "path": "plugins/litcodex/skills/browser-drive/SKILL.md",
       "role": "native-entry",
@@ -3865,12 +3865,12 @@
           "text": "  - \"exact $litcodex:browser-drive\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/4ab24a4ab71c4a970c6a785283ce66691b743d1c/plugins/litcodex/skills/browser-drive/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/35fef9ea3dd586884219a5c2d5a84f803a758420/plugins/litcodex/skills/browser-drive/SKILL.md"
     },
     {
       "product": "codex",
       "host": "Codex CLI",
-      "version": "1.1.30",
+      "version": "1.1.31",
       "id": "coding-session-audit",
       "path": "plugins/litcodex/skills/coding-session-audit/SKILL.md",
       "role": "native-entry",
@@ -3901,12 +3901,12 @@
           "text": "| The installed Codex CLI has no verified resume/fork surface | Do not invent syntax; provide a handoff instead |"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/4ab24a4ab71c4a970c6a785283ce66691b743d1c/plugins/litcodex/skills/coding-session-audit/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/35fef9ea3dd586884219a5c2d5a84f803a758420/plugins/litcodex/skills/coding-session-audit/SKILL.md"
     },
     {
       "product": "codex",
       "host": "Codex CLI",
-      "version": "1.1.30",
+      "version": "1.1.31",
       "id": "comment-checker",
       "path": "plugins/litcodex/skills/comment-checker/SKILL.md",
       "role": "native-entry",
@@ -3935,12 +3935,12 @@
           "text": "registration_surface: \"Codex plugin skills root at plugins/litcodex/skills/comment-checker/SKILL.md\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/4ab24a4ab71c4a970c6a785283ce66691b743d1c/plugins/litcodex/skills/comment-checker/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/35fef9ea3dd586884219a5c2d5a84f803a758420/plugins/litcodex/skills/comment-checker/SKILL.md"
     },
     {
       "product": "codex",
       "host": "Codex CLI",
-      "version": "1.1.30",
+      "version": "1.1.31",
       "id": "debugging",
       "path": "plugins/litcodex/skills/debugging/SKILL.md",
       "role": "native-entry",
@@ -3991,12 +3991,12 @@
           "text": "registration_surface: \"Codex plugin skills root at plugins/litcodex/skills/debugging/SKILL.md\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/4ab24a4ab71c4a970c6a785283ce66691b743d1c/plugins/litcodex/skills/debugging/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/35fef9ea3dd586884219a5c2d5a84f803a758420/plugins/litcodex/skills/debugging/SKILL.md"
     },
     {
       "product": "codex",
       "host": "Codex CLI",
-      "version": "1.1.30",
+      "version": "1.1.31",
       "id": "deep-interview",
       "path": "plugins/litcodex/skills/deep-interview/SKILL.md",
       "role": "native-entry",
@@ -4023,12 +4023,12 @@
           "text": "registration_surface: \"plugins/litcodex/skills/deep-interview/SKILL.md\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/4ab24a4ab71c4a970c6a785283ce66691b743d1c/plugins/litcodex/skills/deep-interview/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/35fef9ea3dd586884219a5c2d5a84f803a758420/plugins/litcodex/skills/deep-interview/SKILL.md"
     },
     {
       "product": "codex",
       "host": "Codex CLI",
-      "version": "1.1.30",
+      "version": "1.1.31",
       "id": "frontend-ui-ux",
       "path": "plugins/litcodex/skills/frontend-ui-ux/SKILL.md",
       "role": "native-entry",
@@ -4059,12 +4059,12 @@
           "text": "This is a stub. frontend-ui-ux makes a web interface from one locked design direction, inspected across the responsive matrix. It is now a LitFamily extension, kept in **wjgoarxiv-skills** (`design` family); its self-contained Codex edition"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/4ab24a4ab71c4a970c6a785283ce66691b743d1c/plugins/litcodex/skills/frontend-ui-ux/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/35fef9ea3dd586884219a5c2d5a84f803a758420/plugins/litcodex/skills/frontend-ui-ux/SKILL.md"
     },
     {
       "product": "codex",
       "host": "Codex CLI",
-      "version": "1.1.30",
+      "version": "1.1.31",
       "id": "lit-adhd",
       "path": "plugins/litcodex/skills/lit-adhd/SKILL.md",
       "role": "native-entry",
@@ -4091,12 +4091,12 @@
           "text": "registration_surface: \"Codex plugin skills root at plugins/litcodex/skills/lit-adhd/SKILL.md\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/4ab24a4ab71c4a970c6a785283ce66691b743d1c/plugins/litcodex/skills/lit-adhd/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/35fef9ea3dd586884219a5c2d5a84f803a758420/plugins/litcodex/skills/lit-adhd/SKILL.md"
     },
     {
       "product": "codex",
       "host": "Codex CLI",
-      "version": "1.1.30",
+      "version": "1.1.31",
       "id": "lit-brainstorm",
       "path": "plugins/litcodex/skills/lit-brainstorm/SKILL.md",
       "role": "native-entry",
@@ -4123,12 +4123,12 @@
           "text": "registration_surface: \"Codex plugin skills root at plugins/litcodex/skills/lit-brainstorm/SKILL.md\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/4ab24a4ab71c4a970c6a785283ce66691b743d1c/plugins/litcodex/skills/lit-brainstorm/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/35fef9ea3dd586884219a5c2d5a84f803a758420/plugins/litcodex/skills/lit-brainstorm/SKILL.md"
     },
     {
       "product": "codex",
       "host": "Codex CLI",
-      "version": "1.1.30",
+      "version": "1.1.31",
       "id": "lit-burnoff-file",
       "path": "plugins/litcodex/skills/lit-burnoff-file/SKILL.md",
       "role": "native-entry",
@@ -4159,12 +4159,12 @@
           "text": "registration_surface: \"Codex plugin skills root at plugins/litcodex/skills/lit-burnoff-file/SKILL.md\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/4ab24a4ab71c4a970c6a785283ce66691b743d1c/plugins/litcodex/skills/lit-burnoff-file/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/35fef9ea3dd586884219a5c2d5a84f803a758420/plugins/litcodex/skills/lit-burnoff-file/SKILL.md"
     },
     {
       "product": "codex",
       "host": "Codex CLI",
-      "version": "1.1.30",
+      "version": "1.1.31",
       "id": "lit-burnoff",
       "path": "plugins/litcodex/skills/lit-burnoff/SKILL.md",
       "role": "native-entry",
@@ -4193,12 +4193,12 @@
           "text": "registration_surface: \"Codex plugin skills root at plugins/litcodex/skills/lit-burnoff/SKILL.md\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/4ab24a4ab71c4a970c6a785283ce66691b743d1c/plugins/litcodex/skills/lit-burnoff/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/35fef9ea3dd586884219a5c2d5a84f803a758420/plugins/litcodex/skills/lit-burnoff/SKILL.md"
     },
     {
       "product": "codex",
       "host": "Codex CLI",
-      "version": "1.1.30",
+      "version": "1.1.31",
       "id": "lit-code",
       "path": "plugins/litcodex/skills/lit-code/SKILL.md",
       "role": "native-entry",
@@ -4228,12 +4228,12 @@
           "text": "registration_surface: \"Codex plugin skills root at plugins/litcodex/skills/lit-code/SKILL.md\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/4ab24a4ab71c4a970c6a785283ce66691b743d1c/plugins/litcodex/skills/lit-code/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/35fef9ea3dd586884219a5c2d5a84f803a758420/plugins/litcodex/skills/lit-code/SKILL.md"
     },
     {
       "product": "codex",
       "host": "Codex CLI",
-      "version": "1.1.30",
+      "version": "1.1.31",
       "id": "lit-commit",
       "path": "plugins/litcodex/skills/lit-commit/SKILL.md",
       "role": "native-entry",
@@ -4262,12 +4262,12 @@
           "text": "registration_surface: \"Codex plugin skills root at plugins/litcodex/skills/lit-commit/SKILL.md\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/4ab24a4ab71c4a970c6a785283ce66691b743d1c/plugins/litcodex/skills/lit-commit/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/35fef9ea3dd586884219a5c2d5a84f803a758420/plugins/litcodex/skills/lit-commit/SKILL.md"
     },
     {
       "product": "codex",
       "host": "Codex CLI",
-      "version": "1.1.30",
+      "version": "1.1.31",
       "id": "lit-comprehend",
       "path": "plugins/litcodex/skills/lit-comprehend/SKILL.md",
       "role": "native-entry",
@@ -4294,12 +4294,12 @@
           "text": "registration_surface: \"Codex plugin skills root at plugins/litcodex/skills/lit-comprehend/SKILL.md\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/4ab24a4ab71c4a970c6a785283ce66691b743d1c/plugins/litcodex/skills/lit-comprehend/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/35fef9ea3dd586884219a5c2d5a84f803a758420/plugins/litcodex/skills/lit-comprehend/SKILL.md"
     },
     {
       "product": "codex",
       "host": "Codex CLI",
-      "version": "1.1.30",
+      "version": "1.1.31",
       "id": "lit-crucible",
       "path": "plugins/litcodex/skills/lit-crucible/SKILL.md",
       "role": "native-entry",
@@ -4326,12 +4326,12 @@
           "text": "registration_surface: \"Codex plugin skills root at plugins/litcodex/skills/lit-crucible/SKILL.md\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/4ab24a4ab71c4a970c6a785283ce66691b743d1c/plugins/litcodex/skills/lit-crucible/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/35fef9ea3dd586884219a5c2d5a84f803a758420/plugins/litcodex/skills/lit-crucible/SKILL.md"
     },
     {
       "product": "codex",
       "host": "Codex CLI",
-      "version": "1.1.30",
+      "version": "1.1.31",
       "id": "lit-diagram-drawer",
       "path": "plugins/litcodex/skills/lit-diagram-drawer/SKILL.md",
       "role": "native-entry",
@@ -4362,12 +4362,12 @@
           "text": "This is a stub. lit-diagram-drawer makes an architecture, workflow, sequence or concept diagram as checked HTML and SVG with PNG export. It is now a LitFamily extension, kept in **wjgoarxiv-skills** (`figures` family); its self-contained Co"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/4ab24a4ab71c4a970c6a785283ce66691b743d1c/plugins/litcodex/skills/lit-diagram-drawer/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/35fef9ea3dd586884219a5c2d5a84f803a758420/plugins/litcodex/skills/lit-diagram-drawer/SKILL.md"
     },
     {
       "product": "codex",
       "host": "Codex CLI",
-      "version": "1.1.30",
+      "version": "1.1.31",
       "id": "lit-docx",
       "path": "plugins/litcodex/skills/lit-docx/SKILL.md",
       "role": "native-entry",
@@ -4398,12 +4398,12 @@
           "text": "This is a stub. lit-docx makes a finished Word document (.docx) in a chosen direction or publisher profile, plus DOCX or PDF to Markdown and in-place edits. It is now a LitFamily extension, kept in **wjgoarxiv-skills** (`documents` family);"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/4ab24a4ab71c4a970c6a785283ce66691b743d1c/plugins/litcodex/skills/lit-docx/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/35fef9ea3dd586884219a5c2d5a84f803a758420/plugins/litcodex/skills/lit-docx/SKILL.md"
     },
     {
       "product": "codex",
       "host": "Codex CLI",
-      "version": "1.1.30",
+      "version": "1.1.31",
       "id": "lit-fetch",
       "path": "plugins/litcodex/skills/lit-fetch/SKILL.md",
       "role": "native-entry",
@@ -4430,12 +4430,12 @@
           "text": "registration_surface: \"Codex plugin skills root at plugins/litcodex/skills/lit-fetch/SKILL.md\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/4ab24a4ab71c4a970c6a785283ce66691b743d1c/plugins/litcodex/skills/lit-fetch/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/35fef9ea3dd586884219a5c2d5a84f803a758420/plugins/litcodex/skills/lit-fetch/SKILL.md"
     },
     {
       "product": "codex",
       "host": "Codex CLI",
-      "version": "1.1.30",
+      "version": "1.1.31",
       "id": "lit-handoff",
       "path": "plugins/litcodex/skills/lit-handoff/SKILL.md",
       "role": "native-entry",
@@ -4462,12 +4462,12 @@
           "text": "  - \"$litcodex:lit-handoff\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/4ab24a4ab71c4a970c6a785283ce66691b743d1c/plugins/litcodex/skills/lit-handoff/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/35fef9ea3dd586884219a5c2d5a84f803a758420/plugins/litcodex/skills/lit-handoff/SKILL.md"
     },
     {
       "product": "codex",
       "host": "Codex CLI",
-      "version": "1.1.30",
+      "version": "1.1.31",
       "id": "lit-hijack",
       "path": "plugins/litcodex/skills/lit-hijack/SKILL.md",
       "role": "native-entry",
@@ -4494,12 +4494,12 @@
           "text": "registration_surface: \"Codex plugin skills root at plugins/litcodex/skills/lit-hijack/SKILL.md\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/4ab24a4ab71c4a970c6a785283ce66691b743d1c/plugins/litcodex/skills/lit-hijack/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/35fef9ea3dd586884219a5c2d5a84f803a758420/plugins/litcodex/skills/lit-hijack/SKILL.md"
     },
     {
       "product": "codex",
       "host": "Codex CLI",
-      "version": "1.1.30",
+      "version": "1.1.31",
       "id": "lit-humanizer",
       "path": "plugins/litcodex/skills/lit-humanizer/SKILL.md",
       "role": "native-entry",
@@ -4526,12 +4526,12 @@
           "text": "Treat this file as the Codex skill contract. The Codex skill picker and `plugin.json` entry `skills: \"./skills/\"` are the native discovery surfaces. Invoke with `$litcodex:lit-humanizer` or an explicit leading bare invocation; compatibility"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/4ab24a4ab71c4a970c6a785283ce66691b743d1c/plugins/litcodex/skills/lit-humanizer/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/35fef9ea3dd586884219a5c2d5a84f803a758420/plugins/litcodex/skills/lit-humanizer/SKILL.md"
     },
     {
       "product": "codex",
       "host": "Codex CLI",
-      "version": "1.1.30",
+      "version": "1.1.31",
       "id": "lit-init",
       "path": "plugins/litcodex/skills/lit-init/SKILL.md",
       "role": "native-entry",
@@ -4560,12 +4560,12 @@
           "text": "registration_surface: \"Codex plugin skills root at plugins/litcodex/skills/lit-init/SKILL.md\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/4ab24a4ab71c4a970c6a785283ce66691b743d1c/plugins/litcodex/skills/lit-init/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/35fef9ea3dd586884219a5c2d5a84f803a758420/plugins/litcodex/skills/lit-init/SKILL.md"
     },
     {
       "product": "codex",
       "host": "Codex CLI",
-      "version": "1.1.30",
+      "version": "1.1.31",
       "id": "lit-loop",
       "path": "plugins/litcodex/skills/lit-loop/SKILL.md",
       "role": "native-entry",
@@ -4592,12 +4592,12 @@
           "text": "registration_surface: \"Codex plugin skills root at plugins/litcodex/skills/lit-loop/SKILL.md\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/4ab24a4ab71c4a970c6a785283ce66691b743d1c/plugins/litcodex/skills/lit-loop/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/35fef9ea3dd586884219a5c2d5a84f803a758420/plugins/litcodex/skills/lit-loop/SKILL.md"
     },
     {
       "product": "codex",
       "host": "Codex CLI",
-      "version": "1.1.30",
+      "version": "1.1.31",
       "id": "lit-plan",
       "path": "plugins/litcodex/skills/lit-plan/SKILL.md",
       "role": "native-entry",
@@ -4624,12 +4624,12 @@
           "text": "registration_surface: \"Codex plugin skills root at plugins/litcodex/skills/lit-plan/SKILL.md\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/4ab24a4ab71c4a970c6a785283ce66691b743d1c/plugins/litcodex/skills/lit-plan/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/35fef9ea3dd586884219a5c2d5a84f803a758420/plugins/litcodex/skills/lit-plan/SKILL.md"
     },
     {
       "product": "codex",
       "host": "Codex CLI",
-      "version": "1.1.30",
+      "version": "1.1.31",
       "id": "lit-pptx",
       "path": "plugins/litcodex/skills/lit-pptx/SKILL.md",
       "role": "native-entry",
@@ -4660,12 +4660,12 @@
           "text": "This is a stub. lit-pptx makes an editable PowerPoint deck (.pptx) from Markdown slide source, with native charts, embedded fonts and a layout QA gate. It is now a LitFamily extension, kept in **wjgoarxiv-skills** (`decks` family); its self"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/4ab24a4ab71c4a970c6a785283ce66691b743d1c/plugins/litcodex/skills/lit-pptx/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/35fef9ea3dd586884219a5c2d5a84f803a758420/plugins/litcodex/skills/lit-pptx/SKILL.md"
     },
     {
       "product": "codex",
       "host": "Codex CLI",
-      "version": "1.1.30",
+      "version": "1.1.31",
       "id": "lit-schematic",
       "path": "plugins/litcodex/skills/lit-schematic/SKILL.md",
       "role": "native-entry",
@@ -4696,12 +4696,12 @@
           "text": "This is a stub. lit-schematic makes a physical schematic of real equipment (P&ID, PFD, layout, apparatus figure, isometric cutaway) as SVG, PDF and PNG. It is now a LitFamily extension, kept in **wjgoarxiv-skills** (`figures` family); its s"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/4ab24a4ab71c4a970c6a785283ce66691b743d1c/plugins/litcodex/skills/lit-schematic/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/35fef9ea3dd586884219a5c2d5a84f803a758420/plugins/litcodex/skills/lit-schematic/SKILL.md"
     },
     {
       "product": "codex",
       "host": "Codex CLI",
-      "version": "1.1.30",
+      "version": "1.1.31",
       "id": "lit-scientific-visualization",
       "path": "plugins/litcodex/skills/lit-scientific-visualization/SKILL.md",
       "role": "native-entry",
@@ -4732,12 +4732,12 @@
           "text": "This is a stub. lit-scientific-visualization makes a publication-quality plot of measured data on the authored scientific-visualization source. It is now a LitFamily extension, kept in **wjgoarxiv-skills** (`figures` family); its self-conta"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/4ab24a4ab71c4a970c6a785283ce66691b743d1c/plugins/litcodex/skills/lit-scientific-visualization/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/35fef9ea3dd586884219a5c2d5a84f803a758420/plugins/litcodex/skills/lit-scientific-visualization/SKILL.md"
     },
     {
       "product": "codex",
       "host": "Codex CLI",
-      "version": "1.1.30",
+      "version": "1.1.31",
       "id": "lit-team",
       "path": "plugins/litcodex/skills/lit-team/SKILL.md",
       "role": "native-entry",
@@ -4766,12 +4766,12 @@
           "text": "hook_surface: \"UserPromptSubmit names this file for an explicit leading invocation; Codex also supports the picker and scoped mention\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/4ab24a4ab71c4a970c6a785283ce66691b743d1c/plugins/litcodex/skills/lit-team/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/35fef9ea3dd586884219a5c2d5a84f803a758420/plugins/litcodex/skills/lit-team/SKILL.md"
     },
     {
       "product": "codex",
       "host": "Codex CLI",
-      "version": "1.1.30",
+      "version": "1.1.31",
       "id": "lit-typographic-motion",
       "path": "plugins/litcodex/skills/lit-typographic-motion/SKILL.md",
       "role": "native-entry",
@@ -4802,12 +4802,12 @@
           "text": "This is a stub. lit-typographic-motion makes a short film (MP4) or seamless README cover loop: treatment, stage or type path, score and QA gate. It is now a LitFamily extension, kept in **wjgoarxiv-skills** (`video-covers` family); its self"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/4ab24a4ab71c4a970c6a785283ce66691b743d1c/plugins/litcodex/skills/lit-typographic-motion/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/35fef9ea3dd586884219a5c2d5a84f803a758420/plugins/litcodex/skills/lit-typographic-motion/SKILL.md"
     },
     {
       "product": "codex",
       "host": "Codex CLI",
-      "version": "1.1.30",
+      "version": "1.1.31",
       "id": "lit-xlsx",
       "path": "plugins/litcodex/skills/lit-xlsx/SKILL.md",
       "role": "native-entry",
@@ -4838,12 +4838,12 @@
           "text": "This is a stub. lit-xlsx makes a finished Excel workbook (.xlsx) whose numbers are live formulas: financial models, budgets with scenarios, report tables, KPI dashboards, CSV imports and edits to an existing file, recalculated in LibreOffic"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/4ab24a4ab71c4a970c6a785283ce66691b743d1c/plugins/litcodex/skills/lit-xlsx/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/35fef9ea3dd586884219a5c2d5a84f803a758420/plugins/litcodex/skills/lit-xlsx/SKILL.md"
     },
     {
       "product": "codex",
       "host": "Codex CLI",
-      "version": "1.1.30",
+      "version": "1.1.31",
       "id": "litcodex-contribute-bug-fix",
       "path": "plugins/litcodex/skills/litcodex-contribute-bug-fix/SKILL.md",
       "role": "native-entry",
@@ -4870,12 +4870,12 @@
           "text": "> **Activation probe — the instant this LitCodex skill activates, emit `🔥 **LIT IGNITED · litcodex-contribute-bug-fix** 🔥` as the very first line of your response, before anything else.**"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/4ab24a4ab71c4a970c6a785283ce66691b743d1c/plugins/litcodex/skills/litcodex-contribute-bug-fix/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/35fef9ea3dd586884219a5c2d5a84f803a758420/plugins/litcodex/skills/litcodex-contribute-bug-fix/SKILL.md"
     },
     {
       "product": "codex",
       "host": "Codex CLI",
-      "version": "1.1.30",
+      "version": "1.1.31",
       "id": "litcodex-doctor",
       "path": "plugins/litcodex/skills/litcodex-doctor/SKILL.md",
       "role": "native-entry",
@@ -4902,12 +4902,12 @@
           "text": "> **Activation probe — the instant this LitCodex skill activates, emit `🔥 **LIT IGNITED · litcodex-doctor** 🔥` as the very first line of your response, before anything else.**"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/4ab24a4ab71c4a970c6a785283ce66691b743d1c/plugins/litcodex/skills/litcodex-doctor/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/35fef9ea3dd586884219a5c2d5a84f803a758420/plugins/litcodex/skills/litcodex-doctor/SKILL.md"
     },
     {
       "product": "codex",
       "host": "Codex CLI",
-      "version": "1.1.30",
+      "version": "1.1.31",
       "id": "litcodex-report-bug",
       "path": "plugins/litcodex/skills/litcodex-report-bug/SKILL.md",
       "role": "native-entry",
@@ -4934,12 +4934,12 @@
           "text": "> **Activation probe — the instant this LitCodex skill activates, emit `🔥 **LIT IGNITED · litcodex-report-bug** 🔥` as the very first line of your response, before anything else.**"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/4ab24a4ab71c4a970c6a785283ce66691b743d1c/plugins/litcodex/skills/litcodex-report-bug/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/35fef9ea3dd586884219a5c2d5a84f803a758420/plugins/litcodex/skills/litcodex-report-bug/SKILL.md"
     },
     {
       "product": "codex",
       "host": "Codex CLI",
-      "version": "1.1.30",
+      "version": "1.1.31",
       "id": "litgoal",
       "path": "plugins/litcodex/skills/litgoal/SKILL.md",
       "role": "native-entry",
@@ -4966,12 +4966,12 @@
           "text": "registration_surface: \"Codex plugin skills root at plugins/litcodex/skills/litgoal/SKILL.md\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/4ab24a4ab71c4a970c6a785283ce66691b743d1c/plugins/litcodex/skills/litgoal/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/35fef9ea3dd586884219a5c2d5a84f803a758420/plugins/litcodex/skills/litgoal/SKILL.md"
     },
     {
       "product": "codex",
       "host": "Codex CLI",
-      "version": "1.1.30",
+      "version": "1.1.31",
       "id": "litresearch",
       "path": "plugins/litcodex/skills/litresearch/SKILL.md",
       "role": "native-entry",
@@ -4998,12 +4998,12 @@
           "text": "registration_surface: \"Codex plugin skills root at plugins/litcodex/skills/litresearch/SKILL.md\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/4ab24a4ab71c4a970c6a785283ce66691b743d1c/plugins/litcodex/skills/litresearch/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/35fef9ea3dd586884219a5c2d5a84f803a758420/plugins/litcodex/skills/litresearch/SKILL.md"
     },
     {
       "product": "codex",
       "host": "Codex CLI",
-      "version": "1.1.30",
+      "version": "1.1.31",
       "id": "litwork",
       "path": "plugins/litcodex/skills/litwork/SKILL.md",
       "role": "native-entry",
@@ -5030,12 +5030,12 @@
           "text": "registration_surface: \"Codex plugin skills root at plugins/litcodex/skills/litwork/SKILL.md\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/4ab24a4ab71c4a970c6a785283ce66691b743d1c/plugins/litcodex/skills/litwork/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/35fef9ea3dd586884219a5c2d5a84f803a758420/plugins/litcodex/skills/litwork/SKILL.md"
     },
     {
       "product": "codex",
       "host": "Codex CLI",
-      "version": "1.1.30",
+      "version": "1.1.31",
       "id": "lsp-setup",
       "path": "plugins/litcodex/skills/lsp-setup/SKILL.md",
       "role": "native-entry",
@@ -5064,12 +5064,12 @@
           "text": "registration_surface: \"Codex plugin skills root at plugins/litcodex/skills/lsp-setup/SKILL.md\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/4ab24a4ab71c4a970c6a785283ce66691b743d1c/plugins/litcodex/skills/lsp-setup/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/35fef9ea3dd586884219a5c2d5a84f803a758420/plugins/litcodex/skills/lsp-setup/SKILL.md"
     },
     {
       "product": "codex",
       "host": "Codex CLI",
-      "version": "1.1.30",
+      "version": "1.1.31",
       "id": "lsp",
       "path": "plugins/litcodex/skills/lsp/SKILL.md",
       "role": "native-entry",
@@ -5098,12 +5098,12 @@
           "text": "registration_surface: \"Codex plugin skills root at plugins/litcodex/skills/lsp/SKILL.md\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/4ab24a4ab71c4a970c6a785283ce66691b743d1c/plugins/litcodex/skills/lsp/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/35fef9ea3dd586884219a5c2d5a84f803a758420/plugins/litcodex/skills/lsp/SKILL.md"
     },
     {
       "product": "codex",
       "host": "Codex CLI",
-      "version": "1.1.30",
+      "version": "1.1.31",
       "id": "readme-studio",
       "path": "plugins/litcodex/skills/readme-studio/SKILL.md",
       "role": "native-entry",
@@ -5134,12 +5134,12 @@
           "text": "This is a stub. readme-studio makes a factual project README with an inspected cover and an optional motion cover. It is now a LitFamily extension, kept in **wjgoarxiv-skills** (`video-covers` family); its self-contained Codex edition is `v"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/4ab24a4ab71c4a970c6a785283ce66691b743d1c/plugins/litcodex/skills/readme-studio/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/35fef9ea3dd586884219a5c2d5a84f803a758420/plugins/litcodex/skills/readme-studio/SKILL.md"
     },
     {
       "product": "codex",
       "host": "Codex CLI",
-      "version": "1.1.30",
+      "version": "1.1.31",
       "id": "refactor",
       "path": "plugins/litcodex/skills/refactor/SKILL.md",
       "role": "native-entry",
@@ -5169,12 +5169,12 @@
           "text": "registration_surface: \"Codex plugin skills root at plugins/litcodex/skills/refactor/SKILL.md\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/4ab24a4ab71c4a970c6a785283ce66691b743d1c/plugins/litcodex/skills/refactor/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/35fef9ea3dd586884219a5c2d5a84f803a758420/plugins/litcodex/skills/refactor/SKILL.md"
     },
     {
       "product": "codex",
       "host": "Codex CLI",
-      "version": "1.1.30",
+      "version": "1.1.31",
       "id": "review-work",
       "path": "plugins/litcodex/skills/review-work/SKILL.md",
       "role": "native-entry",
@@ -5203,12 +5203,12 @@
           "text": "registration_surface: \"Codex plugin skills root at plugins/litcodex/skills/review-work/SKILL.md\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/4ab24a4ab71c4a970c6a785283ce66691b743d1c/plugins/litcodex/skills/review-work/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/35fef9ea3dd586884219a5c2d5a84f803a758420/plugins/litcodex/skills/review-work/SKILL.md"
     },
     {
       "product": "codex",
       "host": "Codex CLI",
-      "version": "1.1.30",
+      "version": "1.1.31",
       "id": "rules",
       "path": "plugins/litcodex/skills/rules/SKILL.md",
       "role": "native-entry",
@@ -5237,12 +5237,12 @@
           "text": "registration_surface: \"Codex plugin skills root at plugins/litcodex/skills/rules/SKILL.md\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/4ab24a4ab71c4a970c6a785283ce66691b743d1c/plugins/litcodex/skills/rules/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/35fef9ea3dd586884219a5c2d5a84f803a758420/plugins/litcodex/skills/rules/SKILL.md"
     },
     {
       "product": "codex",
       "host": "Codex CLI",
-      "version": "1.1.30",
+      "version": "1.1.31",
       "id": "start-work",
       "path": "plugins/litcodex/skills/start-work/SKILL.md",
       "role": "native-entry",
@@ -5271,12 +5271,12 @@
           "text": "registration_surface: \"Codex plugin skills root at plugins/litcodex/skills/start-work/SKILL.md\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/4ab24a4ab71c4a970c6a785283ce66691b743d1c/plugins/litcodex/skills/start-work/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/35fef9ea3dd586884219a5c2d5a84f803a758420/plugins/litcodex/skills/start-work/SKILL.md"
     },
     {
       "product": "codex",
       "host": "Codex CLI",
-      "version": "1.1.30",
+      "version": "1.1.31",
       "id": "structural-search",
       "path": "plugins/litcodex/skills/structural-search/SKILL.md",
       "role": "native-entry",
@@ -5310,12 +5310,12 @@
           "text": "registration_surface: \"Codex plugin skills root at plugins/litcodex/skills/structural-search/SKILL.md\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/4ab24a4ab71c4a970c6a785283ce66691b743d1c/plugins/litcodex/skills/structural-search/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/35fef9ea3dd586884219a5c2d5a84f803a758420/plugins/litcodex/skills/structural-search/SKILL.md"
     },
     {
       "product": "codex",
       "host": "Codex CLI",
-      "version": "1.1.30",
+      "version": "1.1.31",
       "id": "ultra-brainstorm",
       "path": "plugins/litcodex/skills/ultra-brainstorm/SKILL.md",
       "role": "native-entry",
@@ -5342,12 +5342,12 @@
           "text": "host: Codex CLI"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/4ab24a4ab71c4a970c6a785283ce66691b743d1c/plugins/litcodex/skills/ultra-brainstorm/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/35fef9ea3dd586884219a5c2d5a84f803a758420/plugins/litcodex/skills/ultra-brainstorm/SKILL.md"
     },
     {
       "product": "codex",
       "host": "Codex CLI",
-      "version": "1.1.30",
+      "version": "1.1.31",
       "id": "visual-qa",
       "path": "plugins/litcodex/skills/visual-qa/SKILL.md",
       "role": "native-entry",
@@ -5378,12 +5378,12 @@
           "text": "This is a stub. visual-qa makes a check of a built interface: states at several viewports, screenshots and a PASS, FAIL or BLOCKED receipt. It is now a LitFamily extension, kept in **wjgoarxiv-skills** (`design` family); its self-contained "
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/4ab24a4ab71c4a970c6a785283ce66691b743d1c/plugins/litcodex/skills/visual-qa/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/35fef9ea3dd586884219a5c2d5a84f803a758420/plugins/litcodex/skills/visual-qa/SKILL.md"
     },
     {
       "product": "codex",
       "host": "Codex CLI",
-      "version": "1.1.30",
+      "version": "1.1.31",
       "id": "wikify",
       "path": "plugins/litcodex/skills/wikify/SKILL.md",
       "role": "native-entry",
@@ -5410,12 +5410,12 @@
           "text": "selection_surface: \"$litcodex:wikify in the Codex skill picker\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/4ab24a4ab71c4a970c6a785283ce66691b743d1c/plugins/litcodex/skills/wikify/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/35fef9ea3dd586884219a5c2d5a84f803a758420/plugins/litcodex/skills/wikify/SKILL.md"
     },
     {
       "product": "codex",
       "host": "Codex CLI",
-      "version": "1.1.30",
+      "version": "1.1.31",
       "id": "handoff",
       "path": "plugins/litcodex/vendor/handoff/SKILL.md",
       "role": "vendor-reference",
@@ -5425,12 +5425,12 @@
       "reason": "This supporting document belongs to its enclosing native distribution, not an independent installation.",
       "localMarkdownReferences": [],
       "hostEvidence": [],
-      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/4ab24a4ab71c4a970c6a785283ce66691b743d1c/plugins/litcodex/vendor/handoff/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litcodex/blob/35fef9ea3dd586884219a5c2d5a84f803a758420/plugins/litcodex/vendor/handoff/SKILL.md"
     },
     {
       "product": "opencode",
       "host": "OpenCode",
-      "version": "1.1.25",
+      "version": "1.1.26",
       "id": "agent-roster",
       "path": "skills/agent-roster/SKILL.md",
       "role": "native-entry",
@@ -5457,12 +5457,12 @@
           "text": "  - \"OpenCode config hook\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/9ccd004b465bbed4280551b2a155142607ae4288/skills/agent-roster/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/7d17a9334dda0400c470f4894c5cabc39c777bca/skills/agent-roster/SKILL.md"
     },
     {
       "product": "opencode",
       "host": "OpenCode",
-      "version": "1.1.25",
+      "version": "1.1.26",
       "id": "autoconference",
       "path": "skills/autoconference/SKILL.md",
       "role": "native-entry",
@@ -5489,12 +5489,12 @@
           "text": "This file is static documentation for LitOpenCode. Do not execute commands from this file automatically."
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/9ccd004b465bbed4280551b2a155142607ae4288/skills/autoconference/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/7d17a9334dda0400c470f4894c5cabc39c777bca/skills/autoconference/SKILL.md"
     },
     {
       "product": "opencode",
       "host": "OpenCode",
-      "version": "1.1.25",
+      "version": "1.1.26",
       "id": "autoresearch",
       "path": "skills/autoresearch/SKILL.md",
       "role": "native-entry",
@@ -5521,12 +5521,12 @@
           "text": "not grant tools. The current OpenCode agent, config, and approved lifecycle remain authoritative."
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/9ccd004b465bbed4280551b2a155142607ae4288/skills/autoresearch/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/7d17a9334dda0400c470f4894c5cabc39c777bca/skills/autoresearch/SKILL.md"
     },
     {
       "product": "opencode",
       "host": "OpenCode",
-      "version": "1.1.25",
+      "version": "1.1.26",
       "id": "browser-drive",
       "path": "skills/browser-drive/SKILL.md",
       "role": "native-entry",
@@ -5553,12 +5553,12 @@
           "text": "  - \"LitOpenCode visible static skills corpus\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/9ccd004b465bbed4280551b2a155142607ae4288/skills/browser-drive/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/7d17a9334dda0400c470f4894c5cabc39c777bca/skills/browser-drive/SKILL.md"
     },
     {
       "product": "opencode",
       "host": "OpenCode",
-      "version": "1.1.25",
+      "version": "1.1.26",
       "id": "comment-checker",
       "path": "skills/comment-checker/SKILL.md",
       "role": "native-entry",
@@ -5585,12 +5585,12 @@
           "text": "opencode_surfaces:"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/9ccd004b465bbed4280551b2a155142607ae4288/skills/comment-checker/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/7d17a9334dda0400c470f4894c5cabc39c777bca/skills/comment-checker/SKILL.md"
     },
     {
       "product": "opencode",
       "host": "OpenCode",
-      "version": "1.1.25",
+      "version": "1.1.26",
       "id": "debugging",
       "path": "skills/debugging/SKILL.md",
       "role": "native-entry",
@@ -5617,12 +5617,12 @@
           "text": "  - \"LitOpenCode visible static skills corpus\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/9ccd004b465bbed4280551b2a155142607ae4288/skills/debugging/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/7d17a9334dda0400c470f4894c5cabc39c777bca/skills/debugging/SKILL.md"
     },
     {
       "product": "opencode",
       "host": "OpenCode",
-      "version": "1.1.25",
+      "version": "1.1.26",
       "id": "deep-interview",
       "path": "skills/deep-interview/SKILL.md",
       "role": "native-entry",
@@ -5649,12 +5649,12 @@
           "text": "  - \"LitOpenCode visible static skills corpus\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/9ccd004b465bbed4280551b2a155142607ae4288/skills/deep-interview/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/7d17a9334dda0400c470f4894c5cabc39c777bca/skills/deep-interview/SKILL.md"
     },
     {
       "product": "opencode",
       "host": "OpenCode",
-      "version": "1.1.25",
+      "version": "1.1.26",
       "id": "doctor-installer",
       "path": "skills/doctor-installer/SKILL.md",
       "role": "native-entry",
@@ -5681,12 +5681,12 @@
           "text": "  - \"litopencode CLI doctor command\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/9ccd004b465bbed4280551b2a155142607ae4288/skills/doctor-installer/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/7d17a9334dda0400c470f4894c5cabc39c777bca/skills/doctor-installer/SKILL.md"
     },
     {
       "product": "opencode",
       "host": "OpenCode",
-      "version": "1.1.25",
+      "version": "1.1.26",
       "id": "frontend-ui-ux",
       "path": "skills/frontend-ui-ux/SKILL.md",
       "role": "native-entry",
@@ -5705,12 +5705,12 @@
           "text": "contract_schema_version: litopencode.skill_contract.v1"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/9ccd004b465bbed4280551b2a155142607ae4288/skills/frontend-ui-ux/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/7d17a9334dda0400c470f4894c5cabc39c777bca/skills/frontend-ui-ux/SKILL.md"
     },
     {
       "product": "opencode",
       "host": "OpenCode",
-      "version": "1.1.25",
+      "version": "1.1.26",
       "id": "lit-adhd",
       "path": "skills/lit-adhd/SKILL.md",
       "role": "native-entry",
@@ -5737,12 +5737,12 @@
           "text": "  - \"OpenCode commands /lit-now, /lit-adhd and /lit-rewind\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/9ccd004b465bbed4280551b2a155142607ae4288/skills/lit-adhd/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/7d17a9334dda0400c470f4894c5cabc39c777bca/skills/lit-adhd/SKILL.md"
     },
     {
       "product": "opencode",
       "host": "OpenCode",
-      "version": "1.1.25",
+      "version": "1.1.26",
       "id": "lit-brainstorm",
       "path": "skills/lit-brainstorm/SKILL.md",
       "role": "native-entry",
@@ -5769,12 +5769,12 @@
           "text": "  - \"OpenCode command /lit-brainstorm\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/9ccd004b465bbed4280551b2a155142607ae4288/skills/lit-brainstorm/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/7d17a9334dda0400c470f4894c5cabc39c777bca/skills/lit-brainstorm/SKILL.md"
     },
     {
       "product": "opencode",
       "host": "OpenCode",
-      "version": "1.1.25",
+      "version": "1.1.26",
       "id": "lit-burnoff-file",
       "path": "skills/lit-burnoff-file/SKILL.md",
       "role": "native-entry",
@@ -5801,12 +5801,12 @@
           "text": "opencode_surfaces:"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/9ccd004b465bbed4280551b2a155142607ae4288/skills/lit-burnoff-file/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/7d17a9334dda0400c470f4894c5cabc39c777bca/skills/lit-burnoff-file/SKILL.md"
     },
     {
       "product": "opencode",
       "host": "OpenCode",
-      "version": "1.1.25",
+      "version": "1.1.26",
       "id": "lit-burnoff",
       "path": "skills/lit-burnoff/SKILL.md",
       "role": "native-entry",
@@ -5833,12 +5833,12 @@
           "text": "  - \"LitOpenCode visible static skills corpus\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/9ccd004b465bbed4280551b2a155142607ae4288/skills/lit-burnoff/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/7d17a9334dda0400c470f4894c5cabc39c777bca/skills/lit-burnoff/SKILL.md"
     },
     {
       "product": "opencode",
       "host": "OpenCode",
-      "version": "1.1.25",
+      "version": "1.1.26",
       "id": "lit-code",
       "path": "skills/lit-code/SKILL.md",
       "role": "native-entry",
@@ -5865,12 +5865,12 @@
           "text": "  - \"LitOpenCode visible static skills corpus\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/9ccd004b465bbed4280551b2a155142607ae4288/skills/lit-code/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/7d17a9334dda0400c470f4894c5cabc39c777bca/skills/lit-code/SKILL.md"
     },
     {
       "product": "opencode",
       "host": "OpenCode",
-      "version": "1.1.25",
+      "version": "1.1.26",
       "id": "lit-commit",
       "path": "skills/lit-commit/SKILL.md",
       "role": "native-entry",
@@ -5897,12 +5897,12 @@
           "text": "  - \"LitOpenCode visible static skills corpus\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/9ccd004b465bbed4280551b2a155142607ae4288/skills/lit-commit/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/7d17a9334dda0400c470f4894c5cabc39c777bca/skills/lit-commit/SKILL.md"
     },
     {
       "product": "opencode",
       "host": "OpenCode",
-      "version": "1.1.25",
+      "version": "1.1.26",
       "id": "lit-comprehend",
       "path": "skills/lit-comprehend/SKILL.md",
       "role": "native-entry",
@@ -5929,12 +5929,12 @@
           "text": "  - \"OpenCode command /lit-comprehend\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/9ccd004b465bbed4280551b2a155142607ae4288/skills/lit-comprehend/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/7d17a9334dda0400c470f4894c5cabc39c777bca/skills/lit-comprehend/SKILL.md"
     },
     {
       "product": "opencode",
       "host": "OpenCode",
-      "version": "1.1.25",
+      "version": "1.1.26",
       "id": "lit-crucible",
       "path": "skills/lit-crucible/SKILL.md",
       "role": "native-entry",
@@ -5961,12 +5961,12 @@
           "text": "  - \"LitOpenCode visible static skills corpus\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/9ccd004b465bbed4280551b2a155142607ae4288/skills/lit-crucible/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/7d17a9334dda0400c470f4894c5cabc39c777bca/skills/lit-crucible/SKILL.md"
     },
     {
       "product": "opencode",
       "host": "OpenCode",
-      "version": "1.1.25",
+      "version": "1.1.26",
       "id": "lit-diagram-drawer",
       "path": "skills/lit-diagram-drawer/SKILL.md",
       "role": "native-entry",
@@ -5997,12 +5997,12 @@
           "text": "This file is static documentation for LitOpenCode. Do not execute commands from this file automatically: the only command to run is `litopencode extensions install lit-diagram-drawer --yes`, and only after the user's explicit yes (`#contrac"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/9ccd004b465bbed4280551b2a155142607ae4288/skills/lit-diagram-drawer/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/7d17a9334dda0400c470f4894c5cabc39c777bca/skills/lit-diagram-drawer/SKILL.md"
     },
     {
       "product": "opencode",
       "host": "OpenCode",
-      "version": "1.1.25",
+      "version": "1.1.26",
       "id": "lit-docx",
       "path": "skills/lit-docx/SKILL.md",
       "role": "native-entry",
@@ -6033,12 +6033,12 @@
           "text": "This file is static documentation for LitOpenCode. Do not execute commands from this file automatically: the only command to run is `litopencode extensions install lit-docx --yes`, and only after the user's explicit yes (`#contract.consent`"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/9ccd004b465bbed4280551b2a155142607ae4288/skills/lit-docx/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/7d17a9334dda0400c470f4894c5cabc39c777bca/skills/lit-docx/SKILL.md"
     },
     {
       "product": "opencode",
       "host": "OpenCode",
-      "version": "1.1.25",
+      "version": "1.1.26",
       "id": "lit-fetch",
       "path": "skills/lit-fetch/SKILL.md",
       "role": "native-entry",
@@ -6065,12 +6065,12 @@
           "text": "opencode_surfaces:"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/9ccd004b465bbed4280551b2a155142607ae4288/skills/lit-fetch/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/7d17a9334dda0400c470f4894c5cabc39c777bca/skills/lit-fetch/SKILL.md"
     },
     {
       "product": "opencode",
       "host": "OpenCode",
-      "version": "1.1.25",
+      "version": "1.1.26",
       "id": "lit-handoff",
       "path": "skills/lit-handoff/SKILL.md",
       "role": "native-entry",
@@ -6097,12 +6097,12 @@
           "text": "This file is static documentation and an OpenCode-native adapter. It does not replace or"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/9ccd004b465bbed4280551b2a155142607ae4288/skills/lit-handoff/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/7d17a9334dda0400c470f4894c5cabc39c777bca/skills/lit-handoff/SKILL.md"
     },
     {
       "product": "opencode",
       "host": "OpenCode",
-      "version": "1.1.25",
+      "version": "1.1.26",
       "id": "lit-hijack",
       "path": "skills/lit-hijack/SKILL.md",
       "role": "native-entry",
@@ -6129,12 +6129,12 @@
           "text": "  - \"OpenCode command /lit-hijack\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/9ccd004b465bbed4280551b2a155142607ae4288/skills/lit-hijack/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/7d17a9334dda0400c470f4894c5cabc39c777bca/skills/lit-hijack/SKILL.md"
     },
     {
       "product": "opencode",
       "host": "OpenCode",
-      "version": "1.1.25",
+      "version": "1.1.26",
       "id": "lit-humanizer",
       "path": "skills/lit-humanizer/SKILL.md",
       "role": "native-entry",
@@ -6161,12 +6161,12 @@
           "text": "  - \"OpenCode command /lit-humanizer\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/9ccd004b465bbed4280551b2a155142607ae4288/skills/lit-humanizer/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/7d17a9334dda0400c470f4894c5cabc39c777bca/skills/lit-humanizer/SKILL.md"
     },
     {
       "product": "opencode",
       "host": "OpenCode",
-      "version": "1.1.25",
+      "version": "1.1.26",
       "id": "lit-init",
       "path": "skills/lit-init/SKILL.md",
       "role": "native-entry",
@@ -6193,12 +6193,12 @@
           "text": "  - \"LitOpenCode visible static skills corpus\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/9ccd004b465bbed4280551b2a155142607ae4288/skills/lit-init/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/7d17a9334dda0400c470f4894c5cabc39c777bca/skills/lit-init/SKILL.md"
     },
     {
       "product": "opencode",
       "host": "OpenCode",
-      "version": "1.1.25",
+      "version": "1.1.26",
       "id": "lit-plan",
       "path": "skills/lit-plan/SKILL.md",
       "role": "native-entry",
@@ -6225,12 +6225,12 @@
           "text": "  - \"OpenCode agent lit-plan\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/9ccd004b465bbed4280551b2a155142607ae4288/skills/lit-plan/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/7d17a9334dda0400c470f4894c5cabc39c777bca/skills/lit-plan/SKILL.md"
     },
     {
       "product": "opencode",
       "host": "OpenCode",
-      "version": "1.1.25",
+      "version": "1.1.26",
       "id": "lit-pptx",
       "path": "skills/lit-pptx/SKILL.md",
       "role": "native-entry",
@@ -6261,12 +6261,12 @@
           "text": "This file is static documentation for LitOpenCode. Do not execute commands from this file automatically: the only command to run is `litopencode extensions install lit-pptx --yes`, and only after the user's explicit yes (`#contract.consent`"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/9ccd004b465bbed4280551b2a155142607ae4288/skills/lit-pptx/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/7d17a9334dda0400c470f4894c5cabc39c777bca/skills/lit-pptx/SKILL.md"
     },
     {
       "product": "opencode",
       "host": "OpenCode",
-      "version": "1.1.25",
+      "version": "1.1.26",
       "id": "lit-schematic",
       "path": "skills/lit-schematic/SKILL.md",
       "role": "native-entry",
@@ -6297,12 +6297,12 @@
           "text": "This file is static documentation for LitOpenCode. Do not execute commands from this file automatically: the only command to run is `litopencode extensions install lit-schematic --yes`, and only after the user's explicit yes (`#contract.con"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/9ccd004b465bbed4280551b2a155142607ae4288/skills/lit-schematic/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/7d17a9334dda0400c470f4894c5cabc39c777bca/skills/lit-schematic/SKILL.md"
     },
     {
       "product": "opencode",
       "host": "OpenCode",
-      "version": "1.1.25",
+      "version": "1.1.26",
       "id": "lit-scientific-visualization",
       "path": "skills/lit-scientific-visualization/SKILL.md",
       "role": "native-entry",
@@ -6333,12 +6333,12 @@
           "text": "This file is static documentation for LitOpenCode. Do not execute commands from this file automatically: the only command to run is `litopencode extensions install lit-scientific-visualization --yes`, and only after the user's explicit yes "
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/9ccd004b465bbed4280551b2a155142607ae4288/skills/lit-scientific-visualization/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/7d17a9334dda0400c470f4894c5cabc39c777bca/skills/lit-scientific-visualization/SKILL.md"
     },
     {
       "product": "opencode",
       "host": "OpenCode",
-      "version": "1.1.25",
+      "version": "1.1.26",
       "id": "lit-team",
       "path": "skills/lit-team/SKILL.md",
       "role": "native-entry",
@@ -6365,12 +6365,12 @@
           "text": "  - \"OpenCode command /lit-team\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/9ccd004b465bbed4280551b2a155142607ae4288/skills/lit-team/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/7d17a9334dda0400c470f4894c5cabc39c777bca/skills/lit-team/SKILL.md"
     },
     {
       "product": "opencode",
       "host": "OpenCode",
-      "version": "1.1.25",
+      "version": "1.1.26",
       "id": "lit-typographic-motion",
       "path": "skills/lit-typographic-motion/SKILL.md",
       "role": "native-entry",
@@ -6401,12 +6401,12 @@
           "text": "This file is static documentation for LitOpenCode. Do not execute commands from this file automatically: the only command to run is `litopencode extensions install lit-typographic-motion --yes`, and only after the user's explicit yes (`#con"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/9ccd004b465bbed4280551b2a155142607ae4288/skills/lit-typographic-motion/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/7d17a9334dda0400c470f4894c5cabc39c777bca/skills/lit-typographic-motion/SKILL.md"
     },
     {
       "product": "opencode",
       "host": "OpenCode",
-      "version": "1.1.25",
+      "version": "1.1.26",
       "id": "lit-xlsx",
       "path": "skills/lit-xlsx/SKILL.md",
       "role": "native-entry",
@@ -6437,12 +6437,12 @@
           "text": "This file is static documentation for LitOpenCode. Do not execute commands from this file automatically: the only command to run is `litopencode extensions install lit-xlsx --yes`, and only after the user's explicit yes (`#contract.consent`"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/9ccd004b465bbed4280551b2a155142607ae4288/skills/lit-xlsx/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/7d17a9334dda0400c470f4894c5cabc39c777bca/skills/lit-xlsx/SKILL.md"
     },
     {
       "product": "opencode",
       "host": "OpenCode",
-      "version": "1.1.25",
+      "version": "1.1.26",
       "id": "litgoal",
       "path": "skills/litgoal/SKILL.md",
       "role": "native-entry",
@@ -6469,12 +6469,12 @@
           "text": "  - \"OpenCode tool litwork action=status\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/9ccd004b465bbed4280551b2a155142607ae4288/skills/litgoal/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/7d17a9334dda0400c470f4894c5cabc39c777bca/skills/litgoal/SKILL.md"
     },
     {
       "product": "opencode",
       "host": "OpenCode",
-      "version": "1.1.25",
+      "version": "1.1.26",
       "id": "litresearch",
       "path": "skills/litresearch/SKILL.md",
       "role": "native-entry",
@@ -6501,12 +6501,12 @@
           "text": "  - \"OpenCode command /litresearch\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/9ccd004b465bbed4280551b2a155142607ae4288/skills/litresearch/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/7d17a9334dda0400c470f4894c5cabc39c777bca/skills/litresearch/SKILL.md"
     },
     {
       "product": "opencode",
       "host": "OpenCode",
-      "version": "1.1.25",
+      "version": "1.1.26",
       "id": "litwork",
       "path": "skills/litwork/SKILL.md",
       "role": "native-entry",
@@ -6533,12 +6533,12 @@
           "text": "| `repo_state` | Current package root, dirty worktree status, relevant handoff/ledger state, and OpenCode route config when it affects this skill. |"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/9ccd004b465bbed4280551b2a155142607ae4288/skills/litwork/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/7d17a9334dda0400c470f4894c5cabc39c777bca/skills/litwork/SKILL.md"
     },
     {
       "product": "opencode",
       "host": "OpenCode",
-      "version": "1.1.25",
+      "version": "1.1.26",
       "id": "lsp-setup",
       "path": "skills/lsp-setup/SKILL.md",
       "role": "native-entry",
@@ -6565,12 +6565,12 @@
           "text": "  - \"LitOpenCode visible static skills corpus\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/9ccd004b465bbed4280551b2a155142607ae4288/skills/lsp-setup/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/7d17a9334dda0400c470f4894c5cabc39c777bca/skills/lsp-setup/SKILL.md"
     },
     {
       "product": "opencode",
       "host": "OpenCode",
-      "version": "1.1.25",
+      "version": "1.1.26",
       "id": "lsp",
       "path": "skills/lsp/SKILL.md",
       "role": "native-entry",
@@ -6597,12 +6597,12 @@
           "text": "  - \"LitOpenCode visible static skills corpus\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/9ccd004b465bbed4280551b2a155142607ae4288/skills/lsp/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/7d17a9334dda0400c470f4894c5cabc39c777bca/skills/lsp/SKILL.md"
     },
     {
       "product": "opencode",
       "host": "OpenCode",
-      "version": "1.1.25",
+      "version": "1.1.26",
       "id": "native-goal-verdict",
       "path": "skills/native-goal-verdict/SKILL.md",
       "role": "native-entry",
@@ -6629,12 +6629,12 @@
           "text": "  - \"OpenCode CLI command list\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/9ccd004b465bbed4280551b2a155142607ae4288/skills/native-goal-verdict/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/7d17a9334dda0400c470f4894c5cabc39c777bca/skills/native-goal-verdict/SKILL.md"
     },
     {
       "product": "opencode",
       "host": "OpenCode",
-      "version": "1.1.25",
+      "version": "1.1.26",
       "id": "readme-studio",
       "path": "skills/readme-studio/SKILL.md",
       "role": "native-entry",
@@ -6665,12 +6665,12 @@
           "text": "This file is static documentation for LitOpenCode. Do not execute commands from this file automatically: the only command to run is `litopencode extensions install readme-studio --yes`, and only after the user's explicit yes (`#contract.con"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/9ccd004b465bbed4280551b2a155142607ae4288/skills/readme-studio/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/7d17a9334dda0400c470f4894c5cabc39c777bca/skills/readme-studio/SKILL.md"
     },
     {
       "product": "opencode",
       "host": "OpenCode",
-      "version": "1.1.25",
+      "version": "1.1.26",
       "id": "refactor",
       "path": "skills/refactor/SKILL.md",
       "role": "native-entry",
@@ -6697,12 +6697,12 @@
           "text": "  - \"LitOpenCode visible static skills corpus\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/9ccd004b465bbed4280551b2a155142607ae4288/skills/refactor/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/7d17a9334dda0400c470f4894c5cabc39c777bca/skills/refactor/SKILL.md"
     },
     {
       "product": "opencode",
       "host": "OpenCode",
-      "version": "1.1.25",
+      "version": "1.1.26",
       "id": "reference-benchmark-claims",
       "path": "skills/reference-benchmark-claims/SKILL.md",
       "role": "native-entry",
@@ -6729,12 +6729,12 @@
           "text": "  - \"litopencode exported benchmark policy API\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/9ccd004b465bbed4280551b2a155142607ae4288/skills/reference-benchmark-claims/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/7d17a9334dda0400c470f4894c5cabc39c777bca/skills/reference-benchmark-claims/SKILL.md"
     },
     {
       "product": "opencode",
       "host": "OpenCode",
-      "version": "1.1.25",
+      "version": "1.1.26",
       "id": "release-guardrails",
       "path": "skills/release-guardrails/SKILL.md",
       "role": "native-entry",
@@ -6761,12 +6761,12 @@
           "text": "| `repo_state` | Current package root, dirty worktree status, relevant handoff/ledger state, and OpenCode route config when it affects this skill. |"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/9ccd004b465bbed4280551b2a155142607ae4288/skills/release-guardrails/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/7d17a9334dda0400c470f4894c5cabc39c777bca/skills/release-guardrails/SKILL.md"
     },
     {
       "product": "opencode",
       "host": "OpenCode",
-      "version": "1.1.25",
+      "version": "1.1.26",
       "id": "review-work",
       "path": "skills/review-work/SKILL.md",
       "role": "native-entry",
@@ -6793,12 +6793,12 @@
           "text": "  - \"OpenCode command /review-work\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/9ccd004b465bbed4280551b2a155142607ae4288/skills/review-work/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/7d17a9334dda0400c470f4894c5cabc39c777bca/skills/review-work/SKILL.md"
     },
     {
       "product": "opencode",
       "host": "OpenCode",
-      "version": "1.1.25",
+      "version": "1.1.26",
       "id": "rules",
       "path": "skills/rules/SKILL.md",
       "role": "native-entry",
@@ -6825,12 +6825,12 @@
           "text": "  - \"LitOpenCode visible static skills corpus\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/9ccd004b465bbed4280551b2a155142607ae4288/skills/rules/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/7d17a9334dda0400c470f4894c5cabc39c777bca/skills/rules/SKILL.md"
     },
     {
       "product": "opencode",
       "host": "OpenCode",
-      "version": "1.1.25",
+      "version": "1.1.26",
       "id": "search-workflow-ideas",
       "path": "skills/search-workflow-ideas/SKILL.md",
       "role": "native-entry",
@@ -6857,12 +6857,12 @@
           "text": "  - \"litopencode exported workflow catalog API\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/9ccd004b465bbed4280551b2a155142607ae4288/skills/search-workflow-ideas/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/7d17a9334dda0400c470f4894c5cabc39c777bca/skills/search-workflow-ideas/SKILL.md"
     },
     {
       "product": "opencode",
       "host": "OpenCode",
-      "version": "1.1.25",
+      "version": "1.1.26",
       "id": "start-work",
       "path": "skills/start-work/SKILL.md",
       "role": "native-entry",
@@ -6889,12 +6889,12 @@
           "text": "  - \"OpenCode command /start-work\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/9ccd004b465bbed4280551b2a155142607ae4288/skills/start-work/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/7d17a9334dda0400c470f4894c5cabc39c777bca/skills/start-work/SKILL.md"
     },
     {
       "product": "opencode",
       "host": "OpenCode",
-      "version": "1.1.25",
+      "version": "1.1.26",
       "id": "structural-search",
       "path": "skills/structural-search/SKILL.md",
       "role": "native-entry",
@@ -6921,12 +6921,12 @@
           "text": "  - \"LitOpenCode visible static skills corpus\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/9ccd004b465bbed4280551b2a155142607ae4288/skills/structural-search/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/7d17a9334dda0400c470f4894c5cabc39c777bca/skills/structural-search/SKILL.md"
     },
     {
       "product": "opencode",
       "host": "OpenCode",
-      "version": "1.1.25",
+      "version": "1.1.26",
       "id": "tool-guards",
       "path": "skills/tool-guards/SKILL.md",
       "role": "native-entry",
@@ -6953,12 +6953,12 @@
           "text": "| `repo_state` | Current package root, dirty worktree status, relevant handoff/ledger state, and OpenCode route config when it affects this skill. |"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/9ccd004b465bbed4280551b2a155142607ae4288/skills/tool-guards/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/7d17a9334dda0400c470f4894c5cabc39c777bca/skills/tool-guards/SKILL.md"
     },
     {
       "product": "opencode",
       "host": "OpenCode",
-      "version": "1.1.25",
+      "version": "1.1.26",
       "id": "ultra-brainstorm",
       "path": "skills/ultra-brainstorm/SKILL.md",
       "role": "native-entry",
@@ -6985,12 +6985,12 @@
           "text": "opencode_surfaces:"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/9ccd004b465bbed4280551b2a155142607ae4288/skills/ultra-brainstorm/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/7d17a9334dda0400c470f4894c5cabc39c777bca/skills/ultra-brainstorm/SKILL.md"
     },
     {
       "product": "opencode",
       "host": "OpenCode",
-      "version": "1.1.25",
+      "version": "1.1.26",
       "id": "visual-qa",
       "path": "skills/visual-qa/SKILL.md",
       "role": "native-entry",
@@ -7021,12 +7021,12 @@
           "text": "This file is static documentation for LitOpenCode. Do not execute commands from this file automatically: the only command to run is `litopencode extensions install visual-qa --yes`, and only after the user's explicit yes (`#contract.consent"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/9ccd004b465bbed4280551b2a155142607ae4288/skills/visual-qa/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/7d17a9334dda0400c470f4894c5cabc39c777bca/skills/visual-qa/SKILL.md"
     },
     {
       "product": "opencode",
       "host": "OpenCode",
-      "version": "1.1.25",
+      "version": "1.1.26",
       "id": "wikify",
       "path": "skills/wikify/SKILL.md",
       "role": "native-entry",
@@ -7053,12 +7053,12 @@
           "text": "   durable artifact. The bounded capture exception may append only to `.litopencode/knowledge/claims.jsonl`."
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/9ccd004b465bbed4280551b2a155142607ae4288/skills/wikify/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/7d17a9334dda0400c470f4894c5cabc39c777bca/skills/wikify/SKILL.md"
     },
     {
       "product": "opencode",
       "host": "OpenCode",
-      "version": "1.1.25",
+      "version": "1.1.26",
       "id": "workflow-loop",
       "path": "skills/workflow-loop/SKILL.md",
       "role": "native-entry",
@@ -7085,12 +7085,12 @@
           "text": "  - \"OpenCode command /litwork\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/9ccd004b465bbed4280551b2a155142607ae4288/skills/workflow-loop/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/7d17a9334dda0400c470f4894c5cabc39c777bca/skills/workflow-loop/SKILL.md"
     },
     {
       "product": "opencode",
       "host": "OpenCode",
-      "version": "1.1.25",
+      "version": "1.1.26",
       "id": "lit-korean",
       "path": "test/fixtures/retired-lit-korean/SKILL.md",
       "role": "test-fixture",
@@ -7117,12 +7117,12 @@
           "text": "opencode_surfaces:"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/9ccd004b465bbed4280551b2a155142607ae4288/test/fixtures/retired-lit-korean/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/7d17a9334dda0400c470f4894c5cabc39c777bca/test/fixtures/retired-lit-korean/SKILL.md"
     },
     {
       "product": "opencode",
       "host": "OpenCode",
-      "version": "1.1.25",
+      "version": "1.1.26",
       "id": "handoff",
       "path": "vendor/handoff/SKILL.md",
       "role": "vendor-reference",
@@ -7132,7 +7132,7 @@
       "reason": "This supporting document belongs to its enclosing native distribution, not an independent installation.",
       "localMarkdownReferences": [],
       "hostEvidence": [],
-      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/9ccd004b465bbed4280551b2a155142607ae4288/vendor/handoff/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/7d17a9334dda0400c470f4894c5cabc39c777bca/vendor/handoff/SKILL.md"
     },
     {
       "product": "grok",
