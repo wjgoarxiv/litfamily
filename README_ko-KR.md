@@ -145,7 +145,7 @@ lit src/dates.js의 날짜 파싱 버그를 테스트와 함께 고쳐줘
 | `handoff` | 오늘은 여기까지. 결정한 것과 다음 할 일을 파일로 남깁니다 |
 | `lit now` | 다시 돌아왔을 때. 어디까지 왔고 지금 무엇을 하면 되는지 알려 줍니다 |
 
-`handoff`는 네 제품에서 조금 다르게 입력합니다. LitMuse, LitGravity, LitPi에서는 `lit handoff`, LitHermes에서는 `/lit-handoff`라고 입력하세요.
+`handoff`는 세 제품에서 조금 다르게 입력합니다. LitMuse, LitGravity, LitPi에서는 `lit handoff`라고 입력하세요.
 
 `lit`을 붙이지 않은 요청에는 LitFamily 작업 흐름이 시작되지 않습니다. 다만 "지금 뭐 하면 돼?"처럼 어디까지 왔는지만 묻는 말에는 `lit now`와 같은 답이 나옵니다.
 

@@ -145,7 +145,7 @@ These four are enough for most days:
 | `handoff` | You stop for now. Decisions and the next step go into a file |
 | `lit now` | You come back. It says where things stand and what you do now |
 
-Four products spell `handoff` in another way: type `lit handoff` in LitMuse, LitGravity and LitPi, and `/lit-handoff` in LitHermes.
+Three products spell `handoff` in another way: type `lit handoff` in LitMuse, LitGravity and LitPi.
 
 A request without `lit` starts no LitFamily workflow. If a message only asks where things stand, such as "What should I do now?", you still get the `lit now` answer.
 
