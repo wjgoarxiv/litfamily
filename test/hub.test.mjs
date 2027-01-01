@@ -23,8 +23,8 @@ test('the standalone Grok export pins the LitGrok humanizer final public release
   const inventory = JSON.parse(await readFile(new URL('../docs/skill-inventory.json', import.meta.url), 'utf8'));
   const entry = inventory.exports.find((item) => item.id === 'lit-humanizer');
   assert.equal(entry.product, 'grok');
-  assert.equal(entry.sourceVersion, '1.1.25');
-  assert.equal(entry.sourceCommit, 'c8c1ac87e043360e68a08f281fbdae2dfb9c8de6');
+  assert.equal(entry.sourceVersion, '1.1.27');
+  assert.equal(entry.sourceCommit, 'c0ca1660772822a94428e47a08319b1e78f0e65c');
   assert.equal(entry.sourcePath, '.grok/skills/lit-humanizer');
   assert.equal(entry.destinationPath, 'skills/grok/lit-humanizer');
   assert.equal(entry.files.length, 74);
@@ -33,50 +33,50 @@ test('the standalone Grok export pins the LitGrok humanizer final public release
 test('the hub binds the 2026-12-28 and 2026-12-29 public release commits', async () => {
   const release = {
   "claude": {
-    "version": "1.1.27",
-    "sourceCommit": "881be64e26b069efa0f4be5df046ee95f232e6c7",
+    "version": "1.1.28",
+    "sourceCommit": "4d7aa96b72f5d79f54cd32263d65d61f51400787",
     "repository": "https://github.com/wjgoarxiv/litclaude",
     "name": "LitClaude"
   },
   "hermes": {
-    "version": "1.1.27",
-    "sourceCommit": "136282d19218244d8c45007240bd034efad8b2c5",
+    "version": "1.1.29",
+    "sourceCommit": "76042a517d6d90f63bdb5fd5437009976b2389d0",
     "repository": "https://github.com/wjgoarxiv/lithermes",
     "name": "LitHermes"
   },
   "codex": {
-    "version": "1.1.31",
-    "sourceCommit": "35fef9ea3dd586884219a5c2d5a84f803a758420",
+    "version": "1.1.32",
+    "sourceCommit": "b91981f5ab01537298425241b4bc23aecf6429e3",
     "repository": "https://github.com/wjgoarxiv/litcodex",
     "name": "LitCodex"
   },
   "opencode": {
-    "version": "1.1.26",
-    "sourceCommit": "7d17a9334dda0400c470f4894c5cabc39c777bca",
+    "version": "1.1.27",
+    "sourceCommit": "9879695718a911c911329250e6ddecb62b941754",
     "repository": "https://github.com/wjgoarxiv/litopencode",
     "name": "LitOpenCode"
   },
   "grok": {
-    "version": "1.1.25",
-    "sourceCommit": "c8c1ac87e043360e68a08f281fbdae2dfb9c8de6",
+    "version": "1.1.27",
+    "sourceCommit": "c0ca1660772822a94428e47a08319b1e78f0e65c",
     "repository": "https://github.com/wjgoarxiv/litgrok",
     "name": "LitGrok"
   },
   "muse": {
-    "version": "1.1.24",
-    "sourceCommit": "34f35877d7ad1ce9b6342b307f9ea10c8d32ce71",
+    "version": "1.1.26",
+    "sourceCommit": "4c263a072f85854797c2628987690f45856ea3a9",
     "repository": "https://github.com/wjgoarxiv/litmuse",
     "name": "LitMuse"
   },
   "gravity": {
-    "version": "1.1.28",
-    "sourceCommit": "e39f47377caaee7791807d207f5fc5f0deb76d36",
+    "version": "1.1.30",
+    "sourceCommit": "ddd4d8352262ad17b8a59dd5a9b0dbef7ee3e6a1",
     "repository": "https://github.com/wjgoarxiv/litgravity",
     "name": "LitGravity"
   },
   "pi": {
-    "version": "0.1.10",
-    "sourceCommit": "e41e4d188f57d662ba51c25cdb10448170e6fa6f",
+    "version": "0.1.11",
+    "sourceCommit": "71e709f478fff37d14a390775075b44fd2e62c5a",
     "repository": "https://github.com/wjgoarxiv/litpi",
     "name": "LitPi"
   }
@@ -260,8 +260,8 @@ test('new member installation and native registration remain host-specific', asy
 });
 
 test('the catalog pins the 2026-12-28 and 2026-12-29 releases and the brand gallery installs the same ones', async () => {
-  const catalogued = { claude: '1.1.27', hermes: '1.1.27', codex: '1.1.31', opencode: '1.1.26', grok: '1.1.25', muse: '1.1.24', gravity: '1.1.28', pi: '0.1.10' };
-  const current = { claude: '1.1.27', hermes: '1.1.27', codex: '1.1.31', opencode: '1.1.26', grok: '1.1.25', muse: '1.1.24', gravity: '1.1.28', pi: '0.1.10' };
+  const catalogued = { claude: '1.1.28', hermes: '1.1.29', codex: '1.1.32', opencode: '1.1.27', grok: '1.1.27', muse: '1.1.26', gravity: '1.1.30', pi: '0.1.11' };
+  const current = { claude: '1.1.28', hermes: '1.1.29', codex: '1.1.32', opencode: '1.1.27', grok: '1.1.27', muse: '1.1.26', gravity: '1.1.30', pi: '0.1.11' };
   const inventory = JSON.parse(await readFile(new URL('../docs/skill-inventory.json', import.meta.url), 'utf8'));
   assert.equal(inventory.state, 'released');
   for (const product of inventory.products) {
