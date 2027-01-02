@@ -13,7 +13,7 @@ Every catalog entry links to its exact file in an immutable product snapshot. Th
 | Claude Code | 1.1.29 | [67b5ee5870d80a62c39fd75ce66f066d39922e96](https://github.com/wjgoarxiv/litclaude/tree/67b5ee5870d80a62c39fd75ce66f066d39922e96) | [MIT](../licenses/claude-MIT.txt) |
 | Hermes Agent | 1.1.30 | [b05c53069776a3532b63d546dd6454d2b5d84fcd](https://github.com/wjgoarxiv/lithermes/tree/b05c53069776a3532b63d546dd6454d2b5d84fcd) | [MIT](../licenses/hermes-MIT.txt) |
 | Codex CLI | 1.1.33 | [13a04a9e315eed0dbda92af17df52363afbcc550](https://github.com/wjgoarxiv/litcodex/tree/13a04a9e315eed0dbda92af17df52363afbcc550) | [MIT](../licenses/codex-MIT.txt) |
-| OpenCode | 1.1.29 | [6495be2ddbe9fab3271d92380951476fef80d56a](https://github.com/wjgoarxiv/litopencode/tree/6495be2ddbe9fab3271d92380951476fef80d56a) | [MIT](../licenses/opencode-MIT.txt) |
+| OpenCode | 1.1.30 | [78aa3e59a3587670db1e49e927218e3291908bb0](https://github.com/wjgoarxiv/litopencode/tree/78aa3e59a3587670db1e49e927218e3291908bb0) | [MIT](../licenses/opencode-MIT.txt) |
 | Grok Build | 1.1.29 | [416278d57e63c6be7dec2725e286786dc6da7b50](https://github.com/wjgoarxiv/litgrok/tree/416278d57e63c6be7dec2725e286786dc6da7b50) | [MIT](../licenses/grok-MIT.txt) |
 | Muse Code | 1.1.26 | [4c263a072f85854797c2628987690f45856ea3a9](https://github.com/wjgoarxiv/litmuse/tree/4c263a072f85854797c2628987690f45856ea3a9) | [MIT](../licenses/muse-MIT.txt) |
 | Antigravity CLI (agy) | 1.1.30 | [ddd4d8352262ad17b8a59dd5a9b0dbef7ee3e6a1](https://github.com/wjgoarxiv/litgravity/tree/ddd4d8352262ad17b8a59dd5a9b0dbef7ee3e6a1) | [MIT](../licenses/gravity-MIT.txt) |
@@ -266,68 +266,68 @@ Supporting documents, preserved as inventory rather than independent routes:
 - [packages/litcodex-ai/src/install/test-fixtures/legacy-lit-korean/SKILL.md](https://github.com/wjgoarxiv/litcodex/blob/13a04a9e315eed0dbda92af17df52363afbcc550/packages/litcodex-ai/src/install/test-fixtures/legacy-lit-korean/SKILL.md) — test-fixture
 - [plugins/litcodex/vendor/handoff/SKILL.md](https://github.com/wjgoarxiv/litcodex/blob/13a04a9e315eed0dbda92af17df52363afbcc550/plugins/litcodex/vendor/handoff/SKILL.md) — vendor-reference
 
-### OpenCode — 1.1.29
+### OpenCode — 1.1.30
 
 51 native entries, 10 of them extension pointers; 2 supporting skill documents.
 
 | Skill | Distribution | Source path |
 |---|---|---|
-| `agent-roster` | Native product | [skills/agent-roster/SKILL.md](https://github.com/wjgoarxiv/litopencode/blob/6495be2ddbe9fab3271d92380951476fef80d56a/skills/agent-roster/SKILL.md) |
-| `autoconference` | Native product | [skills/autoconference/SKILL.md](https://github.com/wjgoarxiv/litopencode/blob/6495be2ddbe9fab3271d92380951476fef80d56a/skills/autoconference/SKILL.md) |
-| `autoresearch` | Native product | [skills/autoresearch/SKILL.md](https://github.com/wjgoarxiv/litopencode/blob/6495be2ddbe9fab3271d92380951476fef80d56a/skills/autoresearch/SKILL.md) |
-| `browser-drive` | Native product | [skills/browser-drive/SKILL.md](https://github.com/wjgoarxiv/litopencode/blob/6495be2ddbe9fab3271d92380951476fef80d56a/skills/browser-drive/SKILL.md) |
-| `comment-checker` | Native product | [skills/comment-checker/SKILL.md](https://github.com/wjgoarxiv/litopencode/blob/6495be2ddbe9fab3271d92380951476fef80d56a/skills/comment-checker/SKILL.md) |
-| `debugging` | Native product | [skills/debugging/SKILL.md](https://github.com/wjgoarxiv/litopencode/blob/6495be2ddbe9fab3271d92380951476fef80d56a/skills/debugging/SKILL.md) |
-| `deep-interview` | Native product | [skills/deep-interview/SKILL.md](https://github.com/wjgoarxiv/litopencode/blob/6495be2ddbe9fab3271d92380951476fef80d56a/skills/deep-interview/SKILL.md) |
-| `doctor-installer` | Native product | [skills/doctor-installer/SKILL.md](https://github.com/wjgoarxiv/litopencode/blob/6495be2ddbe9fab3271d92380951476fef80d56a/skills/doctor-installer/SKILL.md) |
-| `frontend-ui-ux` | Pointer to the `design` extension | [skills/frontend-ui-ux/SKILL.md](https://github.com/wjgoarxiv/litopencode/blob/6495be2ddbe9fab3271d92380951476fef80d56a/skills/frontend-ui-ux/SKILL.md) |
-| `lit-adhd` | Native product | [skills/lit-adhd/SKILL.md](https://github.com/wjgoarxiv/litopencode/blob/6495be2ddbe9fab3271d92380951476fef80d56a/skills/lit-adhd/SKILL.md) |
-| `lit-brainstorm` | Native product | [skills/lit-brainstorm/SKILL.md](https://github.com/wjgoarxiv/litopencode/blob/6495be2ddbe9fab3271d92380951476fef80d56a/skills/lit-brainstorm/SKILL.md) |
-| `lit-burnoff-file` | Native product | [skills/lit-burnoff-file/SKILL.md](https://github.com/wjgoarxiv/litopencode/blob/6495be2ddbe9fab3271d92380951476fef80d56a/skills/lit-burnoff-file/SKILL.md) |
-| `lit-burnoff` | Native product | [skills/lit-burnoff/SKILL.md](https://github.com/wjgoarxiv/litopencode/blob/6495be2ddbe9fab3271d92380951476fef80d56a/skills/lit-burnoff/SKILL.md) |
-| `lit-code` | Native product | [skills/lit-code/SKILL.md](https://github.com/wjgoarxiv/litopencode/blob/6495be2ddbe9fab3271d92380951476fef80d56a/skills/lit-code/SKILL.md) |
-| `lit-commit` | Native product | [skills/lit-commit/SKILL.md](https://github.com/wjgoarxiv/litopencode/blob/6495be2ddbe9fab3271d92380951476fef80d56a/skills/lit-commit/SKILL.md) |
-| `lit-comprehend` | Native product | [skills/lit-comprehend/SKILL.md](https://github.com/wjgoarxiv/litopencode/blob/6495be2ddbe9fab3271d92380951476fef80d56a/skills/lit-comprehend/SKILL.md) |
-| `lit-crucible` | Native product | [skills/lit-crucible/SKILL.md](https://github.com/wjgoarxiv/litopencode/blob/6495be2ddbe9fab3271d92380951476fef80d56a/skills/lit-crucible/SKILL.md) |
-| `lit-diagram-drawer` | Pointer to the `figures` extension | [skills/lit-diagram-drawer/SKILL.md](https://github.com/wjgoarxiv/litopencode/blob/6495be2ddbe9fab3271d92380951476fef80d56a/skills/lit-diagram-drawer/SKILL.md) |
-| `lit-docx` | Pointer to the `documents` extension | [skills/lit-docx/SKILL.md](https://github.com/wjgoarxiv/litopencode/blob/6495be2ddbe9fab3271d92380951476fef80d56a/skills/lit-docx/SKILL.md) |
-| `lit-fetch` | Native product | [skills/lit-fetch/SKILL.md](https://github.com/wjgoarxiv/litopencode/blob/6495be2ddbe9fab3271d92380951476fef80d56a/skills/lit-fetch/SKILL.md) |
-| `lit-handoff` | Native product | [skills/lit-handoff/SKILL.md](https://github.com/wjgoarxiv/litopencode/blob/6495be2ddbe9fab3271d92380951476fef80d56a/skills/lit-handoff/SKILL.md) |
-| `lit-hijack` | Native product | [skills/lit-hijack/SKILL.md](https://github.com/wjgoarxiv/litopencode/blob/6495be2ddbe9fab3271d92380951476fef80d56a/skills/lit-hijack/SKILL.md) |
-| `lit-humanizer` | Native product | [skills/lit-humanizer/SKILL.md](https://github.com/wjgoarxiv/litopencode/blob/6495be2ddbe9fab3271d92380951476fef80d56a/skills/lit-humanizer/SKILL.md) |
-| `lit-init` | Native product | [skills/lit-init/SKILL.md](https://github.com/wjgoarxiv/litopencode/blob/6495be2ddbe9fab3271d92380951476fef80d56a/skills/lit-init/SKILL.md) |
-| `lit-plan` | Native product | [skills/lit-plan/SKILL.md](https://github.com/wjgoarxiv/litopencode/blob/6495be2ddbe9fab3271d92380951476fef80d56a/skills/lit-plan/SKILL.md) |
-| `lit-pptx` | Pointer to the `decks` extension | [skills/lit-pptx/SKILL.md](https://github.com/wjgoarxiv/litopencode/blob/6495be2ddbe9fab3271d92380951476fef80d56a/skills/lit-pptx/SKILL.md) |
-| `lit-schematic` | Pointer to the `figures` extension | [skills/lit-schematic/SKILL.md](https://github.com/wjgoarxiv/litopencode/blob/6495be2ddbe9fab3271d92380951476fef80d56a/skills/lit-schematic/SKILL.md) |
-| `lit-scientific-visualization` | Pointer to the `figures` extension | [skills/lit-scientific-visualization/SKILL.md](https://github.com/wjgoarxiv/litopencode/blob/6495be2ddbe9fab3271d92380951476fef80d56a/skills/lit-scientific-visualization/SKILL.md) |
-| `lit-team` | Native product | [skills/lit-team/SKILL.md](https://github.com/wjgoarxiv/litopencode/blob/6495be2ddbe9fab3271d92380951476fef80d56a/skills/lit-team/SKILL.md) |
-| `lit-typographic-motion` | Pointer to the `video-covers` extension | [skills/lit-typographic-motion/SKILL.md](https://github.com/wjgoarxiv/litopencode/blob/6495be2ddbe9fab3271d92380951476fef80d56a/skills/lit-typographic-motion/SKILL.md) |
-| `lit-xlsx` | Pointer to the `sheets` extension | [skills/lit-xlsx/SKILL.md](https://github.com/wjgoarxiv/litopencode/blob/6495be2ddbe9fab3271d92380951476fef80d56a/skills/lit-xlsx/SKILL.md) |
-| `litgoal` | Native product | [skills/litgoal/SKILL.md](https://github.com/wjgoarxiv/litopencode/blob/6495be2ddbe9fab3271d92380951476fef80d56a/skills/litgoal/SKILL.md) |
-| `litresearch` | Native product | [skills/litresearch/SKILL.md](https://github.com/wjgoarxiv/litopencode/blob/6495be2ddbe9fab3271d92380951476fef80d56a/skills/litresearch/SKILL.md) |
-| `litwork` | Native product | [skills/litwork/SKILL.md](https://github.com/wjgoarxiv/litopencode/blob/6495be2ddbe9fab3271d92380951476fef80d56a/skills/litwork/SKILL.md) |
-| `lsp-setup` | Native product | [skills/lsp-setup/SKILL.md](https://github.com/wjgoarxiv/litopencode/blob/6495be2ddbe9fab3271d92380951476fef80d56a/skills/lsp-setup/SKILL.md) |
-| `lsp` | Native product | [skills/lsp/SKILL.md](https://github.com/wjgoarxiv/litopencode/blob/6495be2ddbe9fab3271d92380951476fef80d56a/skills/lsp/SKILL.md) |
-| `native-goal-verdict` | Native product | [skills/native-goal-verdict/SKILL.md](https://github.com/wjgoarxiv/litopencode/blob/6495be2ddbe9fab3271d92380951476fef80d56a/skills/native-goal-verdict/SKILL.md) |
-| `readme-studio` | Pointer to the `video-covers` extension | [skills/readme-studio/SKILL.md](https://github.com/wjgoarxiv/litopencode/blob/6495be2ddbe9fab3271d92380951476fef80d56a/skills/readme-studio/SKILL.md) |
-| `refactor` | Native product | [skills/refactor/SKILL.md](https://github.com/wjgoarxiv/litopencode/blob/6495be2ddbe9fab3271d92380951476fef80d56a/skills/refactor/SKILL.md) |
-| `reference-benchmark-claims` | Native product | [skills/reference-benchmark-claims/SKILL.md](https://github.com/wjgoarxiv/litopencode/blob/6495be2ddbe9fab3271d92380951476fef80d56a/skills/reference-benchmark-claims/SKILL.md) |
-| `release-guardrails` | Native product | [skills/release-guardrails/SKILL.md](https://github.com/wjgoarxiv/litopencode/blob/6495be2ddbe9fab3271d92380951476fef80d56a/skills/release-guardrails/SKILL.md) |
-| `review-work` | Native product | [skills/review-work/SKILL.md](https://github.com/wjgoarxiv/litopencode/blob/6495be2ddbe9fab3271d92380951476fef80d56a/skills/review-work/SKILL.md) |
-| `rules` | Native product | [skills/rules/SKILL.md](https://github.com/wjgoarxiv/litopencode/blob/6495be2ddbe9fab3271d92380951476fef80d56a/skills/rules/SKILL.md) |
-| `search-workflow-ideas` | Native product | [skills/search-workflow-ideas/SKILL.md](https://github.com/wjgoarxiv/litopencode/blob/6495be2ddbe9fab3271d92380951476fef80d56a/skills/search-workflow-ideas/SKILL.md) |
-| `start-work` | Native product | [skills/start-work/SKILL.md](https://github.com/wjgoarxiv/litopencode/blob/6495be2ddbe9fab3271d92380951476fef80d56a/skills/start-work/SKILL.md) |
-| `structural-search` | Native product | [skills/structural-search/SKILL.md](https://github.com/wjgoarxiv/litopencode/blob/6495be2ddbe9fab3271d92380951476fef80d56a/skills/structural-search/SKILL.md) |
-| `tool-guards` | Native product | [skills/tool-guards/SKILL.md](https://github.com/wjgoarxiv/litopencode/blob/6495be2ddbe9fab3271d92380951476fef80d56a/skills/tool-guards/SKILL.md) |
-| `ultra-brainstorm` | Native product | [skills/ultra-brainstorm/SKILL.md](https://github.com/wjgoarxiv/litopencode/blob/6495be2ddbe9fab3271d92380951476fef80d56a/skills/ultra-brainstorm/SKILL.md) |
-| `visual-qa` | Pointer to the `design` extension | [skills/visual-qa/SKILL.md](https://github.com/wjgoarxiv/litopencode/blob/6495be2ddbe9fab3271d92380951476fef80d56a/skills/visual-qa/SKILL.md) |
-| `wikify` | Native product | [skills/wikify/SKILL.md](https://github.com/wjgoarxiv/litopencode/blob/6495be2ddbe9fab3271d92380951476fef80d56a/skills/wikify/SKILL.md) |
-| `workflow-loop` | Native product | [skills/workflow-loop/SKILL.md](https://github.com/wjgoarxiv/litopencode/blob/6495be2ddbe9fab3271d92380951476fef80d56a/skills/workflow-loop/SKILL.md) |
+| `agent-roster` | Native product | [skills/agent-roster/SKILL.md](https://github.com/wjgoarxiv/litopencode/blob/78aa3e59a3587670db1e49e927218e3291908bb0/skills/agent-roster/SKILL.md) |
+| `autoconference` | Native product | [skills/autoconference/SKILL.md](https://github.com/wjgoarxiv/litopencode/blob/78aa3e59a3587670db1e49e927218e3291908bb0/skills/autoconference/SKILL.md) |
+| `autoresearch` | Native product | [skills/autoresearch/SKILL.md](https://github.com/wjgoarxiv/litopencode/blob/78aa3e59a3587670db1e49e927218e3291908bb0/skills/autoresearch/SKILL.md) |
+| `browser-drive` | Native product | [skills/browser-drive/SKILL.md](https://github.com/wjgoarxiv/litopencode/blob/78aa3e59a3587670db1e49e927218e3291908bb0/skills/browser-drive/SKILL.md) |
+| `comment-checker` | Native product | [skills/comment-checker/SKILL.md](https://github.com/wjgoarxiv/litopencode/blob/78aa3e59a3587670db1e49e927218e3291908bb0/skills/comment-checker/SKILL.md) |
+| `debugging` | Native product | [skills/debugging/SKILL.md](https://github.com/wjgoarxiv/litopencode/blob/78aa3e59a3587670db1e49e927218e3291908bb0/skills/debugging/SKILL.md) |
+| `deep-interview` | Native product | [skills/deep-interview/SKILL.md](https://github.com/wjgoarxiv/litopencode/blob/78aa3e59a3587670db1e49e927218e3291908bb0/skills/deep-interview/SKILL.md) |
+| `doctor-installer` | Native product | [skills/doctor-installer/SKILL.md](https://github.com/wjgoarxiv/litopencode/blob/78aa3e59a3587670db1e49e927218e3291908bb0/skills/doctor-installer/SKILL.md) |
+| `frontend-ui-ux` | Pointer to the `design` extension | [skills/frontend-ui-ux/SKILL.md](https://github.com/wjgoarxiv/litopencode/blob/78aa3e59a3587670db1e49e927218e3291908bb0/skills/frontend-ui-ux/SKILL.md) |
+| `lit-adhd` | Native product | [skills/lit-adhd/SKILL.md](https://github.com/wjgoarxiv/litopencode/blob/78aa3e59a3587670db1e49e927218e3291908bb0/skills/lit-adhd/SKILL.md) |
+| `lit-brainstorm` | Native product | [skills/lit-brainstorm/SKILL.md](https://github.com/wjgoarxiv/litopencode/blob/78aa3e59a3587670db1e49e927218e3291908bb0/skills/lit-brainstorm/SKILL.md) |
+| `lit-burnoff-file` | Native product | [skills/lit-burnoff-file/SKILL.md](https://github.com/wjgoarxiv/litopencode/blob/78aa3e59a3587670db1e49e927218e3291908bb0/skills/lit-burnoff-file/SKILL.md) |
+| `lit-burnoff` | Native product | [skills/lit-burnoff/SKILL.md](https://github.com/wjgoarxiv/litopencode/blob/78aa3e59a3587670db1e49e927218e3291908bb0/skills/lit-burnoff/SKILL.md) |
+| `lit-code` | Native product | [skills/lit-code/SKILL.md](https://github.com/wjgoarxiv/litopencode/blob/78aa3e59a3587670db1e49e927218e3291908bb0/skills/lit-code/SKILL.md) |
+| `lit-commit` | Native product | [skills/lit-commit/SKILL.md](https://github.com/wjgoarxiv/litopencode/blob/78aa3e59a3587670db1e49e927218e3291908bb0/skills/lit-commit/SKILL.md) |
+| `lit-comprehend` | Native product | [skills/lit-comprehend/SKILL.md](https://github.com/wjgoarxiv/litopencode/blob/78aa3e59a3587670db1e49e927218e3291908bb0/skills/lit-comprehend/SKILL.md) |
+| `lit-crucible` | Native product | [skills/lit-crucible/SKILL.md](https://github.com/wjgoarxiv/litopencode/blob/78aa3e59a3587670db1e49e927218e3291908bb0/skills/lit-crucible/SKILL.md) |
+| `lit-diagram-drawer` | Pointer to the `figures` extension | [skills/lit-diagram-drawer/SKILL.md](https://github.com/wjgoarxiv/litopencode/blob/78aa3e59a3587670db1e49e927218e3291908bb0/skills/lit-diagram-drawer/SKILL.md) |
+| `lit-docx` | Pointer to the `documents` extension | [skills/lit-docx/SKILL.md](https://github.com/wjgoarxiv/litopencode/blob/78aa3e59a3587670db1e49e927218e3291908bb0/skills/lit-docx/SKILL.md) |
+| `lit-fetch` | Native product | [skills/lit-fetch/SKILL.md](https://github.com/wjgoarxiv/litopencode/blob/78aa3e59a3587670db1e49e927218e3291908bb0/skills/lit-fetch/SKILL.md) |
+| `lit-handoff` | Native product | [skills/lit-handoff/SKILL.md](https://github.com/wjgoarxiv/litopencode/blob/78aa3e59a3587670db1e49e927218e3291908bb0/skills/lit-handoff/SKILL.md) |
+| `lit-hijack` | Native product | [skills/lit-hijack/SKILL.md](https://github.com/wjgoarxiv/litopencode/blob/78aa3e59a3587670db1e49e927218e3291908bb0/skills/lit-hijack/SKILL.md) |
+| `lit-humanizer` | Native product | [skills/lit-humanizer/SKILL.md](https://github.com/wjgoarxiv/litopencode/blob/78aa3e59a3587670db1e49e927218e3291908bb0/skills/lit-humanizer/SKILL.md) |
+| `lit-init` | Native product | [skills/lit-init/SKILL.md](https://github.com/wjgoarxiv/litopencode/blob/78aa3e59a3587670db1e49e927218e3291908bb0/skills/lit-init/SKILL.md) |
+| `lit-plan` | Native product | [skills/lit-plan/SKILL.md](https://github.com/wjgoarxiv/litopencode/blob/78aa3e59a3587670db1e49e927218e3291908bb0/skills/lit-plan/SKILL.md) |
+| `lit-pptx` | Pointer to the `decks` extension | [skills/lit-pptx/SKILL.md](https://github.com/wjgoarxiv/litopencode/blob/78aa3e59a3587670db1e49e927218e3291908bb0/skills/lit-pptx/SKILL.md) |
+| `lit-schematic` | Pointer to the `figures` extension | [skills/lit-schematic/SKILL.md](https://github.com/wjgoarxiv/litopencode/blob/78aa3e59a3587670db1e49e927218e3291908bb0/skills/lit-schematic/SKILL.md) |
+| `lit-scientific-visualization` | Pointer to the `figures` extension | [skills/lit-scientific-visualization/SKILL.md](https://github.com/wjgoarxiv/litopencode/blob/78aa3e59a3587670db1e49e927218e3291908bb0/skills/lit-scientific-visualization/SKILL.md) |
+| `lit-team` | Native product | [skills/lit-team/SKILL.md](https://github.com/wjgoarxiv/litopencode/blob/78aa3e59a3587670db1e49e927218e3291908bb0/skills/lit-team/SKILL.md) |
+| `lit-typographic-motion` | Pointer to the `video-covers` extension | [skills/lit-typographic-motion/SKILL.md](https://github.com/wjgoarxiv/litopencode/blob/78aa3e59a3587670db1e49e927218e3291908bb0/skills/lit-typographic-motion/SKILL.md) |
+| `lit-xlsx` | Pointer to the `sheets` extension | [skills/lit-xlsx/SKILL.md](https://github.com/wjgoarxiv/litopencode/blob/78aa3e59a3587670db1e49e927218e3291908bb0/skills/lit-xlsx/SKILL.md) |
+| `litgoal` | Native product | [skills/litgoal/SKILL.md](https://github.com/wjgoarxiv/litopencode/blob/78aa3e59a3587670db1e49e927218e3291908bb0/skills/litgoal/SKILL.md) |
+| `litresearch` | Native product | [skills/litresearch/SKILL.md](https://github.com/wjgoarxiv/litopencode/blob/78aa3e59a3587670db1e49e927218e3291908bb0/skills/litresearch/SKILL.md) |
+| `litwork` | Native product | [skills/litwork/SKILL.md](https://github.com/wjgoarxiv/litopencode/blob/78aa3e59a3587670db1e49e927218e3291908bb0/skills/litwork/SKILL.md) |
+| `lsp-setup` | Native product | [skills/lsp-setup/SKILL.md](https://github.com/wjgoarxiv/litopencode/blob/78aa3e59a3587670db1e49e927218e3291908bb0/skills/lsp-setup/SKILL.md) |
+| `lsp` | Native product | [skills/lsp/SKILL.md](https://github.com/wjgoarxiv/litopencode/blob/78aa3e59a3587670db1e49e927218e3291908bb0/skills/lsp/SKILL.md) |
+| `native-goal-verdict` | Native product | [skills/native-goal-verdict/SKILL.md](https://github.com/wjgoarxiv/litopencode/blob/78aa3e59a3587670db1e49e927218e3291908bb0/skills/native-goal-verdict/SKILL.md) |
+| `readme-studio` | Pointer to the `video-covers` extension | [skills/readme-studio/SKILL.md](https://github.com/wjgoarxiv/litopencode/blob/78aa3e59a3587670db1e49e927218e3291908bb0/skills/readme-studio/SKILL.md) |
+| `refactor` | Native product | [skills/refactor/SKILL.md](https://github.com/wjgoarxiv/litopencode/blob/78aa3e59a3587670db1e49e927218e3291908bb0/skills/refactor/SKILL.md) |
+| `reference-benchmark-claims` | Native product | [skills/reference-benchmark-claims/SKILL.md](https://github.com/wjgoarxiv/litopencode/blob/78aa3e59a3587670db1e49e927218e3291908bb0/skills/reference-benchmark-claims/SKILL.md) |
+| `release-guardrails` | Native product | [skills/release-guardrails/SKILL.md](https://github.com/wjgoarxiv/litopencode/blob/78aa3e59a3587670db1e49e927218e3291908bb0/skills/release-guardrails/SKILL.md) |
+| `review-work` | Native product | [skills/review-work/SKILL.md](https://github.com/wjgoarxiv/litopencode/blob/78aa3e59a3587670db1e49e927218e3291908bb0/skills/review-work/SKILL.md) |
+| `rules` | Native product | [skills/rules/SKILL.md](https://github.com/wjgoarxiv/litopencode/blob/78aa3e59a3587670db1e49e927218e3291908bb0/skills/rules/SKILL.md) |
+| `search-workflow-ideas` | Native product | [skills/search-workflow-ideas/SKILL.md](https://github.com/wjgoarxiv/litopencode/blob/78aa3e59a3587670db1e49e927218e3291908bb0/skills/search-workflow-ideas/SKILL.md) |
+| `start-work` | Native product | [skills/start-work/SKILL.md](https://github.com/wjgoarxiv/litopencode/blob/78aa3e59a3587670db1e49e927218e3291908bb0/skills/start-work/SKILL.md) |
+| `structural-search` | Native product | [skills/structural-search/SKILL.md](https://github.com/wjgoarxiv/litopencode/blob/78aa3e59a3587670db1e49e927218e3291908bb0/skills/structural-search/SKILL.md) |
+| `tool-guards` | Native product | [skills/tool-guards/SKILL.md](https://github.com/wjgoarxiv/litopencode/blob/78aa3e59a3587670db1e49e927218e3291908bb0/skills/tool-guards/SKILL.md) |
+| `ultra-brainstorm` | Native product | [skills/ultra-brainstorm/SKILL.md](https://github.com/wjgoarxiv/litopencode/blob/78aa3e59a3587670db1e49e927218e3291908bb0/skills/ultra-brainstorm/SKILL.md) |
+| `visual-qa` | Pointer to the `design` extension | [skills/visual-qa/SKILL.md](https://github.com/wjgoarxiv/litopencode/blob/78aa3e59a3587670db1e49e927218e3291908bb0/skills/visual-qa/SKILL.md) |
+| `wikify` | Native product | [skills/wikify/SKILL.md](https://github.com/wjgoarxiv/litopencode/blob/78aa3e59a3587670db1e49e927218e3291908bb0/skills/wikify/SKILL.md) |
+| `workflow-loop` | Native product | [skills/workflow-loop/SKILL.md](https://github.com/wjgoarxiv/litopencode/blob/78aa3e59a3587670db1e49e927218e3291908bb0/skills/workflow-loop/SKILL.md) |
 
 Supporting documents, preserved as inventory rather than independent routes:
 
-- [test/fixtures/retired-lit-korean/SKILL.md](https://github.com/wjgoarxiv/litopencode/blob/6495be2ddbe9fab3271d92380951476fef80d56a/test/fixtures/retired-lit-korean/SKILL.md) — test-fixture
-- [vendor/handoff/SKILL.md](https://github.com/wjgoarxiv/litopencode/blob/6495be2ddbe9fab3271d92380951476fef80d56a/vendor/handoff/SKILL.md) — vendor-reference
+- [test/fixtures/retired-lit-korean/SKILL.md](https://github.com/wjgoarxiv/litopencode/blob/78aa3e59a3587670db1e49e927218e3291908bb0/test/fixtures/retired-lit-korean/SKILL.md) — test-fixture
+- [vendor/handoff/SKILL.md](https://github.com/wjgoarxiv/litopencode/blob/78aa3e59a3587670db1e49e927218e3291908bb0/vendor/handoff/SKILL.md) — vendor-reference
 
 ### Grok Build — 1.1.29
 

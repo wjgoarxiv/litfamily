@@ -30,7 +30,7 @@
 | --- | --- |
 | LitClaude | Node.js와 Claude Code<br /><sub>[1.1.29](https://github.com/wjgoarxiv/litclaude/blob/67b5ee5870d80a62c39fd75ce66f066d39922e96/README.md?plain=1#L13) · 2027-01-01</sub> |
 | LitCodex | Node.js 22 이상<br /><sub>[1.1.33](https://github.com/wjgoarxiv/litcodex/blob/13a04a9e315eed0dbda92af17df52363afbcc550/README.md?plain=1#L16) · 2027-01-01</sub> |
-| LitOpenCode | Node.js 18 이상, OpenCode 1.18.29 이상 또는 OpenCode 2<br /><sub>[1.1.29](https://github.com/wjgoarxiv/litopencode/blob/6495be2ddbe9fab3271d92380951476fef80d56a/package.json#L29-L30) · 2027-01-01</sub> |
+| LitOpenCode | Node.js 18 이상, OpenCode 1.18.29 이상 또는 OpenCode 2<br /><sub>[1.1.30](https://github.com/wjgoarxiv/litopencode/blob/78aa3e59a3587670db1e49e927218e3291908bb0/package.json#L29-L30) · 2027-01-01</sub> |
 | LitHermes | Node.js 18 이상, Hermes Agent 0.21.3 이상<br /><sub>[1.1.30](https://github.com/wjgoarxiv/lithermes/blob/b05c53069776a3532b63d546dd6454d2b5d84fcd/README.md?plain=1#L15) · 2027-01-01</sub> |
 | LitGrok | Node.js 18 이상, Git 루트가 있는 프로젝트<br /><sub>[1.1.29](https://github.com/wjgoarxiv/litgrok/blob/416278d57e63c6be7dec2725e286786dc6da7b50/package.json#L22) · 2027-01-01</sub> |
 | LitMuse | Node.js 20 이상<br /><sub>[1.1.26](https://github.com/wjgoarxiv/litmuse/blob/4c263a072f85854797c2628987690f45856ea3a9/README.md?plain=1#L13) · 2027-01-01</sub> |
@@ -43,7 +43,7 @@
 | --- | --- |
 | LitClaude | Claude Code를 종료했다가 다시 시작합니다<br /><sub>[1.1.29](https://github.com/wjgoarxiv/litclaude/blob/67b5ee5870d80a62c39fd75ce66f066d39922e96/README.md?plain=1#L24) · 2027-01-01</sub> |
 | LitCodex | Codex를 다시 시작하고 훅을 허용합니다. 그 전에는 `lit`을 입력해도 아무 일도 일어나지 않습니다<br /><sub>[1.1.33](https://github.com/wjgoarxiv/litcodex/blob/13a04a9e315eed0dbda92af17df52363afbcc550/README.md?plain=1#L30-L31) · 2027-01-01</sub> |
-| LitOpenCode | OpenCode를 다시 시작합니다. `lit-loop`로 열립니다<br /><sub>[1.1.29](https://github.com/wjgoarxiv/litopencode/blob/6495be2ddbe9fab3271d92380951476fef80d56a/src/agents/registry.ts#L405) · 2027-01-01</sub> |
+| LitOpenCode | OpenCode를 다시 시작합니다. `lit-loop`로 열립니다<br /><sub>[1.1.30](https://github.com/wjgoarxiv/litopencode/blob/78aa3e59a3587670db1e49e927218e3291908bb0/src/agents/registry.ts#L405) · 2027-01-01</sub> |
 | LitHermes | Hermes CLI와 실행 중인 게이트웨이를 다시 시작합니다<br /><sub>[1.1.30](https://github.com/wjgoarxiv/lithermes/blob/b05c53069776a3532b63d546dd6454d2b5d84fcd/README.md?plain=1#L23) · 2027-01-01</sub> |
 | LitGrok | Git 루트에서 Grok Build를 다시 시작하고 `/hooks-trust`에서 훅을 허용합니다. 그 전에는 스킬만 쓸 수 있고 훅은 동작하지 않습니다<br /><sub>[1.1.29](https://github.com/wjgoarxiv/litgrok/blob/416278d57e63c6be7dec2725e286786dc6da7b50/README.md?plain=1#L23-L30) · 2027-01-01</sub> |
 | LitMuse | 설치 중에 Approvals를 물으면 `y`를 누릅니다. Enter는 "아니요"입니다. 그다음 Muse를 다시 시작합니다. 업데이트한 뒤에는 Muse가 에이전트를 다시 허용할지 묻습니다<br /><sub>[1.1.26](https://github.com/wjgoarxiv/litmuse/blob/4c263a072f85854797c2628987690f45856ea3a9/README.md?plain=1#L20-L32) · 2027-01-01</sub> |
@@ -58,7 +58,7 @@
 | --- | --- |
 | LitClaude | 네<br /><sub>[1.1.29](https://github.com/wjgoarxiv/litclaude/blob/67b5ee5870d80a62c39fd75ce66f066d39922e96/plugins/litclaude/lib/start-work-zero-touch.mjs#L24-L31) · 2027-01-01</sub> |
 | LitCodex | 네. 훅을 허용한 뒤부터입니다<br /><sub>[1.1.33](https://github.com/wjgoarxiv/litcodex/blob/13a04a9e315eed0dbda92af17df52363afbcc550/plugins/litcodex/components/start-work-continuation/src/autonomy.ts#L20-L36) · 2027-01-01</sub> |
-| LitOpenCode | 네<br /><sub>[1.1.29](https://github.com/wjgoarxiv/litopencode/blob/6495be2ddbe9fab3271d92380951476fef80d56a/src/autopilot-zero-touch.ts#L23-L36) · 2027-01-01</sub> |
+| LitOpenCode | 네<br /><sub>[1.1.30](https://github.com/wjgoarxiv/litopencode/blob/78aa3e59a3587670db1e49e927218e3291908bb0/src/autopilot-zero-touch.ts#L23-L36) · 2027-01-01</sub> |
 | LitHermes | 네. 한 차례 답이 끝날 때 작업이 멈추면 다음 메시지를 보낼 때 이어집니다<br /><sub>[1.1.30](https://github.com/wjgoarxiv/lithermes/blob/b05c53069776a3532b63d546dd6454d2b5d84fcd/README.md?plain=1#L97) · 2027-01-01</sub> |
 | LitGrok | 네. 훅을 허용한 뒤부터입니다<br /><sub>[1.1.29](https://github.com/wjgoarxiv/litgrok/blob/416278d57e63c6be7dec2725e286786dc6da7b50/.grok/hooks/start-work-zero-touch.mjs#L30-L39) · 2027-01-01</sub> |
 | LitMuse | 네. 훅을 허용한 뒤부터입니다<br /><sub>[1.1.26](https://github.com/wjgoarxiv/litmuse/blob/4c263a072f85854797c2628987690f45856ea3a9/plugin/hooks/lib/zero-touch.mjs#L57-L59) · 2027-01-01</sub> |
@@ -71,7 +71,7 @@
 | --- | --- |
 | LitClaude | 막고 보고서에 적습니다<br /><sub>[1.1.29](https://github.com/wjgoarxiv/litclaude/blob/67b5ee5870d80a62c39fd75ce66f066d39922e96/plugins/litclaude/lib/start-work-lifecycle.mjs#L3798) · 2027-01-01</sub> |
 | LitCodex | 훅을 허용했다면 막고 보고서에 적습니다<br /><sub>[1.1.33](https://github.com/wjgoarxiv/litcodex/blob/13a04a9e315eed0dbda92af17df52363afbcc550/plugins/litcodex/components/start-work-continuation/src/pre-tool-hook.ts#L301-L310) · 2027-01-01</sub> |
-| LitOpenCode | 막고 보고서에 적습니다<br /><sub>[1.1.29](https://github.com/wjgoarxiv/litopencode/blob/6495be2ddbe9fab3271d92380951476fef80d56a/src/autopilot-hooks.ts#L130-L143) · 2027-01-01</sub> |
+| LitOpenCode | 막고 보고서에 적습니다<br /><sub>[1.1.30](https://github.com/wjgoarxiv/litopencode/blob/78aa3e59a3587670db1e49e927218e3291908bb0/src/autopilot-hooks.ts#L130-L143) · 2027-01-01</sub> |
 | LitHermes | 막고 보고서에 적습니다<br /><sub>[1.1.30](https://github.com/wjgoarxiv/lithermes/blob/b05c53069776a3532b63d546dd6454d2b5d84fcd/packages/lithermes-installer/assets/lithermes-plugin/autopilot.py#L1644-L1658) · 2027-01-01</sub> |
 | LitGrok | 훅을 허용했다면 막고 보고서에 적습니다<br /><sub>[1.1.29](https://github.com/wjgoarxiv/litgrok/blob/416278d57e63c6be7dec2725e286786dc6da7b50/.grok/hooks/pre-tool-use.mjs#L40-L67) · 2027-01-01</sub> |
 | LitMuse | 훅을 허용했다면 막고 보고서에 적습니다<br /><sub>[1.1.26](https://github.com/wjgoarxiv/litmuse/blob/4c263a072f85854797c2628987690f45856ea3a9/plugin/hooks/pre-tool-use.mjs#L160-L180) · 2027-01-01</sub> |
@@ -86,7 +86,7 @@
 | --- | --- |
 | LitClaude | `litclaude-ai start-work restore <id>`<br /><sub>[1.1.29](https://github.com/wjgoarxiv/litclaude/blob/67b5ee5870d80a62c39fd75ce66f066d39922e96/docs/reference.md?plain=1#L651) · 2027-01-01</sub> |
 | LitCodex | 보고서에 나온 `node … restore <id>` 명령을 붙여 넣습니다<br /><sub>[1.1.33](https://github.com/wjgoarxiv/litcodex/blob/13a04a9e315eed0dbda92af17df52363afbcc550/plugins/litcodex/components/start-work-continuation/src/zero-touch.ts#L435) · 2027-01-01</sub> |
-| LitOpenCode | `litopencode start-work restore <id>`<br /><sub>[1.1.29](https://github.com/wjgoarxiv/litopencode/blob/6495be2ddbe9fab3271d92380951476fef80d56a/docs/guide.md?plain=1#L358) · 2027-01-01</sub> |
+| LitOpenCode | `litopencode start-work restore <id>`<br /><sub>[1.1.30](https://github.com/wjgoarxiv/litopencode/blob/78aa3e59a3587670db1e49e927218e3291908bb0/docs/guide.md?plain=1#L358) · 2027-01-01</sub> |
 | LitHermes | `hermes lithermes restore <id>`<br /><sub>[1.1.30](https://github.com/wjgoarxiv/lithermes/blob/b05c53069776a3532b63d546dd6454d2b5d84fcd/docs/reference.md?plain=1#L111) · 2027-01-01</sub> |
 | LitGrok | `litgrok start-work restore <id>`<br /><sub>[1.1.29](https://github.com/wjgoarxiv/litgrok/blob/416278d57e63c6be7dec2725e286786dc6da7b50/docs/guide.md?plain=1#L254) · 2027-01-01</sub> |
 | LitMuse | 보고서에 나온 `npx … restore <id>` 명령을 붙여 넣습니다<br /><sub>[1.1.26](https://github.com/wjgoarxiv/litmuse/blob/4c263a072f85854797c2628987690f45856ea3a9/docs/reference.md?plain=1#L442) · 2027-01-01</sub> |
@@ -101,7 +101,7 @@
 | --- | --- |
 | LitClaude | 비율을 정하면 씁니다. Claude Code가 대화를 줄이기 직전의 짧은 저장은 늘 켜져 있습니다<br /><sub>[1.1.29](https://github.com/wjgoarxiv/litclaude/blob/67b5ee5870d80a62c39fd75ce66f066d39922e96/docs/reference.md?plain=1#L571-L576) · 2027-01-01</sub> |
 | LitCodex | 네, 40%에서 씁니다. 그다음 `/compact`는 직접 실행합니다<br /><sub>[1.1.33](https://github.com/wjgoarxiv/litcodex/blob/13a04a9e315eed0dbda92af17df52363afbcc550/docs/auto-handoff.md?plain=1#L9) · 2027-01-01</sub> |
-| LitOpenCode | 네, 40%에서 씁니다. 대화를 줄이고 메모를 다시 불러오는 일까지 합니다<br /><sub>[1.1.29](https://github.com/wjgoarxiv/litopencode/blob/6495be2ddbe9fab3271d92380951476fef80d56a/README.md?plain=1#L78) · 2027-01-01</sub> |
+| LitOpenCode | 네, 40%에서 씁니다. 대화를 줄이고 메모를 다시 불러오는 일까지 합니다<br /><sub>[1.1.30](https://github.com/wjgoarxiv/litopencode/blob/78aa3e59a3587670db1e49e927218e3291908bb0/README.md?plain=1#L78) · 2027-01-01</sub> |
 | LitHermes | 비율을 정하면 씁니다<br /><sub>[1.1.30](https://github.com/wjgoarxiv/lithermes/blob/b05c53069776a3532b63d546dd6454d2b5d84fcd/docs/automatic-handoff.md?plain=1#L5) · 2027-01-01</sub> |
 | LitGrok | 비율을 정하고 상태 표시줄을 켜면 씁니다<br /><sub>[1.1.29](https://github.com/wjgoarxiv/litgrok/blob/416278d57e63c6be7dec2725e286786dc6da7b50/docs/guide.md?plain=1#L678) · 2027-01-01</sub> |
 | LitMuse | 비율을 정하면 씁니다<br /><sub>[1.1.26](https://github.com/wjgoarxiv/litmuse/blob/4c263a072f85854797c2628987690f45856ea3a9/plugin/hooks/lib/auto-handoff.mjs#L1-L6) · 2027-01-01</sub> |
@@ -114,7 +114,7 @@
 | --- | --- |
 | LitClaude | 프롬프트 옆. 처음부터 켜져 있습니다<br /><sub>[1.1.29](https://github.com/wjgoarxiv/litclaude/blob/67b5ee5870d80a62c39fd75ce66f066d39922e96/README.md?plain=1#L174-L175) · 2027-01-01</sub> |
 | LitCodex | `litcodex hud`로 여는 별도 창. `litcodex sunset on`을 쓰면 Codex 맨 아래에 작은 카드가 나옵니다<br /><sub>[1.1.33](https://github.com/wjgoarxiv/litcodex/blob/13a04a9e315eed0dbda92af17df52363afbcc550/README.md?plain=1#L176-L180) · 2027-01-01</sub> |
-| LitOpenCode | 프롬프트 아래. 처음부터 켜져 있습니다<br /><sub>[1.1.29](https://github.com/wjgoarxiv/litopencode/blob/6495be2ddbe9fab3271d92380951476fef80d56a/docs/guide.md?plain=1#L275) · 2027-01-01</sub> |
+| LitOpenCode | 프롬프트 아래. 처음부터 켜져 있습니다<br /><sub>[1.1.30](https://github.com/wjgoarxiv/litopencode/blob/78aa3e59a3587670db1e49e927218e3291908bb0/docs/guide.md?plain=1#L275) · 2027-01-01</sub> |
 | LitHermes | `hermes --tui`에서 목표가 열려 있는 동안 프롬프트 아래. 기본 CLI에서는 답 안에 출력합니다<br /><sub>[1.1.30](https://github.com/wjgoarxiv/lithermes/blob/b05c53069776a3532b63d546dd6454d2b5d84fcd/README.md?plain=1#L113) · 2027-01-01</sub> |
 | LitGrok | `install --user --status-line`으로 설치하면 화면 맨 아래<br /><sub>[1.1.29](https://github.com/wjgoarxiv/litgrok/blob/416278d57e63c6be7dec2725e286786dc6da7b50/docs/guide.md?plain=1#L443) · 2027-01-01</sub> |
 | LitMuse | `status --card --watch`로 여는 별도 창<br /><sub>[1.1.26](https://github.com/wjgoarxiv/litmuse/blob/4c263a072f85854797c2628987690f45856ea3a9/README.md?plain=1#L187) · 2027-01-01</sub> |
@@ -129,7 +129,7 @@
 | --- | --- |
 | LitClaude | 전용 도우미 11개<br /><sub>[1.1.29](https://github.com/wjgoarxiv/litclaude/tree/67b5ee5870d80a62c39fd75ce66f066d39922e96/plugins/litclaude/agents) · 2027-01-01</sub> |
 | LitCodex | 전용 도우미 13개<br /><sub>[1.1.33](https://github.com/wjgoarxiv/litcodex/tree/13a04a9e315eed0dbda92af17df52363afbcc550/plugins/litcodex/components/lit-loop/agents) · 2027-01-01</sub> |
-| LitOpenCode | Lit Forge, Lit Prover 같은 전용 도우미<br /><sub>[1.1.29](https://github.com/wjgoarxiv/litopencode/blob/6495be2ddbe9fab3271d92380951476fef80d56a/src/agents/specialists.ts#L183-L447) · 2027-01-01</sub> |
+| LitOpenCode | Lit Forge, Lit Prover 같은 전용 도우미<br /><sub>[1.1.30](https://github.com/wjgoarxiv/litopencode/blob/78aa3e59a3587670db1e49e927218e3291908bb0/src/agents/specialists.ts#L183-L447) · 2027-01-01</sub> |
 | LitHermes | Hermes의 도우미. LitHermes가 일을 나눠 맡깁니다<br /><sub>[1.1.30](https://github.com/wjgoarxiv/lithermes/blob/b05c53069776a3532b63d546dd6454d2b5d84fcd/docs/reference.md?plain=1#L208) · 2027-01-01</sub> |
 | LitGrok | 전용 도우미 11개<br /><sub>[1.1.29](https://github.com/wjgoarxiv/litgrok/tree/416278d57e63c6be7dec2725e286786dc6da7b50/.grok/agents) · 2027-01-01</sub> |
 | LitMuse | 전용 도우미 11개. 허용한 뒤부터 쓸 수 있습니다<br /><sub>[1.1.26](https://github.com/wjgoarxiv/litmuse/tree/4c263a072f85854797c2628987690f45856ea3a9/plugin/agents) · 2027-01-01</sub> |
@@ -181,7 +181,7 @@ LitClaude는 두 경로 가운데 하나만 골라 계속 쓰세요. 그래야 �
 | --- | --- |
 | LitClaude | `handoff`<br /><sub>[1.1.29](https://github.com/wjgoarxiv/litclaude/blob/67b5ee5870d80a62c39fd75ce66f066d39922e96/README.md?plain=1#L131) · 2027-01-01</sub> |
 | LitCodex | `handoff`<br /><sub>[1.1.33](https://github.com/wjgoarxiv/litcodex/blob/13a04a9e315eed0dbda92af17df52363afbcc550/README.md?plain=1#L162) · 2027-01-01</sub> |
-| LitOpenCode | `handoff` 또는 `/lit-handoff`<br /><sub>[1.1.29](https://github.com/wjgoarxiv/litopencode/blob/6495be2ddbe9fab3271d92380951476fef80d56a/README.md?plain=1#L104) · 2027-01-01</sub> |
+| LitOpenCode | `handoff` 또는 `/lit-handoff`<br /><sub>[1.1.30](https://github.com/wjgoarxiv/litopencode/blob/78aa3e59a3587670db1e49e927218e3291908bb0/README.md?plain=1#L104) · 2027-01-01</sub> |
 | LitHermes | `handoff` 또는 `/lit-handoff`<br /><sub>[1.1.30](https://github.com/wjgoarxiv/lithermes/blob/b05c53069776a3532b63d546dd6454d2b5d84fcd/README.md?plain=1#L80) · 2027-01-01</sub> |
 | LitGrok | `handoff`<br /><sub>[1.1.29](https://github.com/wjgoarxiv/litgrok/blob/416278d57e63c6be7dec2725e286786dc6da7b50/README.md?plain=1#L158) · 2027-01-01</sub> |
 | LitMuse | `lit handoff`<br /><sub>[1.1.26](https://github.com/wjgoarxiv/litmuse/blob/4c263a072f85854797c2628987690f45856ea3a9/README.md?plain=1#L116) · 2027-01-01</sub> |

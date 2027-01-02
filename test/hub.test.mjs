@@ -51,8 +51,8 @@ test('the hub binds the 2026-12-28 and 2026-12-29 public release commits', async
     "name": "LitCodex"
   },
   "opencode": {
-    "version": "1.1.29",
-    "sourceCommit": "6495be2ddbe9fab3271d92380951476fef80d56a",
+    "version": "1.1.30",
+    "sourceCommit": "78aa3e59a3587670db1e49e927218e3291908bb0",
     "repository": "https://github.com/wjgoarxiv/litopencode",
     "name": "LitOpenCode"
   },
@@ -260,8 +260,8 @@ test('new member installation and native registration remain host-specific', asy
 });
 
 test('the catalog pins the 2026-12-28 and 2026-12-29 releases and the brand gallery installs the same ones', async () => {
-  const catalogued = { claude: '1.1.29', hermes: '1.1.30', codex: '1.1.33', opencode: '1.1.29', grok: '1.1.29', muse: '1.1.26', gravity: '1.1.30', pi: '0.1.12' };
-  const current = { claude: '1.1.29', hermes: '1.1.30', codex: '1.1.33', opencode: '1.1.29', grok: '1.1.29', muse: '1.1.26', gravity: '1.1.30', pi: '0.1.12' };
+  const catalogued = { claude: '1.1.29', hermes: '1.1.30', codex: '1.1.33', opencode: '1.1.30', grok: '1.1.29', muse: '1.1.26', gravity: '1.1.30', pi: '0.1.12' };
+  const current = { claude: '1.1.29', hermes: '1.1.30', codex: '1.1.33', opencode: '1.1.30', grok: '1.1.29', muse: '1.1.26', gravity: '1.1.30', pi: '0.1.12' };
   const inventory = JSON.parse(await readFile(new URL('../docs/skill-inventory.json', import.meta.url), 'utf8'));
   assert.equal(inventory.state, 'released');
   for (const product of inventory.products) {

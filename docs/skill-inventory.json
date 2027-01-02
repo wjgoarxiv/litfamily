@@ -42,14 +42,14 @@
     {
       "id": "opencode",
       "host": "OpenCode",
-      "version": "1.1.29",
+      "version": "1.1.30",
       "repository": "https://github.com/wjgoarxiv/litopencode",
-      "sourceCommit": "6495be2ddbe9fab3271d92380951476fef80d56a",
+      "sourceCommit": "78aa3e59a3587670db1e49e927218e3291908bb0",
       "licensePath": "licenses/opencode-MIT.txt",
       "licenseSha256": "08e82b8955dcb59f169176aac3871c51a96cf63e2a7529f6f7de8854c8a36906",
       "licenseBytes": 1081,
       "sourceHistory": "curated-public",
-      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/tree/6495be2ddbe9fab3271d92380951476fef80d56a"
+      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/tree/78aa3e59a3587670db1e49e927218e3291908bb0"
     },
     {
       "id": "grok",
@@ -5430,7 +5430,7 @@
     {
       "product": "opencode",
       "host": "OpenCode",
-      "version": "1.1.29",
+      "version": "1.1.30",
       "id": "agent-roster",
       "path": "skills/agent-roster/SKILL.md",
       "role": "native-entry",
@@ -5457,12 +5457,12 @@
           "text": "  - \"OpenCode config hook\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/6495be2ddbe9fab3271d92380951476fef80d56a/skills/agent-roster/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/78aa3e59a3587670db1e49e927218e3291908bb0/skills/agent-roster/SKILL.md"
     },
     {
       "product": "opencode",
       "host": "OpenCode",
-      "version": "1.1.29",
+      "version": "1.1.30",
       "id": "autoconference",
       "path": "skills/autoconference/SKILL.md",
       "role": "native-entry",
@@ -5489,12 +5489,12 @@
           "text": "This file is static documentation for LitOpenCode. Do not execute commands from this file automatically."
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/6495be2ddbe9fab3271d92380951476fef80d56a/skills/autoconference/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/78aa3e59a3587670db1e49e927218e3291908bb0/skills/autoconference/SKILL.md"
     },
     {
       "product": "opencode",
       "host": "OpenCode",
-      "version": "1.1.29",
+      "version": "1.1.30",
       "id": "autoresearch",
       "path": "skills/autoresearch/SKILL.md",
       "role": "native-entry",
@@ -5521,12 +5521,12 @@
           "text": "not grant tools. The current OpenCode agent, config, and approved lifecycle remain authoritative."
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/6495be2ddbe9fab3271d92380951476fef80d56a/skills/autoresearch/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/78aa3e59a3587670db1e49e927218e3291908bb0/skills/autoresearch/SKILL.md"
     },
     {
       "product": "opencode",
       "host": "OpenCode",
-      "version": "1.1.29",
+      "version": "1.1.30",
       "id": "browser-drive",
       "path": "skills/browser-drive/SKILL.md",
       "role": "native-entry",
@@ -5553,12 +5553,12 @@
           "text": "  - \"LitOpenCode visible static skills corpus\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/6495be2ddbe9fab3271d92380951476fef80d56a/skills/browser-drive/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/78aa3e59a3587670db1e49e927218e3291908bb0/skills/browser-drive/SKILL.md"
     },
     {
       "product": "opencode",
       "host": "OpenCode",
-      "version": "1.1.29",
+      "version": "1.1.30",
       "id": "comment-checker",
       "path": "skills/comment-checker/SKILL.md",
       "role": "native-entry",
@@ -5585,12 +5585,12 @@
           "text": "opencode_surfaces:"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/6495be2ddbe9fab3271d92380951476fef80d56a/skills/comment-checker/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/78aa3e59a3587670db1e49e927218e3291908bb0/skills/comment-checker/SKILL.md"
     },
     {
       "product": "opencode",
       "host": "OpenCode",
-      "version": "1.1.29",
+      "version": "1.1.30",
       "id": "debugging",
       "path": "skills/debugging/SKILL.md",
       "role": "native-entry",
@@ -5617,12 +5617,12 @@
           "text": "  - \"LitOpenCode visible static skills corpus\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/6495be2ddbe9fab3271d92380951476fef80d56a/skills/debugging/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/78aa3e59a3587670db1e49e927218e3291908bb0/skills/debugging/SKILL.md"
     },
     {
       "product": "opencode",
       "host": "OpenCode",
-      "version": "1.1.29",
+      "version": "1.1.30",
       "id": "deep-interview",
       "path": "skills/deep-interview/SKILL.md",
       "role": "native-entry",
@@ -5649,12 +5649,12 @@
           "text": "  - \"LitOpenCode visible static skills corpus\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/6495be2ddbe9fab3271d92380951476fef80d56a/skills/deep-interview/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/78aa3e59a3587670db1e49e927218e3291908bb0/skills/deep-interview/SKILL.md"
     },
     {
       "product": "opencode",
       "host": "OpenCode",
-      "version": "1.1.29",
+      "version": "1.1.30",
       "id": "doctor-installer",
       "path": "skills/doctor-installer/SKILL.md",
       "role": "native-entry",
@@ -5681,12 +5681,12 @@
           "text": "  - \"litopencode CLI doctor command\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/6495be2ddbe9fab3271d92380951476fef80d56a/skills/doctor-installer/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/78aa3e59a3587670db1e49e927218e3291908bb0/skills/doctor-installer/SKILL.md"
     },
     {
       "product": "opencode",
       "host": "OpenCode",
-      "version": "1.1.29",
+      "version": "1.1.30",
       "id": "frontend-ui-ux",
       "path": "skills/frontend-ui-ux/SKILL.md",
       "role": "native-entry",
@@ -5705,12 +5705,12 @@
           "text": "contract_schema_version: litopencode.skill_contract.v1"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/6495be2ddbe9fab3271d92380951476fef80d56a/skills/frontend-ui-ux/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/78aa3e59a3587670db1e49e927218e3291908bb0/skills/frontend-ui-ux/SKILL.md"
     },
     {
       "product": "opencode",
       "host": "OpenCode",
-      "version": "1.1.29",
+      "version": "1.1.30",
       "id": "lit-adhd",
       "path": "skills/lit-adhd/SKILL.md",
       "role": "native-entry",
@@ -5737,12 +5737,12 @@
           "text": "  - \"OpenCode commands /lit-now, /lit-adhd and /lit-rewind\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/6495be2ddbe9fab3271d92380951476fef80d56a/skills/lit-adhd/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/78aa3e59a3587670db1e49e927218e3291908bb0/skills/lit-adhd/SKILL.md"
     },
     {
       "product": "opencode",
       "host": "OpenCode",
-      "version": "1.1.29",
+      "version": "1.1.30",
       "id": "lit-brainstorm",
       "path": "skills/lit-brainstorm/SKILL.md",
       "role": "native-entry",
@@ -5769,12 +5769,12 @@
           "text": "  - \"OpenCode command /lit-brainstorm\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/6495be2ddbe9fab3271d92380951476fef80d56a/skills/lit-brainstorm/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/78aa3e59a3587670db1e49e927218e3291908bb0/skills/lit-brainstorm/SKILL.md"
     },
     {
       "product": "opencode",
       "host": "OpenCode",
-      "version": "1.1.29",
+      "version": "1.1.30",
       "id": "lit-burnoff-file",
       "path": "skills/lit-burnoff-file/SKILL.md",
       "role": "native-entry",
@@ -5801,12 +5801,12 @@
           "text": "opencode_surfaces:"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/6495be2ddbe9fab3271d92380951476fef80d56a/skills/lit-burnoff-file/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/78aa3e59a3587670db1e49e927218e3291908bb0/skills/lit-burnoff-file/SKILL.md"
     },
     {
       "product": "opencode",
       "host": "OpenCode",
-      "version": "1.1.29",
+      "version": "1.1.30",
       "id": "lit-burnoff",
       "path": "skills/lit-burnoff/SKILL.md",
       "role": "native-entry",
@@ -5833,12 +5833,12 @@
           "text": "  - \"LitOpenCode visible static skills corpus\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/6495be2ddbe9fab3271d92380951476fef80d56a/skills/lit-burnoff/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/78aa3e59a3587670db1e49e927218e3291908bb0/skills/lit-burnoff/SKILL.md"
     },
     {
       "product": "opencode",
       "host": "OpenCode",
-      "version": "1.1.29",
+      "version": "1.1.30",
       "id": "lit-code",
       "path": "skills/lit-code/SKILL.md",
       "role": "native-entry",
@@ -5865,12 +5865,12 @@
           "text": "  - \"LitOpenCode visible static skills corpus\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/6495be2ddbe9fab3271d92380951476fef80d56a/skills/lit-code/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/78aa3e59a3587670db1e49e927218e3291908bb0/skills/lit-code/SKILL.md"
     },
     {
       "product": "opencode",
       "host": "OpenCode",
-      "version": "1.1.29",
+      "version": "1.1.30",
       "id": "lit-commit",
       "path": "skills/lit-commit/SKILL.md",
       "role": "native-entry",
@@ -5897,12 +5897,12 @@
           "text": "  - \"LitOpenCode visible static skills corpus\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/6495be2ddbe9fab3271d92380951476fef80d56a/skills/lit-commit/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/78aa3e59a3587670db1e49e927218e3291908bb0/skills/lit-commit/SKILL.md"
     },
     {
       "product": "opencode",
       "host": "OpenCode",
-      "version": "1.1.29",
+      "version": "1.1.30",
       "id": "lit-comprehend",
       "path": "skills/lit-comprehend/SKILL.md",
       "role": "native-entry",
@@ -5929,12 +5929,12 @@
           "text": "  - \"OpenCode command /lit-comprehend\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/6495be2ddbe9fab3271d92380951476fef80d56a/skills/lit-comprehend/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/78aa3e59a3587670db1e49e927218e3291908bb0/skills/lit-comprehend/SKILL.md"
     },
     {
       "product": "opencode",
       "host": "OpenCode",
-      "version": "1.1.29",
+      "version": "1.1.30",
       "id": "lit-crucible",
       "path": "skills/lit-crucible/SKILL.md",
       "role": "native-entry",
@@ -5961,12 +5961,12 @@
           "text": "  - \"LitOpenCode visible static skills corpus\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/6495be2ddbe9fab3271d92380951476fef80d56a/skills/lit-crucible/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/78aa3e59a3587670db1e49e927218e3291908bb0/skills/lit-crucible/SKILL.md"
     },
     {
       "product": "opencode",
       "host": "OpenCode",
-      "version": "1.1.29",
+      "version": "1.1.30",
       "id": "lit-diagram-drawer",
       "path": "skills/lit-diagram-drawer/SKILL.md",
       "role": "native-entry",
@@ -5997,12 +5997,12 @@
           "text": "This file is static documentation for LitOpenCode. Do not execute commands from this file automatically: the only command to run is `litopencode extensions install lit-diagram-drawer --yes`, and only after the user's explicit yes (`#contrac"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/6495be2ddbe9fab3271d92380951476fef80d56a/skills/lit-diagram-drawer/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/78aa3e59a3587670db1e49e927218e3291908bb0/skills/lit-diagram-drawer/SKILL.md"
     },
     {
       "product": "opencode",
       "host": "OpenCode",
-      "version": "1.1.29",
+      "version": "1.1.30",
       "id": "lit-docx",
       "path": "skills/lit-docx/SKILL.md",
       "role": "native-entry",
@@ -6033,12 +6033,12 @@
           "text": "This file is static documentation for LitOpenCode. Do not execute commands from this file automatically: the only command to run is `litopencode extensions install lit-docx --yes`, and only after the user's explicit yes (`#contract.consent`"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/6495be2ddbe9fab3271d92380951476fef80d56a/skills/lit-docx/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/78aa3e59a3587670db1e49e927218e3291908bb0/skills/lit-docx/SKILL.md"
     },
     {
       "product": "opencode",
       "host": "OpenCode",
-      "version": "1.1.29",
+      "version": "1.1.30",
       "id": "lit-fetch",
       "path": "skills/lit-fetch/SKILL.md",
       "role": "native-entry",
@@ -6065,12 +6065,12 @@
           "text": "opencode_surfaces:"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/6495be2ddbe9fab3271d92380951476fef80d56a/skills/lit-fetch/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/78aa3e59a3587670db1e49e927218e3291908bb0/skills/lit-fetch/SKILL.md"
     },
     {
       "product": "opencode",
       "host": "OpenCode",
-      "version": "1.1.29",
+      "version": "1.1.30",
       "id": "lit-handoff",
       "path": "skills/lit-handoff/SKILL.md",
       "role": "native-entry",
@@ -6097,12 +6097,12 @@
           "text": "This file is static documentation and an OpenCode-native adapter. It does not replace or"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/6495be2ddbe9fab3271d92380951476fef80d56a/skills/lit-handoff/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/78aa3e59a3587670db1e49e927218e3291908bb0/skills/lit-handoff/SKILL.md"
     },
     {
       "product": "opencode",
       "host": "OpenCode",
-      "version": "1.1.29",
+      "version": "1.1.30",
       "id": "lit-hijack",
       "path": "skills/lit-hijack/SKILL.md",
       "role": "native-entry",
@@ -6129,12 +6129,12 @@
           "text": "  - \"OpenCode command /lit-hijack\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/6495be2ddbe9fab3271d92380951476fef80d56a/skills/lit-hijack/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/78aa3e59a3587670db1e49e927218e3291908bb0/skills/lit-hijack/SKILL.md"
     },
     {
       "product": "opencode",
       "host": "OpenCode",
-      "version": "1.1.29",
+      "version": "1.1.30",
       "id": "lit-humanizer",
       "path": "skills/lit-humanizer/SKILL.md",
       "role": "native-entry",
@@ -6161,12 +6161,12 @@
           "text": "  - \"OpenCode command /lit-humanizer\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/6495be2ddbe9fab3271d92380951476fef80d56a/skills/lit-humanizer/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/78aa3e59a3587670db1e49e927218e3291908bb0/skills/lit-humanizer/SKILL.md"
     },
     {
       "product": "opencode",
       "host": "OpenCode",
-      "version": "1.1.29",
+      "version": "1.1.30",
       "id": "lit-init",
       "path": "skills/lit-init/SKILL.md",
       "role": "native-entry",
@@ -6193,12 +6193,12 @@
           "text": "  - \"LitOpenCode visible static skills corpus\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/6495be2ddbe9fab3271d92380951476fef80d56a/skills/lit-init/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/78aa3e59a3587670db1e49e927218e3291908bb0/skills/lit-init/SKILL.md"
     },
     {
       "product": "opencode",
       "host": "OpenCode",
-      "version": "1.1.29",
+      "version": "1.1.30",
       "id": "lit-plan",
       "path": "skills/lit-plan/SKILL.md",
       "role": "native-entry",
@@ -6225,12 +6225,12 @@
           "text": "  - \"OpenCode agent lit-plan\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/6495be2ddbe9fab3271d92380951476fef80d56a/skills/lit-plan/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/78aa3e59a3587670db1e49e927218e3291908bb0/skills/lit-plan/SKILL.md"
     },
     {
       "product": "opencode",
       "host": "OpenCode",
-      "version": "1.1.29",
+      "version": "1.1.30",
       "id": "lit-pptx",
       "path": "skills/lit-pptx/SKILL.md",
       "role": "native-entry",
@@ -6261,12 +6261,12 @@
           "text": "This file is static documentation for LitOpenCode. Do not execute commands from this file automatically: the only command to run is `litopencode extensions install lit-pptx --yes`, and only after the user's explicit yes (`#contract.consent`"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/6495be2ddbe9fab3271d92380951476fef80d56a/skills/lit-pptx/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/78aa3e59a3587670db1e49e927218e3291908bb0/skills/lit-pptx/SKILL.md"
     },
     {
       "product": "opencode",
       "host": "OpenCode",
-      "version": "1.1.29",
+      "version": "1.1.30",
       "id": "lit-schematic",
       "path": "skills/lit-schematic/SKILL.md",
       "role": "native-entry",
@@ -6297,12 +6297,12 @@
           "text": "This file is static documentation for LitOpenCode. Do not execute commands from this file automatically: the only command to run is `litopencode extensions install lit-schematic --yes`, and only after the user's explicit yes (`#contract.con"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/6495be2ddbe9fab3271d92380951476fef80d56a/skills/lit-schematic/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/78aa3e59a3587670db1e49e927218e3291908bb0/skills/lit-schematic/SKILL.md"
     },
     {
       "product": "opencode",
       "host": "OpenCode",
-      "version": "1.1.29",
+      "version": "1.1.30",
       "id": "lit-scientific-visualization",
       "path": "skills/lit-scientific-visualization/SKILL.md",
       "role": "native-entry",
@@ -6333,12 +6333,12 @@
           "text": "This file is static documentation for LitOpenCode. Do not execute commands from this file automatically: the only command to run is `litopencode extensions install lit-scientific-visualization --yes`, and only after the user's explicit yes "
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/6495be2ddbe9fab3271d92380951476fef80d56a/skills/lit-scientific-visualization/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/78aa3e59a3587670db1e49e927218e3291908bb0/skills/lit-scientific-visualization/SKILL.md"
     },
     {
       "product": "opencode",
       "host": "OpenCode",
-      "version": "1.1.29",
+      "version": "1.1.30",
       "id": "lit-team",
       "path": "skills/lit-team/SKILL.md",
       "role": "native-entry",
@@ -6365,12 +6365,12 @@
           "text": "  - \"OpenCode command /lit-team\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/6495be2ddbe9fab3271d92380951476fef80d56a/skills/lit-team/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/78aa3e59a3587670db1e49e927218e3291908bb0/skills/lit-team/SKILL.md"
     },
     {
       "product": "opencode",
       "host": "OpenCode",
-      "version": "1.1.29",
+      "version": "1.1.30",
       "id": "lit-typographic-motion",
       "path": "skills/lit-typographic-motion/SKILL.md",
       "role": "native-entry",
@@ -6401,12 +6401,12 @@
           "text": "This file is static documentation for LitOpenCode. Do not execute commands from this file automatically: the only command to run is `litopencode extensions install lit-typographic-motion --yes`, and only after the user's explicit yes (`#con"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/6495be2ddbe9fab3271d92380951476fef80d56a/skills/lit-typographic-motion/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/78aa3e59a3587670db1e49e927218e3291908bb0/skills/lit-typographic-motion/SKILL.md"
     },
     {
       "product": "opencode",
       "host": "OpenCode",
-      "version": "1.1.29",
+      "version": "1.1.30",
       "id": "lit-xlsx",
       "path": "skills/lit-xlsx/SKILL.md",
       "role": "native-entry",
@@ -6437,12 +6437,12 @@
           "text": "This file is static documentation for LitOpenCode. Do not execute commands from this file automatically: the only command to run is `litopencode extensions install lit-xlsx --yes`, and only after the user's explicit yes (`#contract.consent`"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/6495be2ddbe9fab3271d92380951476fef80d56a/skills/lit-xlsx/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/78aa3e59a3587670db1e49e927218e3291908bb0/skills/lit-xlsx/SKILL.md"
     },
     {
       "product": "opencode",
       "host": "OpenCode",
-      "version": "1.1.29",
+      "version": "1.1.30",
       "id": "litgoal",
       "path": "skills/litgoal/SKILL.md",
       "role": "native-entry",
@@ -6469,12 +6469,12 @@
           "text": "  - \"OpenCode tool litwork action=status\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/6495be2ddbe9fab3271d92380951476fef80d56a/skills/litgoal/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/78aa3e59a3587670db1e49e927218e3291908bb0/skills/litgoal/SKILL.md"
     },
     {
       "product": "opencode",
       "host": "OpenCode",
-      "version": "1.1.29",
+      "version": "1.1.30",
       "id": "litresearch",
       "path": "skills/litresearch/SKILL.md",
       "role": "native-entry",
@@ -6501,12 +6501,12 @@
           "text": "  - \"OpenCode command /litresearch\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/6495be2ddbe9fab3271d92380951476fef80d56a/skills/litresearch/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/78aa3e59a3587670db1e49e927218e3291908bb0/skills/litresearch/SKILL.md"
     },
     {
       "product": "opencode",
       "host": "OpenCode",
-      "version": "1.1.29",
+      "version": "1.1.30",
       "id": "litwork",
       "path": "skills/litwork/SKILL.md",
       "role": "native-entry",
@@ -6533,12 +6533,12 @@
           "text": "| `repo_state` | Current package root, dirty worktree status, relevant handoff/ledger state, and OpenCode route config when it affects this skill. |"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/6495be2ddbe9fab3271d92380951476fef80d56a/skills/litwork/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/78aa3e59a3587670db1e49e927218e3291908bb0/skills/litwork/SKILL.md"
     },
     {
       "product": "opencode",
       "host": "OpenCode",
-      "version": "1.1.29",
+      "version": "1.1.30",
       "id": "lsp-setup",
       "path": "skills/lsp-setup/SKILL.md",
       "role": "native-entry",
@@ -6565,12 +6565,12 @@
           "text": "  - \"LitOpenCode visible static skills corpus\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/6495be2ddbe9fab3271d92380951476fef80d56a/skills/lsp-setup/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/78aa3e59a3587670db1e49e927218e3291908bb0/skills/lsp-setup/SKILL.md"
     },
     {
       "product": "opencode",
       "host": "OpenCode",
-      "version": "1.1.29",
+      "version": "1.1.30",
       "id": "lsp",
       "path": "skills/lsp/SKILL.md",
       "role": "native-entry",
@@ -6597,12 +6597,12 @@
           "text": "  - \"LitOpenCode visible static skills corpus\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/6495be2ddbe9fab3271d92380951476fef80d56a/skills/lsp/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/78aa3e59a3587670db1e49e927218e3291908bb0/skills/lsp/SKILL.md"
     },
     {
       "product": "opencode",
       "host": "OpenCode",
-      "version": "1.1.29",
+      "version": "1.1.30",
       "id": "native-goal-verdict",
       "path": "skills/native-goal-verdict/SKILL.md",
       "role": "native-entry",
@@ -6629,12 +6629,12 @@
           "text": "  - \"OpenCode CLI command list\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/6495be2ddbe9fab3271d92380951476fef80d56a/skills/native-goal-verdict/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/78aa3e59a3587670db1e49e927218e3291908bb0/skills/native-goal-verdict/SKILL.md"
     },
     {
       "product": "opencode",
       "host": "OpenCode",
-      "version": "1.1.29",
+      "version": "1.1.30",
       "id": "readme-studio",
       "path": "skills/readme-studio/SKILL.md",
       "role": "native-entry",
@@ -6665,12 +6665,12 @@
           "text": "This file is static documentation for LitOpenCode. Do not execute commands from this file automatically: the only command to run is `litopencode extensions install readme-studio --yes`, and only after the user's explicit yes (`#contract.con"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/6495be2ddbe9fab3271d92380951476fef80d56a/skills/readme-studio/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/78aa3e59a3587670db1e49e927218e3291908bb0/skills/readme-studio/SKILL.md"
     },
     {
       "product": "opencode",
       "host": "OpenCode",
-      "version": "1.1.29",
+      "version": "1.1.30",
       "id": "refactor",
       "path": "skills/refactor/SKILL.md",
       "role": "native-entry",
@@ -6697,12 +6697,12 @@
           "text": "  - \"LitOpenCode visible static skills corpus\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/6495be2ddbe9fab3271d92380951476fef80d56a/skills/refactor/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/78aa3e59a3587670db1e49e927218e3291908bb0/skills/refactor/SKILL.md"
     },
     {
       "product": "opencode",
       "host": "OpenCode",
-      "version": "1.1.29",
+      "version": "1.1.30",
       "id": "reference-benchmark-claims",
       "path": "skills/reference-benchmark-claims/SKILL.md",
       "role": "native-entry",
@@ -6729,12 +6729,12 @@
           "text": "  - \"litopencode exported benchmark policy API\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/6495be2ddbe9fab3271d92380951476fef80d56a/skills/reference-benchmark-claims/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/78aa3e59a3587670db1e49e927218e3291908bb0/skills/reference-benchmark-claims/SKILL.md"
     },
     {
       "product": "opencode",
       "host": "OpenCode",
-      "version": "1.1.29",
+      "version": "1.1.30",
       "id": "release-guardrails",
       "path": "skills/release-guardrails/SKILL.md",
       "role": "native-entry",
@@ -6761,12 +6761,12 @@
           "text": "| `repo_state` | Current package root, dirty worktree status, relevant handoff/ledger state, and OpenCode route config when it affects this skill. |"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/6495be2ddbe9fab3271d92380951476fef80d56a/skills/release-guardrails/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/78aa3e59a3587670db1e49e927218e3291908bb0/skills/release-guardrails/SKILL.md"
     },
     {
       "product": "opencode",
       "host": "OpenCode",
-      "version": "1.1.29",
+      "version": "1.1.30",
       "id": "review-work",
       "path": "skills/review-work/SKILL.md",
       "role": "native-entry",
@@ -6793,12 +6793,12 @@
           "text": "  - \"OpenCode command /review-work\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/6495be2ddbe9fab3271d92380951476fef80d56a/skills/review-work/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/78aa3e59a3587670db1e49e927218e3291908bb0/skills/review-work/SKILL.md"
     },
     {
       "product": "opencode",
       "host": "OpenCode",
-      "version": "1.1.29",
+      "version": "1.1.30",
       "id": "rules",
       "path": "skills/rules/SKILL.md",
       "role": "native-entry",
@@ -6825,12 +6825,12 @@
           "text": "  - \"LitOpenCode visible static skills corpus\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/6495be2ddbe9fab3271d92380951476fef80d56a/skills/rules/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/78aa3e59a3587670db1e49e927218e3291908bb0/skills/rules/SKILL.md"
     },
     {
       "product": "opencode",
       "host": "OpenCode",
-      "version": "1.1.29",
+      "version": "1.1.30",
       "id": "search-workflow-ideas",
       "path": "skills/search-workflow-ideas/SKILL.md",
       "role": "native-entry",
@@ -6857,12 +6857,12 @@
           "text": "  - \"litopencode exported workflow catalog API\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/6495be2ddbe9fab3271d92380951476fef80d56a/skills/search-workflow-ideas/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/78aa3e59a3587670db1e49e927218e3291908bb0/skills/search-workflow-ideas/SKILL.md"
     },
     {
       "product": "opencode",
       "host": "OpenCode",
-      "version": "1.1.29",
+      "version": "1.1.30",
       "id": "start-work",
       "path": "skills/start-work/SKILL.md",
       "role": "native-entry",
@@ -6889,12 +6889,12 @@
           "text": "  - \"OpenCode command /start-work\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/6495be2ddbe9fab3271d92380951476fef80d56a/skills/start-work/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/78aa3e59a3587670db1e49e927218e3291908bb0/skills/start-work/SKILL.md"
     },
     {
       "product": "opencode",
       "host": "OpenCode",
-      "version": "1.1.29",
+      "version": "1.1.30",
       "id": "structural-search",
       "path": "skills/structural-search/SKILL.md",
       "role": "native-entry",
@@ -6921,12 +6921,12 @@
           "text": "  - \"LitOpenCode visible static skills corpus\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/6495be2ddbe9fab3271d92380951476fef80d56a/skills/structural-search/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/78aa3e59a3587670db1e49e927218e3291908bb0/skills/structural-search/SKILL.md"
     },
     {
       "product": "opencode",
       "host": "OpenCode",
-      "version": "1.1.29",
+      "version": "1.1.30",
       "id": "tool-guards",
       "path": "skills/tool-guards/SKILL.md",
       "role": "native-entry",
@@ -6953,12 +6953,12 @@
           "text": "| `repo_state` | Current package root, dirty worktree status, relevant handoff/ledger state, and OpenCode route config when it affects this skill. |"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/6495be2ddbe9fab3271d92380951476fef80d56a/skills/tool-guards/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/78aa3e59a3587670db1e49e927218e3291908bb0/skills/tool-guards/SKILL.md"
     },
     {
       "product": "opencode",
       "host": "OpenCode",
-      "version": "1.1.29",
+      "version": "1.1.30",
       "id": "ultra-brainstorm",
       "path": "skills/ultra-brainstorm/SKILL.md",
       "role": "native-entry",
@@ -6985,12 +6985,12 @@
           "text": "opencode_surfaces:"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/6495be2ddbe9fab3271d92380951476fef80d56a/skills/ultra-brainstorm/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/78aa3e59a3587670db1e49e927218e3291908bb0/skills/ultra-brainstorm/SKILL.md"
     },
     {
       "product": "opencode",
       "host": "OpenCode",
-      "version": "1.1.29",
+      "version": "1.1.30",
       "id": "visual-qa",
       "path": "skills/visual-qa/SKILL.md",
       "role": "native-entry",
@@ -7021,12 +7021,12 @@
           "text": "This file is static documentation for LitOpenCode. Do not execute commands from this file automatically: the only command to run is `litopencode extensions install visual-qa --yes`, and only after the user's explicit yes (`#contract.consent"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/6495be2ddbe9fab3271d92380951476fef80d56a/skills/visual-qa/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/78aa3e59a3587670db1e49e927218e3291908bb0/skills/visual-qa/SKILL.md"
     },
     {
       "product": "opencode",
       "host": "OpenCode",
-      "version": "1.1.29",
+      "version": "1.1.30",
       "id": "wikify",
       "path": "skills/wikify/SKILL.md",
       "role": "native-entry",
@@ -7053,12 +7053,12 @@
           "text": "   durable artifact. The bounded capture exception may append only to `.litopencode/knowledge/claims.jsonl`."
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/6495be2ddbe9fab3271d92380951476fef80d56a/skills/wikify/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/78aa3e59a3587670db1e49e927218e3291908bb0/skills/wikify/SKILL.md"
     },
     {
       "product": "opencode",
       "host": "OpenCode",
-      "version": "1.1.29",
+      "version": "1.1.30",
       "id": "workflow-loop",
       "path": "skills/workflow-loop/SKILL.md",
       "role": "native-entry",
@@ -7085,12 +7085,12 @@
           "text": "  - \"OpenCode command /litwork\""
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/6495be2ddbe9fab3271d92380951476fef80d56a/skills/workflow-loop/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/78aa3e59a3587670db1e49e927218e3291908bb0/skills/workflow-loop/SKILL.md"
     },
     {
       "product": "opencode",
       "host": "OpenCode",
-      "version": "1.1.29",
+      "version": "1.1.30",
       "id": "lit-korean",
       "path": "test/fixtures/retired-lit-korean/SKILL.md",
       "role": "test-fixture",
@@ -7117,12 +7117,12 @@
           "text": "opencode_surfaces:"
         }
       ],
-      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/6495be2ddbe9fab3271d92380951476fef80d56a/test/fixtures/retired-lit-korean/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/78aa3e59a3587670db1e49e927218e3291908bb0/test/fixtures/retired-lit-korean/SKILL.md"
     },
     {
       "product": "opencode",
       "host": "OpenCode",
-      "version": "1.1.29",
+      "version": "1.1.30",
       "id": "handoff",
       "path": "vendor/handoff/SKILL.md",
       "role": "vendor-reference",
@@ -7132,7 +7132,7 @@
       "reason": "This supporting document belongs to its enclosing native distribution, not an independent installation.",
       "localMarkdownReferences": [],
       "hostEvidence": [],
-      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/6495be2ddbe9fab3271d92380951476fef80d56a/vendor/handoff/SKILL.md"
+      "sourceUrl": "https://github.com/wjgoarxiv/litopencode/blob/78aa3e59a3587670db1e49e927218e3291908bb0/vendor/handoff/SKILL.md"
     },
     {
       "product": "grok",
